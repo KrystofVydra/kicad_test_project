@@ -1,0 +1,119 @@
+(footprint "Untitled"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -11.25 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "35677f18-6479-4323-8e5f-a36aab9f6ec8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Untitled"
+		(at 0 -9.75 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "b0c5f99b-451b-403e-881a-49f1c39cf1a6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "48d28c63-f527-4303-a582-b9e6208f31ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aac8880e-7951-4ec2-b10a-83eeb2f3cac9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_text user "${REFERENCE}"
+		(at 0 -8.25 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "75166118-c392-4265-a930-1e613cdfa2f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd oval
+		(at -5.25 0)
+		(size 1.27 2)
+		(layers "F.Cu")
+		(uuid "c71ce536-26e9-4430-988d-95758bd7daf2")
+	)
+	(pad "2" smd oval
+		(at -3.5 0)
+		(size 1.27 2)
+		(layers "F.Cu")
+		(uuid "af1ac424-b500-41e0-9376-fd6c034026c7")
+	)
+	(pad "3" smd oval
+		(at -1.75 0)
+		(size 1.27 2)
+		(layers "F.Cu")
+		(uuid "9156cd00-a817-4efe-ba59-62b2b0ab7772")
+	)
+	(pad "4" smd oval
+		(at 0 0)
+		(size 1.27 2)
+		(layers "F.Cu")
+		(uuid "8e1ada3b-6957-4263-8aba-8c0e9e4be465")
+	)
+	(pad "5" smd oval
+		(at 1.75 0)
+		(size 1.27 2)
+		(layers "F.Cu")
+		(uuid "3c3a838e-4b2c-4da5-8d37-269adb82589c")
+	)
+	(pad "6" smd oval
+		(at 3.5 0)
+		(size 1.27 2)
+		(layers "F.Cu")
+		(uuid "bdce3364-a432-4cec-97a4-c5ecd72cdac5")
+	)
+	(pad "7" smd oval
+		(at 5.25 0)
+		(size 1.27 2)
+		(layers "F.Cu")
+		(uuid "47de79c5-d366-4979-9000-b7ab595e4fac")
+	)
+	(pad "8" smd oval
+		(at 7 0)
+		(size 1.27 2)
+		(layers "F.Cu")
+		(uuid "11ef4efc-3970-4489-a600-122dd59dcccf")
+	)
+	(embedded_fonts no)
+)
