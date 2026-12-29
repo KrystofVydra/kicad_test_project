@@ -1,0 +1,1431 @@
+--- a/accel_sensor.kicad_sch
++++ b/accel_sensor.kicad_sch
+@@ -6,6 +6,124 @@
+ 	(paper "A4")
+ 	(title_block (title "11   /   SPI accelerometer"))
+ 	(lib_symbols
++		(symbol "Device:R"
++			(pin_numbers
++				(hide yes)
++			)
++			(pin_names
++				(offset 0)
++			)
++			(exclude_from_sim no)
++			(in_bom yes)
++			(on_board yes)
++			(in_pos_files yes)
++			(duplicate_pin_numbers_are_jumpers no)
++			(property "Reference" "R"
++				(at 2.032 0 90)
++				(show_name no)
++				(do_not_autoplace no)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(property "Value" "R"
++				(at 0 0 90)
++				(show_name no)
++				(do_not_autoplace no)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(property "Footprint" ""
++				(at -1.778 0 90)
++				(show_name no)
++				(do_not_autoplace no)
++				(hide yes)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(property "Datasheet" ""
++				(at 0 0 0)
++				(show_name no)
++				(do_not_autoplace no)
++				(hide yes)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(property "ki_fp_filters" "R_*"
++				(at 0 0 0)
++				(show_name no)
++				(do_not_autoplace no)
++				(hide yes)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(symbol "R_0_1"
++				(rectangle
++					(start -1.016 -2.54)
++					(end 1.016 2.54)
++					(stroke
++						(width 0.254)
++						(type default)
++					)
++					(fill
++						(type none)
++					)
++				)
++			)
++			(symbol "R_1_1"
++				(pin passive line
++					(at 0 3.81 270)
++					(length 1.27)
++					(name ""
++						(effects
++							(font
++								(size 1.27 1.27)
++							)
++						)
++					)
++					(number "1"
++						(effects
++							(font
++								(size 1.27 1.27)
++							)
++						)
++					)
++				)
++				(pin passive line
++					(at 0 -3.81 90)
++					(length 1.27)
++					(name ""
++						(effects
++							(font
++								(size 1.27 1.27)
++							)
++						)
++					)
++					(number "2"
++						(effects
++							(font
++								(size 1.27 1.27)
++							)
++						)
++					)
++				)
++			)
++			(embedded_fonts no)
++		)
+ 		(symbol "Device:C"
+ 			(pin_numbers
+ 				(hide yes)
+@@ -766,9 +884,12 @@
+ 		(effects (font (size 2.2 2.2) (bold yes)) (justify left))
+ 		(uuid "b31ed1c5-c146-5d86-be10-b1038dfe4b32")
+ 	)
+-	(wire
+-		(pts
+-			(xy 133.35 90.17) (xy 125.73 90.17)
++	(wire (pts (xy 95.25 90.17) (xy 87.63 90.17)) (stroke (width 0) (type default)) (uuid "02c565ff-e39a-5e30-b420-bbff42f31ef2"))
++	(wire (pts (xy 95.25 90.17) (xy 95.25 82.55)) (stroke (width 0) (type default)) (uuid "9b9a33bd-6f34-5838-94db-aeae163e82b6"))
++	(junction (at 95.25 90.17) (diameter 0) (color 0 0 0 0) (uuid "e89e7d2a-01dc-5022-997e-7120b6e3a358"))
++	(wire
++		(pts
++			(xy 133.35 90.17) (xy 95.25 90.17)
+ 		)
+ 		(stroke
+ 			(width 0)
+@@ -1022,7 +1143,7 @@
+ 	)
+ 	(hierarchical_label "ACC_CS"
+ 		(shape passive)
+-		(at 125.73 90.17 180)
++		(at 87.63 90.17 180)
+ 		(effects
+ 			(font
+ 				(size 1.27 1.27)
+@@ -1041,6 +1162,142 @@
+ 			(justify right)
+ 		)
+ 		(uuid "f8465ed8-9015-5591-af84-1fbe27a6ae75")
++	)
++	(symbol
++		(lib_id "Device:R")
++		(at 95.25 78.74 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "f70f4aef-0bd2-5909-9e4e-834814d8248c")
++		(property "Reference" "R75"
++			(at 98.15 77.47 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Value" "47k"
++			(at 98.15 80.01 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
++			(at 95.25 78.74 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 95.25 78.74 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "e79a0cca-d34b-589a-a05c-77fb676600f3")
++		)
++		(pin "2"
++			(uuid "a8f47dbc-ac31-5daa-8223-8475b8072b2a")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/814a44a0-0cd4-593b-9e13-a39b82711c25"
++					(reference "R75")
++					(unit 1)
++				)
++			)
++		)
++	)
++	(symbol
++		(lib_id "power:VCC")
++		(at 95.25 74.93 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "397cfc5c-9523-5298-b351-6b6c0c7ddc0f")
++		(property "Reference" "#PWR0975"
++			(at 95.25 64.77 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Value" "+3V3_MCU"
++			(at 95.25 70.485 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Footprint" ""
++			(at 95.25 74.93 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 95.25 74.93 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "8663f2c3-3a43-5f2e-a464-8996d6aae1cb")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/814a44a0-0cd4-593b-9e13-a39b82711c25"
++					(reference "#PWR0975")
++					(unit 1)
++				)
++			)
++		)
+ 	)
+ 	(symbol
+ 		(lib_id "Sensor_Motion:LIS3DH")
+--- a/hv_stage.kicad_sch
++++ b/hv_stage.kicad_sch
+@@ -3055,6 +3055,16 @@
+ 		(effects (font (size 2.4 2.4) (bold yes)) (justify left))
+ 		(uuid "3d062b60-abfb-5796-b151-6cdebdab494a")
+ 	)
++	(wire (pts (xy 190.5 152.4) (xy 185.42 152.4)) (stroke (width 0) (type default)) (uuid "97ce22c4-2326-5b5f-ad1c-5a64288f090d"))
++	(wire (pts (xy 190.5 152.4) (xy 190.5 158.75)) (stroke (width 0) (type default)) (uuid "3e584e0a-6c95-59eb-ac11-74f8c4206e6f"))
++	(junction (at 190.5 152.4) (diameter 0) (color 0 0 0 0) (uuid "39b492c2-5014-5d81-a0f2-6f6ef7304470"))
++	(wire (pts (xy 618.49 116.84) (xy 618.49 115.57)) (stroke (width 0) (type default)) (uuid "9f900ddb-dbb4-59f3-912a-c9e9644ee201"))
++	(wire (pts (xy 618.49 116.84) (xy 636.27 116.84)) (stroke (width 0) (type default)) (uuid "843759ca-39a2-51e4-8444-e06a5b153a82"))
++	(junction (at 618.49 116.84) (diameter 0) (color 0 0 0 0) (uuid "4ce9ef0b-d135-5ef8-a198-6ca6c54acc7a"))
++	(wire (pts (xy 636.27 116.84) (xy 636.27 118.11)) (stroke (width 0) (type default)) (uuid "adda00e5-fb54-5f94-96ed-a3b6ab8aa2bc"))
++	(wire (pts (xy 636.27 125.73) (xy 642.62 125.73)) (stroke (width 0) (type default)) (uuid "1e63c582-06b4-5325-ad43-adba6ab67bf7"))
++	(wire (pts (xy 650.24 125.73) (xy 655.32 125.73)) (stroke (width 0) (type default)) (uuid "92d70141-e954-5c7e-9052-1c44ffeaca25"))
++	(junction (at 636.27 125.73) (diameter 0) (color 0 0 0 0) (uuid "c44fa071-0654-5720-8bd7-e904ea7d45a0"))
+ 	(wire
+ 		(pts
+ 			(xy 600.71 171.45) (xy 626.11 171.45)
+@@ -4287,7 +4297,7 @@
+ 	)
+ 	(wire
+ 		(pts
+-			(xy 618.49 118.11) (xy 618.49 115.57)
++			(xy 618.49 118.11) (xy 618.49 116.84)
+ 		)
+ 		(stroke
+ 			(width 0)
+@@ -4327,7 +4337,7 @@
+ 	)
+ 	(wire
+ 		(pts
+-			(xy 194.31 152.4) (xy 185.42 152.4)
++			(xy 194.31 152.4) (xy 190.5 152.4)
+ 		)
+ 		(stroke
+ 			(width 0)
+@@ -4507,7 +4517,7 @@
+ 	)
+ 	(wire
+ 		(pts
+-			(xy 618.49 125.73) (xy 655.32 125.73)
++			(xy 618.49 125.73) (xy 636.27 125.73)
+ 		)
+ 		(stroke
+ 			(width 0)
+@@ -4707,6 +4717,280 @@
+ 			(justify left)
+ 		)
+ 		(uuid "f461cf8f-e07d-5953-bbcd-1930579d259e")
++	)
++	(symbol
++		(lib_id "Device:R")
++		(at 646.43 125.73 90)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "b6698751-ee1e-563d-aa66-8a8debe4b2fd")
++		(property "Reference" "R76"
++			(at 646.43 128.93 90)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Value" "100k"
++			(at 646.43 131.53 90)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
++			(at 646.43 125.73 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 646.43 125.73 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "46de20e2-c727-5d8f-bcce-6afa825f6474")
++		)
++		(pin "2"
++			(uuid "2e451148-65a4-5045-af70-2c237dbba0cc")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/be6ba82e-6699-5959-a22e-47e1fd8f109e"
++					(reference "R76")
++					(unit 1)
++				)
++			)
++		)
++	)
++	(symbol
++		(lib_id "Device:D_Zener")
++		(at 636.27 121.92 270)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "c985a8ee-c0c6-58a9-af68-b188eb49a2c5")
++		(property "Reference" "D21"
++			(at 633.37 120.65 90)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify right)
++			)
++		)
++		(property "Value" "BZT52C12"
++			(at 633.37 123.19 90)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify right)
++			)
++		)
++		(property "Footprint" "Diode_SMD:D_SOD-123"
++			(at 636.27 121.92 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 636.27 121.92 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "2e17029f-495f-5ffc-8229-82d3fb78d5b6")
++		)
++		(pin "2"
++			(uuid "28ce1400-31af-5b47-8a47-5f3b9082c794")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/be6ba82e-6699-5959-a22e-47e1fd8f109e"
++					(reference "D21")
++					(unit 1)
++				)
++			)
++		)
++	)
++	(symbol
++		(lib_id "Device:R")
++		(at 190.5 162.56 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "4b64f00a-1d23-5a71-be54-e7f965ab9133")
++		(property "Reference" "R73"
++			(at 193.4 161.29 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Value" "100k"
++			(at 193.4 163.83 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
++			(at 190.5 162.56 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 190.5 162.56 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "fdb0974a-4c00-5cec-8e33-a905c8154fb4")
++		)
++		(pin "2"
++			(uuid "4d5aea93-3f70-5400-86c8-688cd7fc5d6b")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/be6ba82e-6699-5959-a22e-47e1fd8f109e"
++					(reference "R73")
++					(unit 1)
++				)
++			)
++		)
++	)
++	(symbol
++		(lib_id "power:GND")
++		(at 190.5 166.37 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "3bdb48f7-33d5-5f75-8308-d067dabdcf79")
++		(property "Reference" "#PWR0973"
++			(at 190.5 172.72 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Value" "GND"
++			(at 190.5 171.45 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Footprint" ""
++			(at 190.5 166.37 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 190.5 166.37 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "802390ab-f8ea-5184-803a-a1491d143ca1")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/be6ba82e-6699-5959-a22e-47e1fd8f109e"
++					(reference "#PWR0973")
++					(unit 1)
++				)
++			)
++		)
+ 	)
+ 	(symbol
+ 		(lib_id "Device:R")
+@@ -4990,7 +5274,7 @@
+ 		(dnp no)
+ 		(uuid "070f5be4-145c-5707-803a-0fc083596792")
+ 		(property "Reference" "Q7"
+-			(at 602.63 119.08 90)
++			(at 591.82 119.08 90)
+ 			(show_name no)
+ 			(do_not_autoplace no)
+ 			(effects
+@@ -5001,7 +5285,7 @@
+ 			)
+ 		)
+ 		(property "Value" "TPCA8123"
+-			(at 602.63 121.68 90)
++			(at 591.82 121.68 90)
+ 			(show_name no)
+ 			(do_not_autoplace no)
+ 			(effects
+@@ -5203,25 +5487,25 @@
+ 		(dnp no)
+ 		(uuid "1a01f10d-0dd6-5ee4-a134-ef3918296863")
+ 		(property "Reference" "R46"
+-			(at 621.39 120.65 0)
+-			(show_name no)
+-			(do_not_autoplace no)
+-			(effects
+-				(font
+-					(size 1.27 1.27)
+-				)
+-				(justify left)
++			(at 615.59 120.65 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify right)
+ 			)
+ 		)
+ 		(property "Value" "100k"
+-			(at 621.39 123.19 0)
+-			(show_name no)
+-			(do_not_autoplace no)
+-			(effects
+-				(font
+-					(size 1.27 1.27)
+-				)
+-				(justify left)
++			(at 615.59 123.19 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify right)
+ 			)
+ 		)
+ 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+--- a/mcu_core.kicad_sch
++++ b/mcu_core.kicad_sch
+@@ -2763,6 +2763,11 @@
+ 		(effects (font (size 1.65 1.65) (bold yes)) (justify left))
+ 		(uuid "bf0c6ddd-adf4-51e0-9518-f1fad957fcea")
+ 	)
++	(wire (pts (xy 300.99 85.09) (xy 300.99 101.6)) (stroke (width 0) (type default)) (uuid "ff13d60d-ea12-50be-8925-153e9458d10a"))
++	(wire (pts (xy 300.99 101.6) (xy 274.32 101.6)) (stroke (width 0) (type default)) (uuid "61004027-f065-5ab8-9c3a-f73f3de96a68"))
++	(wire (pts (xy 274.32 101.6) (xy 266.7 101.6)) (stroke (width 0) (type default)) (uuid "b975cfd9-7491-5b53-b502-89443de8fd5e"))
++	(wire (pts (xy 274.32 101.6) (xy 274.32 92.71)) (stroke (width 0) (type default)) (uuid "665428a1-e46e-58a9-b1f8-7639bff3dc09"))
++	(junction (at 274.32 101.6) (diameter 0) (color 0 0 0 0) (uuid "e0eeae2a-bb2a-5caa-bf78-7d4bfdd26985"))
+ 	(wire
+ 		(pts
+ 			(xy 163.83 124.46) (xy 158.75 124.46)
+@@ -3764,7 +3769,7 @@
+ 		(uuid "674d46cf-895a-5b55-8aeb-57a0611b5eb8")
+ 	)
+ 	(label "EEP_CS"
+-		(at 300.99 85.09 180)
++		(at 266.7 101.6 180)
+ 		(effects
+ 			(font
+ 				(size 1.27 1.27)
+@@ -4237,7 +4242,7 @@
+ 		(uuid "f3c884aa-a7bc-5426-8dd3-23ff1d1b53e2")
+ 	)
+ 	(hierarchical_label "CHARGE_EN"
+-		(shape passive)
++		(shape output)
+ 		(at 224.79 172.72 0)
+ 		(effects
+ 			(font
+@@ -4246,6 +4251,142 @@
+ 			(justify left)
+ 		)
+ 		(uuid "f750a95e-9c32-5a5a-89e9-4b510556b606")
++	)
++	(symbol
++		(lib_id "Device:R")
++		(at 274.32 88.9 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "3e75e4f4-1e9b-5e07-b883-44c3d4797509")
++		(property "Reference" "R74"
++			(at 277.22 87.63 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Value" "47k"
++			(at 277.22 90.17 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
++			(at 274.32 88.9 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 274.32 88.9 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "a8b7e06c-2a0f-5f50-8eb1-aac4f0986cc4")
++		)
++		(pin "2"
++			(uuid "c4def151-3fe5-516d-bc45-e879c0407d47")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/ce9cac89-0992-5625-a9a1-2b3cd3bb5fba"
++					(reference "R74")
++					(unit 1)
++				)
++			)
++		)
++	)
++	(symbol
++		(lib_id "power:VCC")
++		(at 274.32 85.09 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "ef5d2690-782c-5843-b7f0-297653dbf6e5")
++		(property "Reference" "#PWR0974"
++			(at 274.32 74.93 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Value" "+3V3_MCU"
++			(at 274.32 80.645 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Footprint" ""
++			(at 274.32 85.09 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 274.32 85.09 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "4815d3c8-fcb6-5831-9dbf-52f227e83812")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/ce9cac89-0992-5625-a9a1-2b3cd3bb5fba"
++					(reference "#PWR0974")
++					(unit 1)
++				)
++			)
++		)
+ 	)
+ 	(symbol
+ 		(lib_id "Device:C")
+--- a/mode_switch.kicad_sch
++++ b/mode_switch.kicad_sch
+@@ -1123,6 +1123,9 @@
+ 	(wire (pts (xy 135.89 95.25) (xy 121.92 95.25)) (stroke (width 0) (type default)) (uuid "ffc23942-d165-5221-9bb1-dc9f249e073a"))
+ 	(wire (pts (xy 121.92 99.06) (xy 121.92 101.6)) (stroke (width 0) (type default)) (uuid "4cdadce5-aa8f-5959-8d1c-dfbea166f86a"))
+ 	(wire (pts (xy 121.92 99.06) (xy 137.16 99.06)) (stroke (width 0) (type default)) (uuid "5e8b7c60-dab1-59a8-b036-2c1145a996a6"))
++	(wire (pts (xy 104.14 82.55) (xy 116.84 82.55)) (stroke (width 0) (type default)) (uuid "ee44b1ce-0a2b-5e37-b2a5-921aec9af5ae"))
++	(wire (pts (xy 104.14 82.55) (xy 104.14 86.36)) (stroke (width 0) (type default)) (uuid "09023c21-eec5-5afc-9cf0-49f11c0c13cd"))
++	(junction (at 104.14 82.55) (diameter 0) (color 0 0 0 0) (uuid "c024e634-e80b-5316-86bc-1582f5adab22"))
+ 	(wire
+ 		(pts
+ 			(xy 96.52 109.22) (xy 121.92 109.22)
+@@ -1355,7 +1358,7 @@
+ 	)
+ 	(wire
+ 		(pts
+-			(xy 96.52 82.55) (xy 116.84 82.55)
++			(xy 96.52 82.55) (xy 104.14 82.55)
+ 		)
+ 		(stroke
+ 			(width 0)
+@@ -1475,6 +1478,142 @@
+ 			(justify right)
+ 		)
+ 		(uuid "917bd745-97d3-5e43-9883-2f2591f11b8b")
++	)
++	(symbol
++		(lib_id "Device:R")
++		(at 104.14 90.17 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "d1be9e34-9115-55ca-bc08-25df9aec091e")
++		(property "Reference" "R72"
++			(at 107.04 88.9 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Value" "22k"
++			(at 107.04 91.44 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
++			(at 104.14 90.17 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 104.14 90.17 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "02d9734d-1c59-5b57-950c-32aebed105ce")
++		)
++		(pin "2"
++			(uuid "5231aaf5-c04a-5348-9be3-d4c733c652b7")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/2e41211b-f196-5c68-97be-796b3a45d427"
++					(reference "R72")
++					(unit 1)
++				)
++			)
++		)
++	)
++	(symbol
++		(lib_id "power:GND")
++		(at 104.14 93.98 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "e1f76497-e994-511e-a8e0-c7ec46c95ffe")
++		(property "Reference" "#PWR0972"
++			(at 104.14 100.33 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Value" "GND"
++			(at 104.14 99.06 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Footprint" ""
++			(at 104.14 93.98 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 104.14 93.98 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "a0626a02-0e6f-5c5b-854b-f7793cb2300a")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/2e41211b-f196-5c68-97be-796b3a45d427"
++					(reference "#PWR0972")
++					(unit 1)
++				)
++			)
++		)
+ 	)
+ 	(symbol
+ 		(lib_id "Device:R")
+--- a/pwr_uvlo.kicad_sch
++++ b/pwr_uvlo.kicad_sch
+@@ -6,6 +6,124 @@
+ 	(paper "A4")
+ 	(title_block (title "04   /   Supply monitor and charge enable"))
+ 	(lib_symbols
++		(symbol "Device:R"
++			(pin_numbers
++				(hide yes)
++			)
++			(pin_names
++				(offset 0)
++			)
++			(exclude_from_sim no)
++			(in_bom yes)
++			(on_board yes)
++			(in_pos_files yes)
++			(duplicate_pin_numbers_are_jumpers no)
++			(property "Reference" "R"
++				(at 2.032 0 90)
++				(show_name no)
++				(do_not_autoplace no)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(property "Value" "R"
++				(at 0 0 90)
++				(show_name no)
++				(do_not_autoplace no)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(property "Footprint" ""
++				(at -1.778 0 90)
++				(show_name no)
++				(do_not_autoplace no)
++				(hide yes)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(property "Datasheet" ""
++				(at 0 0 0)
++				(show_name no)
++				(do_not_autoplace no)
++				(hide yes)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(property "ki_fp_filters" "R_*"
++				(at 0 0 0)
++				(show_name no)
++				(do_not_autoplace no)
++				(hide yes)
++				(effects
++					(font
++						(size 1.27 1.27)
++					)
++				)
++			)
++			(symbol "R_0_1"
++				(rectangle
++					(start -1.016 -2.54)
++					(end 1.016 2.54)
++					(stroke
++						(width 0.254)
++						(type default)
++					)
++					(fill
++						(type none)
++					)
++				)
++			)
++			(symbol "R_1_1"
++				(pin passive line
++					(at 0 3.81 270)
++					(length 1.27)
++					(name ""
++						(effects
++							(font
++								(size 1.27 1.27)
++							)
++						)
++					)
++					(number "1"
++						(effects
++							(font
++								(size 1.27 1.27)
++							)
++						)
++					)
++				)
++				(pin passive line
++					(at 0 -3.81 90)
++					(length 1.27)
++					(name ""
++						(effects
++							(font
++								(size 1.27 1.27)
++							)
++						)
++					)
++					(number "2"
++						(effects
++							(font
++								(size 1.27 1.27)
++							)
++						)
++					)
++				)
++			)
++			(embedded_fonts no)
++		)
+ 		(symbol "74xGxx:74LVC1G08"
+ 			(exclude_from_sim no)
+ 			(in_bom yes)
+@@ -318,7 +436,7 @@
+ 			)
+ 			(embedded_fonts no)
+ 		)
+-		(symbol "Power_Supervisor:TLV810EA29DBZ"
++		(symbol "Project:TLV809EA29DBZ"
+ 			(pin_names
+ 				(offset 1.016)
+ 			)
+@@ -337,7 +455,7 @@
+ 					)
+ 				)
+ 			)
+-			(property "Value" "TLV810EA29DBZ"
++			(property "Value" "TLV809EA29DBZ"
+ 				(at 10.16 12.7 0)
+ 				(show_name no)
+ 				(do_not_autoplace no)
+@@ -380,7 +498,7 @@
+ 					)
+ 				)
+ 			)
+-			(symbol "TLV810EA29DBZ_1_1"
++			(symbol "TLV809EA29DBZ_1_1"
+ 				(rectangle
+ 					(start -5.08 7.62)
+ 					(end 5.08 -7.62)
+@@ -413,7 +531,7 @@
+ 				(pin output line
+ 					(at 7.62 0 180)
+ 					(length 2.54)
+-					(name "RESET"
++					(name "~{RESET}"
+ 						(effects
+ 							(font
+ 								(size 1.27 1.27)
+@@ -678,6 +796,9 @@
+ 		(effects (font (size 2.2 2.2) (bold yes)) (justify left))
+ 		(uuid "5ac33365-c189-5d78-a0f8-02b225e275fc")
+ 	)
++	(wire (pts (xy 134.62 116.84) (xy 151.13 116.84)) (stroke (width 0) (type default)) (uuid "cf89da63-354e-5adb-9010-31d8691b22f5"))
++	(wire (pts (xy 134.62 116.84) (xy 134.62 120.65)) (stroke (width 0) (type default)) (uuid "299f9e8a-8cb7-59e4-a947-6d617aad1586"))
++	(junction (at 134.62 116.84) (diameter 0) (color 0 0 0 0) (uuid "6d52b9c8-6139-5026-a32f-e2fccf57dc54"))
+ 	(wire
+ 		(pts
+ 			(xy 167.64 76.2) (xy 167.64 82.55)
+@@ -700,7 +821,7 @@
+ 	)
+ 	(wire
+ 		(pts
+-			(xy 93.98 116.84) (xy 151.13 116.84)
++			(xy 93.98 116.84) (xy 134.62 116.84)
+ 		)
+ 		(stroke
+ 			(width 0)
+@@ -828,7 +949,7 @@
+ 		)
+ 		(uuid "a10ec502-bdf2-5ced-aa3d-860a42d9cece")
+ 	)
+-	(hierarchical_label "MCU_CHARGE_EN"
++	(hierarchical_label "CHARGE_EN"
+ 		(shape input)
+ 		(at 93.98 116.84 180)
+ 		(effects
+@@ -839,7 +960,7 @@
+ 		)
+ 		(uuid "8dfc2f9d-4544-50f3-8c4f-6ed2a71515a7")
+ 	)
+-	(hierarchical_label "CHARGE_EN"
++	(hierarchical_label "CHARGE_EN_G"
+ 		(shape output)
+ 		(at 205.74 92.71 0)
+ 		(effects
+@@ -849,6 +970,142 @@
+ 			(justify left)
+ 		)
+ 		(uuid "dac27bac-1806-56bb-aee0-ddc5dd98ab32")
++	)
++	(symbol
++		(lib_id "Device:R")
++		(at 134.62 124.46 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "0d17c00d-e270-5c07-a8a7-54aa2e3c73ff")
++		(property "Reference" "R71"
++			(at 137.52 123.19 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Value" "100k"
++			(at 137.52 125.73 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++				(justify left)
++			)
++		)
++		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
++			(at 134.62 124.46 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 134.62 124.46 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "c2907a7b-6f1d-56bb-9d9d-7c3c35285a44")
++		)
++		(pin "2"
++			(uuid "f55e67f6-f9d6-573c-a60c-2391663c6b74")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/4ada15e7-dc12-5b93-9f7e-9edbf7d97eca"
++					(reference "R71")
++					(unit 1)
++				)
++			)
++		)
++	)
++	(symbol
++		(lib_id "power:GND")
++		(at 134.62 128.27 0)
++		(unit 1)
++		(body_style 1)
++		(exclude_from_sim no)
++		(in_bom yes)
++		(on_board yes)
++		(in_pos_files yes)
++		(dnp no)
++		(uuid "26f4ab55-cd99-5280-9151-b3ab65c1847a")
++		(property "Reference" "#PWR0971"
++			(at 134.62 134.62 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Value" "GND"
++			(at 134.62 133.35 0)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Footprint" ""
++			(at 134.62 128.27 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(property "Datasheet" "~"
++			(at 134.62 128.27 0)
++			(hide yes)
++			(show_name no)
++			(do_not_autoplace no)
++			(effects
++				(font
++					(size 1.27 1.27)
++				)
++			)
++		)
++		(pin "1"
++			(uuid "a8315d45-8cb3-5416-a253-a923a2aab647")
++		)
++		(instances
++			(project "test_project_breakout_device"
++				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/4ada15e7-dc12-5b93-9f7e-9edbf7d97eca"
++					(reference "#PWR0971")
++					(unit 1)
++				)
++			)
++		)
+ 	)
+ 	(symbol
+ 		(lib_id "Device:C")
+@@ -1321,7 +1578,7 @@
+ 		)
+ 	)
+ 	(symbol
+-		(lib_id "Power_Supervisor:TLV810EA29DBZ")
++		(lib_id "Project:TLV809EA29DBZ")
+ 		(at 109.22 90.17 0)
+ 		(unit 1)
+ 		(body_style 1)
+@@ -1342,7 +1599,7 @@
+ 				(justify right)
+ 			)
+ 		)
+-		(property "Value" "TLV810EA29"
++		(property "Value" "TLV809EA29"
+ 			(at 102.87 91.44 0)
+ 			(show_name no)
+ 			(do_not_autoplace no)
+--- a/service_io.kicad_sch
++++ b/service_io.kicad_sch
+@@ -1388,6 +1388,17 @@
+ 		(effects (font (size 1.65 1.65) (bold yes)) (justify left))
+ 		(uuid "cf158759-449d-5c80-a4c0-c8fe6d27bde4")
+ 	)
++	(text "J8   /   External plug options" (exclude_from_sim no) (at 195 115 0) (effects (font (size 2 2)) (justify left)) (uuid "9943cb8c-7d00-5c88-a69a-5edb135c7e77"))
++	(text "RUN   |   Link 7–8 and 9–10 only" (exclude_from_sim no) (at 195 125 0) (effects (font (size 1.7 1.7)) (justify left)) (uuid "c56fa95f-2053-588f-bd74-e974133fc9f9"))
++	(text "Empty header opens both paths." (exclude_from_sim no) (at 195 132 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "c2b983fc-3bff-5a4c-9377-f0424438e6e1"))
++	(text "TEST   |   Link 7–8. Leave 9–10 OPEN." (exclude_from_sim no) (at 195 145 0) (effects (font (size 1.7 1.7)) (justify left)) (uuid "2799a9f8-98c9-5b60-94d6-f969330619f4"))
++	(text "9 to rated dummy load, return to 1 (GND)." (exclude_from_sim no) (at 195 152 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "89635930-a6b3-5e29-993a-f84bfa956478"))
++	(text "10 to 1 clamps J5.1. J5.2 is already GND." (exclude_from_sim no) (at 195 159 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "eefbd132-674f-5713-9b9a-916bd8475437"))
++	(text "J5 stays connected to the sense circuit." (exclude_from_sim no) (at 195 166 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "43bf0e23-ecba-58d3-aa5b-bf600283b638"))
++	(text "Power off and discharge before changing plugs." (exclude_from_sim no) (at 195 179 0) (effects (font (size 1.5 1.5)) (justify left)) (uuid "ac03bbed-1bce-5bda-9e12-b8bb663d1f61"))
++	(text "Do not drive VBAT, OUT_SW or DISCHARGE." (exclude_from_sim no) (at 195 186 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "811e92a5-f650-5260-b636-ae074d2efd8a"))
++	(text "13–15 monitor MCU inputs after isolation." (exclude_from_sim no) (at 195 193 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "aa6ffd31-b5b9-5a4a-8cae-d95189c02728"))
++	(text "Exercise field inputs at J2–J4." (exclude_from_sim no) (at 195 200 0) (effects (font (size 1.4 1.4)) (justify left)) (uuid "b6b6bce2-9a95-5ed3-b104-340829adc3dd"))
+ 	(wire
+ 		(pts
+ 			(xy 139.7 162.56) (xy 129.54 162.56)
+--- a/test_project_breakout_device.kicad_sch
++++ b/test_project_breakout_device.kicad_sch
+@@ -1280,7 +1280,7 @@
+ 				(justify left top)
+ 			)
+ 		)
+-		(pin "CHARGE_EN" output
++		(pin "CHARGE_EN" input
+ 			(at 260.35 58.42 180)
+ 			(uuid "a6df879d-e9f5-5859-a842-51b65910602a")
+ 			(effects
+@@ -1602,7 +1602,7 @@
+ 				(justify left top)
+ 			)
+ 		)
+-		(pin "CHARGE_EN_G" passive
++		(pin "CHARGE_EN_G" input
+ 			(at 330.2 58.42 180)
+ 			(uuid "61f4a601-a863-590e-ac0d-93ed3010242d")
+ 			(effects
+@@ -1920,7 +1920,7 @@
+ 				(justify right)
+ 			)
+ 		)
+-		(pin "CHARGE_EN" passive
++		(pin "CHARGE_EN" output
+ 			(at 229.87 113.03 0)
+ 			(uuid "d4f63032-fd38-54ac-b333-75b810a09bfe")
+ 			(effects
