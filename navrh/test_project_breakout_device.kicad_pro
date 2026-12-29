@@ -8,7 +8,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": "2.0"
+      "sch_revision": ""
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -430,7 +430,7 @@
         "uuid": "0d861c1f-1929-5e66-bcc4-4eb17936266d"
       }
     ],
-    "used_designators": "R62",
+    "used_designators": "#PWR8DFD10,J1,R42,R48,R62,R71,R78-79,R81,D20,#PWR90010,#PWR90018,#PWR90035,#PWR90037-90038,#PWR90040-90041,#PWR90043-90044,#PWR90047,#PWR90049-90050,#PWR90052-90053,#PWR90057-90058,#PWR90062-90069,#PWRCE9C4-5,C19-20,C32-33,C56-61,Q20,#PWR05EF3",
     "variants": []
   },
   "sheets": [
@@ -449,10 +449,6 @@
     [
       "45496bda-7ab5-55bc-a6f6-510e95e6bce1",
       "3. 3V3 + 5V Rails"
-    ],
-    [
-      "4ada15e7-dc12-5b93-9f7e-9edbf7d97eca",
-      "4. UVLO + Charge Enable"
     ],
     [
       "e35a4653-00a8-5c56-bc77-d3940669c76e",
@@ -484,7 +480,7 @@
     ],
     [
       "be6ba82e-6699-5959-a22e-47e1fd8f109e",
-      "12. HV Stage"
+      "04 + 12. HV Stage and UVLO"
     ],
     [
       "eedb9409-0aac-5924-a824-c0857d4bf02b",

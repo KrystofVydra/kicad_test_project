@@ -4,7 +4,9 @@
 	(generator_version "10.0")
 	(uuid "290d7390-2e35-52c1-93e2-08b77c88c43e")
 	(paper "A4")
-	(title_block (title "01   /   External supply and 5 V converter"))
+	(title_block
+		(title "01   /   External supply and 5 V converter")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
@@ -48,6 +50,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -198,6 +211,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_fp_filters" "C_*"
 				(at 0 0 0)
 				(show_name no)
@@ -318,6 +342,17 @@
 			)
 			(property "Datasheet" ""
 				(at 0 1.016 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -678,6 +713,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Manufacturer" "LUTE(陆特)"
 				(at 0 -12.7 0)
 				(show_name no)
@@ -813,6 +859,17 @@
 			)
 			(property "Datasheet" "https://lcsc.com/product-detail/TVS_STMicroelectronics_SMBJ48A-TR_SMBJ48A-TR_C133659.html"
 				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -967,6 +1024,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "Manufacturer" "ST(意法半导体)"
 				(at 0 -12.7 0)
 				(show_name no)
@@ -1103,6 +1171,17 @@
 			)
 			(property "Datasheet" "https://www.lcsc.com/datasheet/C19078014.pdf"
 				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1426,6 +1505,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GND_0_1"
 				(polyline
 					(pts
@@ -1509,6 +1599,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1612,6 +1713,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "VCC_0_1"
 				(polyline
 					(pts
@@ -1672,6 +1784,18 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(text "01   /   External supply and 5 V converter"
+		(exclude_from_sim no)
+		(at 20 20 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "edc8fc37-20ff-5165-ae34-0fad3a71b62d")
 	)
 	(junction
 		(at 152.4 86.36)
@@ -1772,12 +1896,6 @@
 	(no_connect
 		(at 217.17 81.28)
 		(uuid "d8e45148-d9e5-4906-b36f-114a181c3941")
-	)
-	(text "01   /   External supply and 5 V converter"
-		(exclude_from_sim no)
-		(at 20 20 0)
-		(effects (font (size 2.2 2.2) (bold yes)) (justify left))
-		(uuid "edc8fc37-20ff-5165-ae34-0fad3a71b62d")
 	)
 	(wire
 		(pts
@@ -2315,6 +2433,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 236.22 99.06 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a48002b3-6a38-5579-be1a-ec799592f52b")
 		)
@@ -2376,6 +2504,16 @@
 		(property "Datasheet" "~"
 			(at 138.43 92.71 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 138.43 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2450,6 +2588,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 236.22 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "96e18d0c-efe2-5640-8c1b-c2945308806f")
 		)
@@ -2509,6 +2657,16 @@
 		(property "Datasheet" "~"
 			(at 88.9 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2586,6 +2744,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 173.99 109.22 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4caccdf4-9ac4-555e-bebd-58ca806da7c2")
 		)
@@ -2644,6 +2812,16 @@
 		(property "Datasheet" "~"
 			(at 88.9 95.25 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 88.9 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2711,6 +2889,16 @@
 		(property "Datasheet" "~"
 			(at 147.32 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2789,6 +2977,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 100.33 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2d2003db-3bd5-5142-b42b-716ff686f444")
 		)
@@ -2850,6 +3048,16 @@
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C19078014.pdf"
 			(at 199.39 90.17 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 199.39 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2956,6 +3164,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 259.08 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "5b145490-df10-5b80-be1e-0f2fff494a72")
 		)
@@ -3014,6 +3232,16 @@
 		(property "Datasheet" "~"
 			(at 114.3 97.79 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 114.3 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3081,6 +3309,16 @@
 		(property "Datasheet" "~"
 			(at 226.06 99.06 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 226.06 99.06 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3158,6 +3396,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 39.37 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "47bd3c4a-692f-575c-a348-cf71510cec76")
 		)
@@ -3215,6 +3463,16 @@
 		(property "Datasheet" "https://lcsc.com/product-detail/_STMicroelectronics_STPS3H100UF_STPS3H100UF_C155643.html"
 			(at 72.39 86.36 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 72.39 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3292,6 +3550,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 127 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3fea1c52-82de-5e8d-b01d-5494fd8baaca")
 		)
@@ -3350,6 +3618,16 @@
 		(property "Datasheet" "~"
 			(at 254 113.03 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 254 113.03 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3423,6 +3701,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 114.3 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f6546fc8-5fbf-5309-ade6-63da2411f76a")
 		)
@@ -3483,6 +3771,16 @@
 		(property "Datasheet" "~"
 			(at 133.35 88.9 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 133.35 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3566,6 +3864,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 100.33 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "811283b2-270b-5a63-beac-0167618ef7e8")
 		)
@@ -3626,6 +3934,16 @@
 		(property "Datasheet" "~"
 			(at 173.99 104.14 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 173.99 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3703,6 +4021,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 236.22 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8e616c82-1086-519a-8fac-21eac6e37a86")
 		)
@@ -3761,6 +4089,16 @@
 		(property "Datasheet" "~"
 			(at 147.32 95.25 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 147.32 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3835,6 +4173,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 181.61 102.87 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "110313f2-9551-5559-8e14-00b343436f44")
 		)
@@ -3893,6 +4241,16 @@
 		(property "Datasheet" "~"
 			(at 29.21 86.36 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 29.21 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3961,6 +4319,16 @@
 		(property "Datasheet" "https://www.lcsc.com/datasheet/C19078738.pdf"
 			(at 52.07 86.36 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 52.07 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

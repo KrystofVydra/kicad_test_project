@@ -4,7 +4,9 @@
 	(generator_version "10.0")
 	(uuid "1966d686-e279-5783-9cf1-42773749cdbc")
 	(paper "A4")
-	(title_block (title "13   /   Battery discharge"))
+	(title_block
+		(title "13   /   Battery discharge")
+	)
 	(lib_symbols
 		(symbol "Device:R"
 			(pin_numbers
@@ -50,6 +52,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -179,6 +192,17 @@
 						(size 1.27 1.27)
 					)
 					(justify left)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(property "ki_fp_filters" "TO?92*Inline*Narrow*"
@@ -357,6 +381,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GND_0_1"
 				(polyline
 					(pts
@@ -450,6 +485,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "VCC_0_1"
 				(polyline
 					(pts
@@ -511,6 +557,18 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "13   /   Battery discharge"
+		(exclude_from_sim no)
+		(at 20 20 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "f1b101ce-7692-5882-8570-285861ca7f36")
+	)
 	(junction
 		(at 167.64 109.22)
 		(diameter 0)
@@ -528,12 +586,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c98ddd3d-47df-4f08-9389-f3949dee7ece")
-	)
-	(text "13   /   Battery discharge"
-		(exclude_from_sim no)
-		(at 20 20 0)
-		(effects (font (size 2.2 2.2) (bold yes)) (justify left))
-		(uuid "f1b101ce-7692-5882-8570-285861ca7f36")
 	)
 	(wire
 		(pts
@@ -749,6 +801,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 147.32 85.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b5801574-e477-4a78-9bd0-1365ce4cb982")
 		)
@@ -811,6 +873,16 @@
 		(property "Datasheet" "~"
 			(at 134.62 85.09 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -889,6 +961,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 147.32 95.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4f802a40-3d4d-5518-b6fe-e690977968fc")
 		)
@@ -950,6 +1032,16 @@
 		(property "Datasheet" "~"
 			(at 167.64 69.85 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1024,6 +1116,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 167.64 119.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b4481658-abfb-565e-b1ff-12a0866f3604")
 		)
@@ -1090,6 +1192,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 147.32 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16d32996-e039-5cf4-a02e-ccee2706e559")
 		)
@@ -1148,6 +1260,16 @@
 		(property "Datasheet" "~"
 			(at 134.62 90.17 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 134.62 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1223,6 +1345,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 167.64 87.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "771a4c72-1b21-5e3f-83b0-0f311283ded1")
 		)
@@ -1288,6 +1420,16 @@
 		(property "Datasheet" "~"
 			(at 167.64 114.3 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 167.64 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

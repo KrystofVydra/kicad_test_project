@@ -4,7 +4,9 @@
 	(generator_version "10.0")
 	(uuid "3ea30774-a7e9-5c98-b29a-f3b62592c9f0")
 	(paper "A4")
-	(title_block (title "05   /   Voltage and temperature sensing"))
+	(title_block
+		(title "05   /   Voltage and temperature sensing")
+	)
 	(lib_symbols
 		(symbol "Device:C"
 			(pin_numbers
@@ -52,6 +54,17 @@
 				)
 			)
 			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -193,6 +206,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_fp_filters" "R_*"
 				(at 0 0 0)
 				(show_name no)
@@ -314,6 +338,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "GND_0_1"
 				(polyline
 					(pts
@@ -407,6 +442,17 @@
 					)
 				)
 			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "VCC_0_1"
 				(polyline
 					(pts
@@ -467,6 +513,90 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(text "05   /   Voltage and temperature sensing"
+		(exclude_from_sim no)
+		(at 20 20 0)
+		(effects
+			(font
+				(size 2.2 2.2)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "26bec9f1-f389-59be-a8a6-a6abc1b0819c")
+	)
+	(text "Storage"
+		(exclude_from_sim no)
+		(at 174 73 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "30d9b251-b76a-5d42-ab08-1d251b3b3cfb")
+	)
+	(text "Battery"
+		(exclude_from_sim no)
+		(at 72 31 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "3b231d3a-34f4-5ece-9073-c6573220cf5b")
+	)
+	(text "HV link"
+		(exclude_from_sim no)
+		(at 174 115 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "42bb1d89-1c7f-53ce-bad1-5acde9ff77ca")
+	)
+	(text "Temperature"
+		(exclude_from_sim no)
+		(at 62 73 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "7d8a6967-2332-52da-ac39-f3acba141ccd")
+	)
+	(text "System supply"
+		(exclude_from_sim no)
+		(at 184 31 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "89d9115f-2ce5-532d-81c4-79f24afa7c50")
+	)
+	(text "Switched storage"
+		(exclude_from_sim no)
+		(at 62 115 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(bold yes)
+			)
+			(justify left)
+		)
+		(uuid "dde82252-0e59-5809-992a-7c9efe5bf048")
 	)
 	(junction
 		(at 104.14 97.79)
@@ -539,48 +669,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fdb4d8d4-c086-535c-a045-574dd647e689")
-	)
-	(text "05   /   Voltage and temperature sensing"
-		(exclude_from_sim no)
-		(at 20 20 0)
-		(effects (font (size 2.2 2.2) (bold yes)) (justify left))
-		(uuid "26bec9f1-f389-59be-a8a6-a6abc1b0819c")
-	)
-	(text "Battery"
-		(exclude_from_sim no)
-		(at 72 31 0)
-		(effects (font (size 1.65 1.65) (bold yes)) (justify left))
-		(uuid "3b231d3a-34f4-5ece-9073-c6573220cf5b")
-	)
-	(text "System supply"
-		(exclude_from_sim no)
-		(at 184 31 0)
-		(effects (font (size 1.65 1.65) (bold yes)) (justify left))
-		(uuid "89d9115f-2ce5-532d-81c4-79f24afa7c50")
-	)
-	(text "Temperature"
-		(exclude_from_sim no)
-		(at 62 73 0)
-		(effects (font (size 1.65 1.65) (bold yes)) (justify left))
-		(uuid "7d8a6967-2332-52da-ac39-f3acba141ccd")
-	)
-	(text "Storage"
-		(exclude_from_sim no)
-		(at 174 73 0)
-		(effects (font (size 1.65 1.65) (bold yes)) (justify left))
-		(uuid "30d9b251-b76a-5d42-ab08-1d251b3b3cfb")
-	)
-	(text "Switched storage"
-		(exclude_from_sim no)
-		(at 62 115 0)
-		(effects (font (size 1.65 1.65) (bold yes)) (justify left))
-		(uuid "dde82252-0e59-5809-992a-7c9efe5bf048")
-	)
-	(text "HV link"
-		(exclude_from_sim no)
-		(at 174 115 0)
-		(effects (font (size 1.65 1.65) (bold yes)) (justify left))
-		(uuid "42bb1d89-1c7f-53ce-bad1-5acde9ff77ca")
 	)
 	(wire
 		(pts
@@ -1104,6 +1192,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 198.12 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "12869381-883f-57cd-88fc-b1db3bd6ba87")
 		)
@@ -1163,6 +1261,16 @@
 		(property "Datasheet" "~"
 			(at 198.12 146.05 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1241,6 +1349,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 198.12 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea1f06e4-4f45-59d4-9bd7-5181f9f26cae")
 		)
@@ -1310,6 +1428,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 104.14 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4525e863-1618-5543-9e21-8008c2b76ce1")
 		)
@@ -1369,6 +1497,16 @@
 		(property "Datasheet" "~"
 			(at 87.63 146.05 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 146.05 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1446,6 +1584,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 198.12 41.91 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "07a03287-829d-5bbb-9a2f-f53fdd212ac1")
 		)
@@ -1504,6 +1652,16 @@
 		(property "Datasheet" "~"
 			(at 104.14 109.22 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1578,6 +1736,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 87.63 83.82 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "01364116-70e3-57cf-b448-7b31dbac9d50")
 		)
@@ -1636,6 +1804,16 @@
 		(property "Datasheet" "~"
 			(at 87.63 41.91 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1703,6 +1881,16 @@
 		(property "Datasheet" "~"
 			(at 214.63 143.51 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1780,6 +1968,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 87.63 111.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "db662d56-60e0-52dc-9419-1382c62e7474")
 		)
@@ -1839,6 +2037,16 @@
 		(property "Datasheet" "~"
 			(at 87.63 91.44 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 91.44 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1917,6 +2125,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 104.14 101.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7c74cd41-c67f-54cc-b999-fe4c723d8c39")
 		)
@@ -1986,6 +2204,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 104.14 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "463f5e38-1a30-5972-b3b8-bd85564b5706")
 		)
@@ -2045,6 +2273,16 @@
 		(property "Datasheet" "~"
 			(at 87.63 134.62 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 134.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2123,6 +2361,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 87.63 49.53 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "908bd32c-a4c2-5bd1-8853-d5b218dee103")
 		)
@@ -2185,6 +2433,16 @@
 		(property "Datasheet" "~"
 			(at 198.12 104.14 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2262,6 +2520,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 214.63 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0d7c5c8e-48ec-501b-863f-9f80fbe964b9")
 		)
@@ -2320,6 +2588,16 @@
 		(property "Datasheet" "~"
 			(at 198.12 111.76 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2394,6 +2672,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 87.63 153.67 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a7e4284e-0850-5e8e-89e8-cb87275d707b")
 		)
@@ -2452,6 +2740,16 @@
 		(property "Datasheet" "~"
 			(at 198.12 83.82 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2526,6 +2824,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 214.63 67.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "492e529a-517a-5444-b224-f6da4ca54409")
 		)
@@ -2584,6 +2892,16 @@
 		(property "Datasheet" "~"
 			(at 214.63 109.22 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 109.22 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2651,6 +2969,16 @@
 		(property "Datasheet" "~"
 			(at 214.63 101.6 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 101.6 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2728,6 +3056,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 87.63 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "061c18c8-c0c9-57a4-9e4d-6c271ce4abcd")
 		)
@@ -2787,6 +3125,16 @@
 		(property "Datasheet" "~"
 			(at 214.63 59.69 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 214.63 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2865,6 +3213,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 198.12 134.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "faa4ef52-9a15-52eb-9207-a8be66e999fa")
 		)
@@ -2934,6 +3292,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 198.12 69.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e8c99d16-ef4d-5683-bc45-22796e95bbcd")
 		)
@@ -2993,6 +3361,16 @@
 		(property "Datasheet" "~"
 			(at 87.63 62.23 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 87.63 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3071,6 +3449,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 87.63 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f69379db-92e6-58bb-b6f5-0d836a8f93d3")
 		)
@@ -3133,6 +3521,16 @@
 		(property "Datasheet" "~"
 			(at 104.14 59.69 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 104.14 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3211,6 +3609,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 198.12 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "be37dad5-f419-5f66-bbb4-9687292ff298")
 		)
@@ -3281,6 +3689,16 @@
 				)
 			)
 		)
+		(property "Description" ""
+			(at 104.14 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "7fbb586f-01d9-520a-9335-2863f8eb86e6")
 		)
@@ -3343,6 +3761,16 @@
 		(property "Datasheet" "~"
 			(at 198.12 49.53 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 198.12 49.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
