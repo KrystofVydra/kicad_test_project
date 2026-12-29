@@ -1433,7 +1433,6 @@
 		(effects
 			(font
 				(size 1.55 1.55)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -1445,7 +1444,6 @@
 		(effects
 			(font
 				(size 1.55 1.55)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -1468,7 +1466,6 @@
 		(effects
 			(font
 				(size 1.55 1.55)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -1491,7 +1488,6 @@
 		(effects
 			(font
 				(size 1.55 1.55)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -1503,7 +1499,6 @@
 		(effects
 			(font
 				(size 2.2 2.2)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -1603,7 +1598,6 @@
 		(effects
 			(font
 				(size 1.55 1.55)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -1656,7 +1650,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 133.35) (xy 264.16 144.78)
+			(xy 262.89 123.19) (xy 262.89 120.65)
 		)
 		(stroke
 			(width 0)
@@ -1666,7 +1660,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 85.09) (xy 264.16 96.52)
+			(xy 262.89 85.09) (xy 262.89 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1676,7 +1670,7 @@
 	)
 	(wire
 		(pts
-			(xy 254 65.405) (xy 262.89 65.405)
+			(xy 254 66.04) (xy 262.89 66.04)
 		)
 		(stroke
 			(width 0)
@@ -1686,7 +1680,7 @@
 	)
 	(wire
 		(pts
-			(xy 264.16 109.22) (xy 264.16 120.65)
+			(xy 262.89 104.14) (xy 262.89 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1826,7 +1820,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 85.09) (xy 264.16 85.09)
+			(xy 254 85.09) (xy 262.89 85.09)
 		)
 		(stroke
 			(width 0)
@@ -1866,7 +1860,7 @@
 	)
 	(wire
 		(pts
-			(xy 262.89 65.405) (xy 262.89 62.865)
+			(xy 262.89 66.04) (xy 262.89 63.5)
 		)
 		(stroke
 			(width 0)
@@ -1896,7 +1890,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 133.35) (xy 264.16 133.35)
+			(xy 254 123.19) (xy 262.89 123.19)
 		)
 		(stroke
 			(width 0)
@@ -1966,7 +1960,7 @@
 	)
 	(wire
 		(pts
-			(xy 252.73 109.22) (xy 264.16 109.22)
+			(xy 254 104.14) (xy 262.89 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2293,7 +2287,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 252.73 109.22 0)
+		(at 254 104.14 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2303,7 +2298,7 @@
 		(dnp no)
 		(uuid "11d944b3-8cd8-5fb2-a517-80b9b60fb9bb")
 		(property "Reference" "TP2"
-			(at 256.23 103.02 0)
+			(at 250.5 97.94 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2314,7 +2309,7 @@
 			)
 		)
 		(property "Value" "+24V0"
-			(at 256.23 105.82 0)
+			(at 250.5 100.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2380,25 +2375,23 @@
 		(dnp no)
 		(uuid "12551f18-fe12-59ff-ba93-3c5a3f971eb2")
 		(property "Reference" "J8"
-			(at 59.31 106.42 0)
+			(at 68.58 106.345 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "SERVICE 2x8"
-			(at 73.31 106.42 0)
+			(at 68.58 108.495 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical"
@@ -2513,7 +2506,7 @@
 			)
 		)
 		(property "Value" "+3V3_MCU"
-			(at 125.73 51.435 0)
+			(at 125.73 51.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2568,7 +2561,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 252.73 85.09 0)
+		(at 254 85.09 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2578,7 +2572,7 @@
 		(dnp no)
 		(uuid "6a9e3e07-0ec8-5b78-9ee2-9dd096d05fb7")
 		(property "Reference" "TP1"
-			(at 256.23 78.89 0)
+			(at 250.5 78.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2589,7 +2583,7 @@
 			)
 		)
 		(property "Value" "+3V3_MCU"
-			(at 256.23 81.69 0)
+			(at 250.5 81.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2655,7 +2649,7 @@
 		(dnp no)
 		(uuid "70f27b5e-94fb-592f-8dc8-5d1b0626a17d")
 		(property "Reference" "J9"
-			(at 64.73 165.91 0)
+			(at 65.23 166.635 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2666,7 +2660,7 @@
 			)
 		)
 		(property "Value" "DISCHARGE"
-			(at 64.73 168.91 0)
+			(at 65.23 168.785 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2722,7 +2716,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 264.16 96.52 0)
+		(at 262.89 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2743,7 +2737,7 @@
 			)
 		)
 		(property "Value" "+3V3_MCU"
-			(at 264.16 92.075 0)
+			(at 262.89 78.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2819,7 +2813,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 49.53 78.74 0)
+			(at 49.53 77.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2874,7 +2868,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 264.16 120.65 0)
+		(at 262.89 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2895,7 +2889,7 @@
 			)
 		)
 		(property "Value" "+24V0"
-			(at 264.16 116.205 0)
+			(at 262.89 97.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2971,7 +2965,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 121.92 78.74 0)
+			(at 121.92 77.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3026,7 +3020,8 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 252.73 133.35 0)
+		(at 254 123.19 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3036,7 +3031,7 @@
 		(dnp no)
 		(uuid "c1906c50-eb78-5cb7-81e8-025c3afb66a5")
 		(property "Reference" "TP3"
-			(at 256.23 127.15 0)
+			(at 250.5 116.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3047,7 +3042,7 @@
 			)
 		)
 		(property "Value" "FET_VDD"
-			(at 256.23 129.95 0)
+			(at 250.5 119.79 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3124,7 +3119,7 @@
 			)
 		)
 		(property "Value" "+3V3_MCU"
-			(at 49.53 42.545 0)
+			(at 49.53 42.89 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3179,7 +3174,7 @@
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
-		(at 254 65.405 0)
+		(at 254 66.04 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3190,7 +3185,7 @@
 		(dnp no)
 		(uuid "dd0cd03b-af9a-57cd-93eb-7deab8a5ad7d")
 		(property "Reference" "TP0"
-			(at 250.5 59.205 0)
+			(at 250.5 59.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3201,7 +3196,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 250.5 62.005 0)
+			(at 250.5 62.64 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3267,7 +3262,7 @@
 		(dnp no)
 		(uuid "e49c3f71-8bca-5097-a970-7293d1d1d619")
 		(property "Reference" "J7"
-			(at 149.55 59 0)
+			(at 149.55 59.425 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3278,7 +3273,7 @@
 			)
 		)
 		(property "Value" "SERVICE UART 3V3"
-			(at 149.55 62 0)
+			(at 149.55 61.575 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3343,7 +3338,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 264.16 144.78 0)
+		(at 262.89 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3364,7 +3359,7 @@
 			)
 		)
 		(property "Value" "FET_VDD"
-			(at 264.16 140.335 0)
+			(at 262.89 116.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3419,7 +3414,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 262.89 62.865 0)
+		(at 262.89 63.5 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -3441,7 +3436,7 @@
 			)
 		)
 		(property "Value" "VDD"
-			(at 262.89 58.42 0)
+			(at 262.89 59.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3506,7 +3501,7 @@
 		(dnp no)
 		(uuid "f8e1441f-e10a-5bb0-a800-016888ab0f48")
 		(property "Reference" "J6"
-			(at 54.61 47.67 0)
+			(at 56.77 48.055 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3516,7 +3511,7 @@
 			)
 		)
 		(property "Value" "TC2030 SWD"
-			(at 54.61 49.97 0)
+			(at 56.77 50.205 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/workspace/kicad_test_project/navrh/test_project_breakout_device.kicad_sch</source>
-    <date>2026-12-29T19:55:00</date>
+    <date>2026-12-29T21:51:49</date>
     <tool>Eeschema 10.0.9+1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -522,7 +522,7 @@
         <field name="Datasheet">~</field>
         <field name="Description"/>
       </fields>
-      <libsource lib="Device" part="Filter_EMI_CommonMode" description=""/>
+      <libsource lib="Project" part="CMC_Up" description=""/>
       <property name="Sheetname" value="1. Power Entry + 5V"/>
       <property name="Sheetfile" value="pwr_entry.kicad_sch"/>
       <property name="ki_fp_filters" value="L_* L_CommonMode*"/>
@@ -704,35 +704,11 @@
       <property name="Sheetname" value="2. Power Select + Mux"/>
       <property name="Sheetfile" value="pwr_select.kicad_sch"/>
       <sheetpath names="/2. Power Select + Mux/" tstamps="/05ef9d3f-7a0e-5ea7-8e51-a0bfe580c890/"/>
-      <tstamps>48b25015-d2e7-59dc-9a2b-25eddb94601e</tstamps>
+      <tstamps>5fc9704b-0e70-47ee-9005-07aad750bed7</tstamps>
       <units>
         <unit name="A">
           <pins>
             <pin num="1"/>
-            <pin num="2"/>
-          </pins>
-        </unit>
-      </units>
-    </comp>
-    <comp ref="Q0">
-      <value>AOSS21115C</value>
-      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
-      <datasheet>C3290038</datasheet>
-      <fields>
-        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
-        <field name="Datasheet">C3290038</field>
-        <field name="Description"/>
-      </fields>
-      <libsource lib="personal_footprint" part="AOSS21115C" description=""/>
-      <property name="Sheetname" value="2. Power Select + Mux"/>
-      <property name="Sheetfile" value="pwr_select.kicad_sch"/>
-      <sheetpath names="/2. Power Select + Mux/" tstamps="/05ef9d3f-7a0e-5ea7-8e51-a0bfe580c890/"/>
-      <tstamps>e6e3777d-ff1e-570a-89c2-e9dbd1b7e62a</tstamps>
-      <units>
-        <unit name="A">
-          <pins>
-            <pin num="1"/>
-            <pin num="3"/>
             <pin num="2"/>
           </pins>
         </unit>
@@ -762,25 +738,25 @@
         </unit>
       </units>
     </comp>
-    <comp ref="R0">
-      <value>1M</value>
-      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
-      <datasheet>~</datasheet>
+    <comp ref="Q20">
+      <value>AOSS21115C</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>C3290038</datasheet>
       <fields>
-        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
-        <field name="Datasheet">~</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">C3290038</field>
         <field name="Description"/>
       </fields>
-      <libsource lib="Device" part="R" description=""/>
+      <libsource lib="personal_footprint" part="AOSS21115C" description=""/>
       <property name="Sheetname" value="2. Power Select + Mux"/>
       <property name="Sheetfile" value="pwr_select.kicad_sch"/>
-      <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/2. Power Select + Mux/" tstamps="/05ef9d3f-7a0e-5ea7-8e51-a0bfe580c890/"/>
-      <tstamps>42134551-f5fc-5fb6-9d3c-36de7359a624</tstamps>
+      <tstamps>a3e4d58d-2a0e-4e8f-832e-4b3bbe4a31ae</tstamps>
       <units>
         <unit name="A">
           <pins>
             <pin num="1"/>
+            <pin num="3"/>
             <pin num="2"/>
           </pins>
         </unit>
@@ -849,6 +825,30 @@
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/2. Power Select + Mux/" tstamps="/05ef9d3f-7a0e-5ea7-8e51-a0bfe580c890/"/>
       <tstamps>7c0dd945-98d1-53db-b0c2-96cd11e3e2de</tstamps>
+      <units>
+        <unit name="A">
+          <pins>
+            <pin num="1"/>
+            <pin num="2"/>
+          </pins>
+        </unit>
+      </units>
+    </comp>
+    <comp ref="R81">
+      <value>1M</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <datasheet>~</datasheet>
+      <fields>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet">~</field>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="R" description=""/>
+      <property name="Sheetname" value="2. Power Select + Mux"/>
+      <property name="Sheetfile" value="pwr_select.kicad_sch"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/2. Power Select + Mux/" tstamps="/05ef9d3f-7a0e-5ea7-8e51-a0bfe580c890/"/>
+      <tstamps>8a047467-2838-401a-90f4-a5aa1c6050ad</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2088,14 +2088,16 @@
       <value>BLM21PG221</value>
       <footprint>easyeda2kicad:L0805</footprint>
       <datasheet>https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</datasheet>
+      <description>Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz</description>
       <fields>
         <field name="Footprint">easyeda2kicad:L0805</field>
         <field name="Datasheet">https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</field>
-        <field name="Description"/>
+        <field name="Description">Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz</field>
       </fields>
-      <libsource lib="easyeda2kicad" part="BLM21PG221SN1D" description=""/>
+      <libsource lib="Device" part="L" description=""/>
       <property name="Sheetname" value="7. Input Channel 1"/>
       <property name="Sheetfile" value="in_ch.kicad_sch"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
       <sheetpath names="/7. Input Channel 1/" tstamps="/02c45ad4-d0c8-567e-9c70-efcefb5709ba/"/>
       <tstamps>07527567-288c-5deb-bb21-2d979b60dfab</tstamps>
       <units>
@@ -2351,14 +2353,16 @@
       <value>BLM21PG221</value>
       <footprint>easyeda2kicad:L0805</footprint>
       <datasheet>https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</datasheet>
+      <description>Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz</description>
       <fields>
         <field name="Footprint">easyeda2kicad:L0805</field>
         <field name="Datasheet">https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</field>
-        <field name="Description"/>
+        <field name="Description">Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz</field>
       </fields>
-      <libsource lib="easyeda2kicad" part="BLM21PG221SN1D" description=""/>
+      <libsource lib="Device" part="L" description=""/>
       <property name="Sheetname" value="8. Input Channel 2"/>
       <property name="Sheetfile" value="in_ch.kicad_sch"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
       <sheetpath names="/8. Input Channel 2/" tstamps="/42338ae3-3c26-5705-a42b-668c0e965f58/"/>
       <tstamps>07527567-288c-5deb-bb21-2d979b60dfab</tstamps>
       <units>
@@ -2614,14 +2618,16 @@
       <value>BLM21PG221</value>
       <footprint>easyeda2kicad:L0805</footprint>
       <datasheet>https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</datasheet>
+      <description>Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz</description>
       <fields>
         <field name="Footprint">easyeda2kicad:L0805</field>
         <field name="Datasheet">https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</field>
-        <field name="Description"/>
+        <field name="Description">Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz</field>
       </fields>
-      <libsource lib="easyeda2kicad" part="BLM21PG221SN1D" description=""/>
+      <libsource lib="Device" part="L" description=""/>
       <property name="Sheetname" value="9. Input Channel 3"/>
       <property name="Sheetfile" value="in_ch.kicad_sch"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
       <sheetpath names="/9. Input Channel 3/" tstamps="/e5ba4895-867d-5fdd-998f-51e268775e0c/"/>
       <tstamps>07527567-288c-5deb-bb21-2d979b60dfab</tstamps>
       <units>
@@ -2792,7 +2798,7 @@
       <property name="Sheetfile" value="mcu_core.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/10. MCU Core/" tstamps="/ce9cac89-0992-5625-a9a1-2b3cd3bb5fba/"/>
-      <tstamps>3017e39b-25c9-5bee-b00d-472ed69fe2ea</tstamps>
+      <tstamps>487002ea-229e-4dff-8a32-4518affc9e4c</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -2816,7 +2822,7 @@
       <property name="Sheetfile" value="mcu_core.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/10. MCU Core/" tstamps="/ce9cac89-0992-5625-a9a1-2b3cd3bb5fba/"/>
-      <tstamps>8643ed1a-9f5f-5aed-8066-13f733306d90</tstamps>
+      <tstamps>33eb98cf-9315-4a44-9e9c-96b5913a4b41</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -3394,7 +3400,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>16972711-392a-5089-a983-ea3deae09538</tstamps>
+      <tstamps>e550f79e-c06a-4dbd-9a17-139165a8d6d7</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -3418,7 +3424,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>00ad7ccf-f19e-57d5-88e8-1be4cfbc30e4</tstamps>
+      <tstamps>c25fe6ae-cc30-4ba9-bd3c-7525e1b14381</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -3682,7 +3688,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>884c6035-7034-5538-919f-66c436742b6c</tstamps>
+      <tstamps>d3b842b2-08cf-4657-93fa-5b774d3a5121</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -3706,7 +3712,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>02f90099-5f1b-5127-9382-aff54bf89fad</tstamps>
+      <tstamps>7895e649-2a12-4020-bba2-1b7c0133f041</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -3730,7 +3736,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>cb561275-c7f1-5755-8751-88f91564398c</tstamps>
+      <tstamps>cb720164-406b-4a94-a5ed-4d393d10e888</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -3754,7 +3760,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>40fb3c7b-0d05-54ed-b958-7a0a7912ee77</tstamps>
+      <tstamps>aa5bf56c-d2f1-4d9b-85a4-6c79e609a831</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -3778,7 +3784,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="C_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>47908c6c-5099-541d-ab20-fa9c5f7664cd</tstamps>
+      <tstamps>78f41162-aaec-4b71-a67c-dd20d1452e97</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -4031,14 +4037,16 @@
       <value>BLM21PG221</value>
       <footprint>easyeda2kicad:L0805</footprint>
       <datasheet>https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</datasheet>
+      <description>Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz</description>
       <fields>
         <field name="Footprint">easyeda2kicad:L0805</field>
         <field name="Datasheet">https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</field>
-        <field name="Description"/>
+        <field name="Description">Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz</field>
       </fields>
-      <libsource lib="easyeda2kicad" part="BLM21PG221SN1D" description=""/>
+      <libsource lib="Device" part="L" description=""/>
       <property name="Sheetname" value="04 + 12. HV Stage and UVLO"/>
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
+      <property name="ki_fp_filters" value="Choke_* *Coil* Inductor_* L_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
       <tstamps>37b0fb52-444e-562b-bf0a-f7e6b95094b5</tstamps>
       <units>
@@ -4376,7 +4384,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>f81ed1e9-3147-5a5b-b84f-e292321ba457</tstamps>
+      <tstamps>0f94ceb8-228e-4fe1-ba3d-148c0c6f53ae</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -4520,7 +4528,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>92bfa372-79d6-57d1-a0c5-32173f0cbc1d</tstamps>
+      <tstamps>3e478337-b4da-42aa-8aff-9f1d60947a0c</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -4808,7 +4816,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>0d17c00d-e270-5c07-a8a7-54aa2e3c73ff</tstamps>
+      <tstamps>09a63d32-d1e5-4d97-916d-cbe5ab226527</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -4904,7 +4912,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>b3a7ee38-d991-5942-9981-62795b66775b</tstamps>
+      <tstamps>e878f699-405e-4e06-b1e6-bd785b71b125</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -4928,7 +4936,7 @@
       <property name="Sheetfile" value="hv_stage.kicad_sch"/>
       <property name="ki_fp_filters" value="R_*"/>
       <sheetpath names="/04 + 12. HV Stage and UVLO/" tstamps="/be6ba82e-6699-5959-a22e-47e1fd8f109e/"/>
-      <tstamps>072ce86d-535e-5f37-8b85-dc2a73a75c19</tstamps>
+      <tstamps>2fe6ce38-0204-4d5d-856f-c519764cb93d</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -5686,7 +5694,7 @@
       <property name="Sheetfile" value="feedback.kicad_sch"/>
       <property name="ki_fp_filters" value="TO-???* *_Diode_* *SingleDiode* D_*"/>
       <sheetpath names="/15. Status LEDs + Buzzer/" tstamps="/8dfd8ada-8f71-5d55-9556-431dd71cbe1c/"/>
-      <tstamps>4b113aff-c1d5-54a3-a763-6c86691b2338</tstamps>
+      <tstamps>4acf164d-18f0-4400-979b-657b4cde643c</tstamps>
       <units>
         <unit name="A">
           <pins>
@@ -6171,25 +6179,6 @@
         <pin num="2" name="A" type="passive"/>
       </pins>
     </libpart>
-    <libpart lib="Device" part="Filter_EMI_CommonMode">
-      <footprints>
-        <fp>L_*</fp>
-        <fp>L_CommonMode*</fp>
-      </footprints>
-      <fields>
-        <field name="Reference">FL</field>
-        <field name="Value">Filter_EMI_CommonMode</field>
-        <field name="Footprint"/>
-        <field name="Datasheet"/>
-        <field name="Description"/>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="passive"/>
-        <pin num="2" name="2" type="passive"/>
-        <pin num="3" name="3" type="passive"/>
-        <pin num="4" name="4" type="passive"/>
-      </pins>
-    </libpart>
     <libpart lib="Device" part="L">
       <footprints>
         <fp>Choke_*</fp>
@@ -6375,6 +6364,25 @@
         <pin num="11" name="GND" type="passive"/>
       </pins>
     </libpart>
+    <libpart lib="Project" part="CMC_Up">
+      <footprints>
+        <fp>L_*</fp>
+        <fp>L_CommonMode*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">L</field>
+        <field name="Value">CMC_Up</field>
+        <field name="Footprint"/>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+        <pin num="2" name="2" type="passive"/>
+        <pin num="3" name="3" type="passive"/>
+        <pin num="4" name="4" type="passive"/>
+      </pins>
+    </libpart>
     <libpart lib="Project" part="Conn_SWD_TagConnect_TC2030-NL">
       <docs>https://www.tag-connect.com/wp-content/uploads/bsk-pdf-manager/TC2030-CTX_1.pdf</docs>
       <footprints>
@@ -6527,21 +6535,6 @@
         <pin num="1" name="1" type="unspecified"/>
         <pin num="2" name="2" type="unspecified"/>
         <pin num="3" name="3" type="unspecified"/>
-      </pins>
-    </libpart>
-    <libpart lib="easyeda2kicad" part="BLM21PG221SN1D">
-      <docs>https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</docs>
-      <fields>
-        <field name="Reference">L</field>
-        <field name="Value">BLM21PG221SN1D</field>
-        <field name="Footprint">easyeda2kicad:L0805</field>
-        <field name="Datasheet">https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html</field>
-        <field name="Description"/>
-        <field name="LCSC Part">C85840</field>
-      </fields>
-      <pins>
-        <pin num="1" name="1" type="unspecified"/>
-        <pin num="2" name="2" type="unspecified"/>
       </pins>
     </libpart>
     <libpart lib="easyeda2kicad" part="BS-10-B2AA010">
@@ -7022,7 +7015,7 @@
     </net>
     <net code="9" name="/2. Power Select + Mux/5V_SW" class="Default">
       <node ref="C6" pin="1" pintype="passive"/>
-      <node ref="Q0" pin="3" pinfunction="D_3" pintype="passive"/>
+      <node ref="Q20" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R2" pin="1" pintype="passive"/>
       <node ref="U1" pin="3" pinfunction="VIN1_3" pintype="unspecified"/>
       <node ref="U1" pin="5" pinfunction="MODE_5" pintype="unspecified"/>
@@ -7116,7 +7109,7 @@
     </net>
     <net code="26" name="/04 + 12. HV Stage and UVLO/OUTPUT_P" class="Default">
       <node ref="J8" pin="12" pinfunction="Pin_12_12" pintype="passive"/>
-      <node ref="L7" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="L7" pin="1" pinfunction="1_1" pintype="passive"/>
       <node ref="R56" pin="2" pintype="passive"/>
     </net>
     <net code="27" name="/04 + 12. HV Stage and UVLO/OUTPUT_PRE" class="Default">
@@ -7129,7 +7122,7 @@
       <node ref="U9" pin="27" pinfunction="PB15_27" pintype="bidirectional"/>
     </net>
     <net code="29" name="/04 + 12. HV Stage and UVLO/OUT_EN2" class="Default">
-      <node ref="R79" pin="1" pintype="passive"/>
+      <node ref="R79" pin="2" pintype="passive"/>
       <node ref="U18" pin="2" pintype="input"/>
       <node ref="U9" pin="30" pinfunction="PC6_30" pintype="bidirectional"/>
     </net>
@@ -7140,7 +7133,7 @@
     </net>
     <net code="31" name="/04 + 12. HV Stage and UVLO/PULSE_OUT" class="Default">
       <node ref="J8" pin="9" pinfunction="Pin_9_9" pintype="passive"/>
-      <node ref="L7" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="L7" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
     <net code="32" name="/04 + 12. HV Stage and UVLO/VDD_OK" class="Default">
       <node ref="U14" pin="1" pintype="input"/>
@@ -7149,7 +7142,7 @@
     </net>
     <net code="33" name="/7. Input Channel 1/IN+" class="Default">
       <node ref="J2" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
-      <node ref="L3" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="L3" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
     <net code="34" name="/7. Input Channel 1/IN-" class="Default">
       <node ref="D5" pin="2" pinfunction="A2_2" pintype="passive"/>
@@ -7159,7 +7152,7 @@
     </net>
     <net code="35" name="/8. Input Channel 2/IN+" class="Default">
       <node ref="J3" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
-      <node ref="L4" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="L4" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
     <net code="36" name="/8. Input Channel 2/IN-" class="Default">
       <node ref="D7" pin="2" pinfunction="A2_2" pintype="passive"/>
@@ -7169,7 +7162,7 @@
     </net>
     <net code="37" name="/9. Input Channel 3/IN+" class="Default">
       <node ref="J4" pin="1" pinfunction="Pin_1_1" pintype="passive"/>
-      <node ref="L5" pin="1" pinfunction="1_1" pintype="unspecified"/>
+      <node ref="L5" pin="1" pinfunction="1_1" pintype="passive"/>
     </net>
     <net code="38" name="/9. Input Channel 3/IN-" class="Default">
       <node ref="D9" pin="2" pinfunction="A2_2" pintype="passive"/>
@@ -7371,8 +7364,8 @@
     <net code="75" name="5V_RAW" class="Default">
       <node ref="C4" pin="1" pintype="passive"/>
       <node ref="C5" pin="1" pintype="passive"/>
-      <node ref="Q0" pin="2" pinfunction="S_2" pintype="passive"/>
-      <node ref="R0" pin="2" pintype="passive"/>
+      <node ref="Q20" pin="2" pinfunction="S_2" pintype="passive"/>
+      <node ref="R81" pin="1" pintype="passive"/>
       <node ref="U0" pin="4" pinfunction="VOUT_4" pintype="unspecified"/>
       <node ref="U0" pin="9" pinfunction="FB/BIAS_9" pintype="unspecified"/>
     </net>
@@ -7486,7 +7479,7 @@
       <node ref="R43" pin="2" pintype="passive"/>
       <node ref="R45" pin="2" pintype="passive"/>
       <node ref="R47" pin="2" pintype="passive"/>
-      <node ref="R48" pin="2" pintype="passive"/>
+      <node ref="R48" pin="1" pintype="passive"/>
       <node ref="R49" pin="2" pintype="passive"/>
       <node ref="R5" pin="2" pintype="passive"/>
       <node ref="R52" pin="2" pintype="passive"/>
@@ -7505,7 +7498,7 @@
       <node ref="R73" pin="2" pintype="passive"/>
       <node ref="R77" pin="2" pintype="passive"/>
       <node ref="R78" pin="2" pintype="passive"/>
-      <node ref="R79" pin="2" pintype="passive"/>
+      <node ref="R79" pin="1" pintype="passive"/>
       <node ref="R80" pin="2" pintype="passive"/>
       <node ref="R9" pin="2" pintype="passive"/>
       <node ref="SW0" pin="2" pinfunction="2_2" pintype="passive"/>
@@ -7552,7 +7545,7 @@
     <net code="78" name="Net-(D4-A)" class="Default">
       <node ref="D4" pin="1" pinfunction="A_1" pintype="passive"/>
       <node ref="D5" pin="1" pinfunction="A1_1" pintype="passive"/>
-      <node ref="L3" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="L3" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
     <net code="79" name="Net-(D4-K)" class="Default">
       <node ref="D4" pin="2" pinfunction="K_2" pintype="passive"/>
@@ -7561,7 +7554,7 @@
     <net code="80" name="Net-(D6-A)" class="Default">
       <node ref="D6" pin="1" pinfunction="A_1" pintype="passive"/>
       <node ref="D7" pin="1" pinfunction="A1_1" pintype="passive"/>
-      <node ref="L4" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="L4" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
     <net code="81" name="Net-(D6-K)" class="Default">
       <node ref="D6" pin="2" pinfunction="K_2" pintype="passive"/>
@@ -7570,7 +7563,7 @@
     <net code="82" name="Net-(D8-A)" class="Default">
       <node ref="D8" pin="1" pinfunction="A_1" pintype="passive"/>
       <node ref="D9" pin="1" pinfunction="A1_1" pintype="passive"/>
-      <node ref="L5" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="L5" pin="2" pinfunction="2_2" pintype="passive"/>
     </net>
     <net code="83" name="Net-(D8-K)" class="Default">
       <node ref="D8" pin="2" pinfunction="K_2" pintype="passive"/>
@@ -7591,7 +7584,7 @@
       <node ref="D12" pin="2" pinfunction="A_2" pintype="passive"/>
       <node ref="Q7" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="Q8" pin="1" pinfunction="G_1" pintype="input"/>
-      <node ref="R48" pin="1" pintype="passive"/>
+      <node ref="R48" pin="2" pintype="passive"/>
     </net>
     <net code="87" name="Net-(D13-A)" class="Default">
       <node ref="D13" pin="2" pinfunction="A_2" pintype="passive"/>
@@ -7635,66 +7628,66 @@
       <node ref="R46" pin="2" pintype="passive"/>
       <node ref="R76" pin="1" pintype="passive"/>
     </net>
-    <net code="96" name="Net-(Q0-G)" class="Default">
-      <node ref="D2" pin="2" pinfunction="2_2" pintype="unspecified"/>
-      <node ref="Q0" pin="1" pinfunction="G_1" pintype="input"/>
-      <node ref="R0" pin="1" pintype="passive"/>
-    </net>
-    <net code="97" name="Net-(Q1-G)" class="Default">
+    <net code="96" name="Net-(Q1-G)" class="Default">
       <node ref="D2" pin="1" pinfunction="1_1" pintype="unspecified"/>
       <node ref="Q1" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R1" pin="1" pintype="passive"/>
     </net>
-    <net code="98" name="Net-(Q2-G)" class="Default">
+    <net code="97" name="Net-(Q2-G)" class="Default">
       <node ref="Q2" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R25" pin="2" pintype="passive"/>
       <node ref="R26" pin="1" pintype="passive"/>
       <node ref="U6" pin="1" pintype="passive"/>
     </net>
-    <net code="99" name="Net-(Q2-S)" class="Default">
+    <net code="98" name="Net-(Q2-S)" class="Default">
       <node ref="Q2" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="R25" pin="1" pintype="passive"/>
     </net>
-    <net code="100" name="Net-(Q3-G)" class="Default">
+    <net code="99" name="Net-(Q3-G)" class="Default">
       <node ref="Q3" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R29" pin="2" pintype="passive"/>
       <node ref="R30" pin="1" pintype="passive"/>
       <node ref="U7" pin="1" pintype="passive"/>
     </net>
-    <net code="101" name="Net-(Q3-S)" class="Default">
+    <net code="100" name="Net-(Q3-S)" class="Default">
       <node ref="Q3" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="R29" pin="1" pintype="passive"/>
     </net>
-    <net code="102" name="Net-(Q4-G)" class="Default">
+    <net code="101" name="Net-(Q4-G)" class="Default">
       <node ref="Q4" pin="1" pinfunction="G_1" pintype="input"/>
       <node ref="R33" pin="2" pintype="passive"/>
       <node ref="R34" pin="1" pintype="passive"/>
       <node ref="U8" pin="1" pintype="passive"/>
     </net>
-    <net code="103" name="Net-(Q4-S)" class="Default">
+    <net code="102" name="Net-(Q4-S)" class="Default">
       <node ref="Q4" pin="2" pinfunction="S_2" pintype="passive"/>
       <node ref="R33" pin="1" pintype="passive"/>
     </net>
-    <net code="104" name="Net-(Q6-D)" class="Default">
+    <net code="103" name="Net-(Q6-D)" class="Default">
       <node ref="Q6" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R42" pin="2" pintype="passive"/>
     </net>
-    <net code="105" name="Net-(Q9-D)" class="Default">
+    <net code="104" name="Net-(Q9-D)" class="Default">
       <node ref="Q9" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R76" pin="2" pintype="passive"/>
     </net>
-    <net code="106" name="Net-(Q11-D)" class="Default">
+    <net code="105" name="Net-(Q11-D)" class="Default">
       <node ref="Q11" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R51" pin="2" pintype="passive"/>
     </net>
-    <net code="107" name="Net-(Q13-D)" class="Default">
+    <net code="106" name="Net-(Q13-D)" class="Default">
       <node ref="Q13" pin="3" pinfunction="D_3" pintype="passive"/>
       <node ref="R54" pin="2" pintype="passive"/>
     </net>
-    <net code="108" name="Net-(Q15-G)" class="Default">
+    <net code="107" name="Net-(Q15-G)" class="Default">
       <node ref="Q15" pin="2" pinfunction="G_2" pintype="input"/>
       <node ref="R61" pin="1" pintype="passive"/>
       <node ref="R62" pin="1" pintype="passive"/>
+    </net>
+    <net code="108" name="Net-(Q20-G)" class="Default">
+      <node ref="D2" pin="2" pinfunction="2_2" pintype="unspecified"/>
+      <node ref="Q20" pin="1" pinfunction="G_1" pintype="input"/>
+      <node ref="R81" pin="2" pintype="passive"/>
     </net>
     <net code="109" name="Net-(R18-Pad1)" class="Default">
       <node ref="R18" pin="1" pintype="passive"/>

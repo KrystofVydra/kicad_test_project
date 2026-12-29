@@ -756,11 +756,12 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:BLM21PG221SN1D"
+		(symbol "Device:L"
 			(pin_numbers
 				(hide yes)
 			)
 			(pin_names
+				(offset 1.016)
 				(hide yes)
 			)
 			(exclude_from_sim no)
@@ -769,7 +770,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "L"
-				(at 0 5.08 0)
+				(at -1.27 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -778,8 +779,8 @@
 					)
 				)
 			)
-			(property "Value" "BLM21PG221SN1D"
-				(at 0 -5.08 0)
+			(property "Value" "L"
+				(at 1.905 0 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -788,8 +789,8 @@
 					)
 				)
 			)
-			(property "Footprint" "easyeda2kicad:L0805"
-				(at 0 -7.62 0)
+			(property "Footprint" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -799,8 +800,8 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://lcsc.com/product-detail/Ferrite-Beads-And-Chips_muRata_BLM21PG221SN1D_220R-25-at100MHz-2A_C85840.html"
-				(at 0 -10.16 0)
+			(property "Datasheet" ""
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -821,8 +822,8 @@
 					)
 				)
 			)
-			(property "LCSC Part" "C85840"
-				(at 0 -12.7 0)
+			(property "ki_fp_filters" "Choke_* *Coil* Inductor_* L_*"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -832,11 +833,11 @@
 					)
 				)
 			)
-			(symbol "BLM21PG221SN1D_0_1"
+			(symbol "L_0_1"
 				(arc
-					(start -2.27 -0.02)
-					(mid -3.28 -1.1324)
-					(end -4.29 -0.02)
+					(start 0 2.54)
+					(mid 0.6323 1.905)
+					(end 0 1.27)
 					(stroke
 						(width 0)
 						(type default)
@@ -846,9 +847,9 @@
 					)
 				)
 				(arc
-					(start -0.11 -0.02)
-					(mid -1.12 -1.1324)
-					(end -2.13 -0.02)
+					(start 0 1.27)
+					(mid 0.6323 0.635)
+					(end 0 0)
 					(stroke
 						(width 0)
 						(type default)
@@ -858,9 +859,9 @@
 					)
 				)
 				(arc
-					(start 2.04 -0.02)
-					(mid 1.03 -1.1324)
-					(end 0.02 -0.02)
+					(start 0 0)
+					(mid 0.6323 -0.635)
+					(end 0 -1.27)
 					(stroke
 						(width 0)
 						(type default)
@@ -870,9 +871,9 @@
 					)
 				)
 				(arc
-					(start 4.23 -0.02)
-					(mid 3.22 -1.1231)
-					(end 2.21 -0.02)
+					(start 0 -1.27)
+					(mid 0.6323 -1.905)
+					(end 0 -2.54)
 					(stroke
 						(width 0)
 						(type default)
@@ -881,9 +882,11 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
-					(at -5.08 0 0)
-					(length 0.762)
+			)
+			(symbol "L_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
 					(name "1"
 						(effects
 							(font
@@ -899,9 +902,9 @@
 						)
 					)
 				)
-				(pin unspecified line
-					(at 5.08 0 180)
-					(length 0.762)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
 					(name "2"
 						(effects
 							(font
@@ -1783,7 +1786,6 @@
 		(effects
 			(font
 				(size 2.2 2.2)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -1796,7 +1798,7 @@
 		(uuid "0b3c1568-fdb0-457f-8037-527a290e4329")
 	)
 	(junction
-		(at 132.715 109.22)
+		(at 133.35 109.22)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "48e8b632-5952-4c71-a62a-9e905f6d0479")
@@ -1843,7 +1845,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 109.22) (xy 132.715 109.22)
+			(xy 123.19 109.22) (xy 133.35 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1883,7 +1885,7 @@
 	)
 	(wire
 		(pts
-			(xy 116.205 71.12) (xy 123.19 71.12)
+			(xy 115.57 71.12) (xy 123.19 71.12)
 		)
 		(stroke
 			(width 0)
@@ -1913,7 +1915,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 92.075) (xy 123.19 109.22)
+			(xy 123.19 92.71) (xy 123.19 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1933,7 +1935,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 102.235) (xy 181.61 104.14)
+			(xy 181.61 102.87) (xy 181.61 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1963,7 +1965,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 94.615) (xy 181.61 93.345)
+			(xy 181.61 95.25) (xy 181.61 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1983,7 +1985,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.715 85.09) (xy 135.89 85.09)
+			(xy 133.35 85.09) (xy 135.89 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2053,7 +2055,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 71.12) (xy 106.045 71.12)
+			(xy 96.52 71.12) (xy 107.95 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2083,7 +2085,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.715 100.33) (xy 132.715 109.22)
+			(xy 133.35 100.33) (xy 133.35 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2103,7 +2105,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.715 92.71) (xy 132.715 85.09)
+			(xy 133.35 92.71) (xy 133.35 85.09)
 		)
 		(stroke
 			(width 0)
@@ -2113,7 +2115,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.715 109.22) (xy 161.29 109.22)
+			(xy 133.35 109.22) (xy 161.29 109.22)
 		)
 		(stroke
 			(width 0)
@@ -2123,7 +2125,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 84.455) (xy 123.19 71.12)
+			(xy 123.19 85.09) (xy 123.19 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2173,9 +2175,8 @@
 		(uuid "e8078122-3c79-5e3d-8ceb-d2c46e30a2c6")
 	)
 	(symbol
-		(lib_id "easyeda2kicad:BLM21PG221SN1D")
-		(at 111.125 71.12 0)
-		(mirror x)
+		(lib_id "Device:L")
+		(at 111.76 71.12 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2185,7 +2186,7 @@
 		(dnp no)
 		(uuid "07527567-288c-5deb-bb21-2d979b60dfab")
 		(property "Reference" "L3"
-			(at 111.125 74.72 0)
+			(at 111.76 68.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2195,7 +2196,7 @@
 			)
 		)
 		(property "Value" "BLM21PG221"
-			(at 111.125 68.52 0)
+			(at 111.76 73.67 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2226,8 +2227,9 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Murata BLM21PG221SN1D ferrite bead, 220 ohm at 100 MHz"
 			(at 111.125 71.12 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2272,25 +2274,25 @@
 		(dnp no)
 		(uuid "3eeab0b1-516d-57d3-a4b0-1d9918865572")
 		(property "Reference" "J2"
-			(at 79.9 86.13 0)
+			(at 80.9 86.555 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Value" "IN +/-"
-			(at 79.9 89.13 0)
+			(at 80.9 88.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right)
+				(justify left)
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
@@ -2371,7 +2373,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 176.53 118.11 0)
+			(at 176.53 117.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2444,7 +2446,7 @@
 		(dnp no)
 		(uuid "607edfdb-7675-5bbb-9aaf-ae851fdde05d")
 		(property "Reference" "R28"
-			(at 194.31 100.94 90)
+			(at 194.31 101.49 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2454,7 +2456,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 194.31 107.34 90)
+			(at 194.31 106.79 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2530,7 +2532,7 @@
 		(dnp no)
 		(uuid "67b1c952-b539-563f-b85f-613f2ed23a06")
 		(property "Reference" "Q2"
-			(at 147.32 82.55 0)
+			(at 148.58 82.415 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2541,7 +2543,7 @@
 			)
 		)
 		(property "Value" "BSS126"
-			(at 147.32 85.09 0)
+			(at 148.58 84.565 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2611,7 +2613,7 @@
 	)
 	(symbol
 		(lib_id "Device:D_TVS")
-		(at 123.19 88.265 270)
+		(at 123.19 88.9 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2621,7 +2623,7 @@
 		(dnp no)
 		(uuid "794d2ea1-8876-51f0-8cbf-6f5b6c2cd098")
 		(property "Reference" "D5"
-			(at 120.015 86.995 90)
+			(at 120.59 87.825 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2632,7 +2634,7 @@
 			)
 		)
 		(property "Value" "SMBJ33CA"
-			(at 120.37 89.535 90)
+			(at 120.59 89.975 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2709,7 +2711,7 @@
 		(dnp no)
 		(uuid "8f035dbd-35d7-5f30-a014-1c8ced90be54")
 		(property "Reference" "U6"
-			(at 160.91 98.18 0)
+			(at 163.83 99.045 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2720,7 +2722,7 @@
 			)
 		)
 		(property "Value" "VOS618AT"
-			(at 160.91 101.18 0)
+			(at 163.83 101.195 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2793,7 +2795,7 @@
 	)
 	(symbol
 		(lib_id "power:VCC")
-		(at 181.61 93.345 0)
+		(at 181.61 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2814,7 +2816,7 @@
 			)
 		)
 		(property "Value" "+3V3_MCU"
-			(at 181.61 88.9 0)
+			(at 181.61 89.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2887,7 +2889,7 @@
 		(dnp no)
 		(uuid "a39fc386-9075-5c58-8666-57d92cc89d49")
 		(property "Reference" "D4"
-			(at 133.35 68.52 0)
+			(at 133.35 68.57 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2897,7 +2899,7 @@
 			)
 		)
 		(property "Value" "BAT46W"
-			(at 133.35 74.52 0)
+			(at 133.35 73.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2973,7 +2975,7 @@
 		(dnp no)
 		(uuid "bef5dac2-6447-52aa-868e-6c10338a21b7")
 		(property "Reference" "R25"
-			(at 146.685 95.25 0)
+			(at 146.68 95.445 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2984,7 +2986,7 @@
 			)
 		)
 		(property "Value" "1.5k"
-			(at 146.685 97.79 0)
+			(at 146.68 97.595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3072,7 +3074,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 204.47 119.38 0)
+			(at 204.47 118.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3135,7 +3137,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 181.61 98.425 0)
+		(at 181.61 99.06 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3145,7 +3147,7 @@
 		(dnp no)
 		(uuid "d50ea89e-bb99-57e7-89fb-320535630108")
 		(property "Reference" "R27"
-			(at 184.51 97.155 0)
+			(at 183.51 97.985 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3156,7 +3158,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 184.51 99.695 0)
+			(at 183.51 100.135 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3233,7 +3235,7 @@
 		(dnp no)
 		(uuid "eaa27dd0-b806-5cd7-8b47-4ae6e235cb5e")
 		(property "Reference" "C29"
-			(at 207.37 107.95 0)
+			(at 207.12 108.145 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3244,7 +3246,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 207.37 110.49 0)
+			(at 207.12 110.295 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3311,7 +3313,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 132.715 96.52 0)
+		(at 133.35 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3321,7 +3323,7 @@
 		(dnp no)
 		(uuid "fdd0ba80-1503-5309-9573-2da7e6d6922e")
 		(property "Reference" "R26"
-			(at 130.175 95.25 0)
+			(at 131.45 95.445 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3332,7 +3334,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 130.175 97.79 0)
+			(at 131.45 97.595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

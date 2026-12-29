@@ -2,7 +2,7 @@
 
 **Stav návrhu k revizi.** V logickém modelu pokles VDD_OK zablokuje měnič, přívod energie do zásobníku i oba výkonové spínače a vyžádá vybití. Skutečné prahy, dobu vybíjení a bezpečnostní funkci zastavení je potřeba ověřit na hardwaru. Schéma dosud umožňuje opětovné sepnutí po odeznění poruchy. PCB je prázdná.
 
-[Společný list HV](hv.pdf) · [Schéma](schema.pdf) · [Porovnání před a po](pred-po.pdf) · [26 snímků](PNG) · [Předchozí revize se zbývajícími riziky](../README.md)
+[Společný list HV](hv.pdf) · [Schéma](schema.pdf) · [Grafická revize](../style/README.md) · [Nové porovnání před a po](../style/pred-po.pdf) · [Původní změny HV](pred-po.pdf) · [Předchozí revize se zbývajícími riziky](../README.md)
 
 ## Kde začít
 
@@ -47,8 +47,8 @@ Piny 11 a 12 nikdy nepropojovat. J8.6 je před SW1. J8.4 vede na primární čl�
 
 ## Ověření
 
-- KiCad 10.0.9, 15 stran, 13× A4 a 2× A3. [ERC](erc.json) hlásí 0 chyb a 456 varování. 392 je rozdíl symbolu proti knihovně a 64 se týká typů pinů včetně sdíleného MISO. Pravidla ERC zůstala stejná. Čísla padů odpovídají vývodům přiřazených pouzder. SW1 a SW2 nadále nemají vybrané pouzdro.
-- [Netlist](netlist.xml) má 231 součástek, 144 sítí a 646 vývodů. Oproti verzi 947343b bylo zachováno 592 původních připojení, 11 upraveno a 43 přidáno. Z původních hodnot se změnil pouze R45. Výpočet porovnává celé skupiny propojených pinů i při přesunu mezi listy.
+- KiCad 10.0.9, 15 stran, 13× A4 a 2× A3. [ERC](erc.json) hlásí 0 chyb a 439 varování. 383 je rozdíl symbolu proti knihovně a 56 se týká typů pinů včetně sdíleného MISO. Pravidla ERC zůstala stejná. Čísla padů odpovídají vývodům přiřazených pouzder. SW1 a SW2 nadále nemají vybrané pouzdro.
+- [Netlist](netlist.xml) má 231 součástek, 144 sítí a 646 vývodů. Po zohlednění [přečíslování a otočení rezistorů](../style/README.md) oproti verzi 947343b bylo zachováno 592 původních připojení, 11 upraveno a 43 přidáno. Z původních hodnot se změnil pouze R45. Výpočet porovnává celé skupiny propojených pinů i při přesunu mezi listy.
 - [Ověřovací skript](verify.py) zkontroloval [64 kombinací](logic.csv) ideálních logických vstupů a 48 kombinací poloh SW1, SW2, Q10, Q12 a tří režimů J8. Model předpokládá správnou funkci součástek, neřeší časování, svody, oblouk, poruchy ani parazitní proudy. Výsledek nenahrazuje simulaci ani test prototypu.
 
 Z kořene repozitáře lze kontrolu zopakovat s Pythonem 3.9 nebo novějším a KiCadem 10.

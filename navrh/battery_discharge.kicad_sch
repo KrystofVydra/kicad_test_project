@@ -563,7 +563,6 @@
 		(effects
 			(font
 				(size 2.2 2.2)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -760,23 +759,25 @@
 		(dnp no)
 		(uuid "30ef7679-1e77-4a19-be5a-93f287e6f9f2")
 		(property "Reference" "R62"
-			(at 151.765 83.82 0)
+			(at 149.22 84.015 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Value" "1k"
-			(at 151.765 86.36 0)
+			(at 149.22 86.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
@@ -838,7 +839,7 @@
 		(dnp no)
 		(uuid "59e8f114-454a-5d7a-9874-ec4c910ad1f5")
 		(property "Reference" "R63"
-			(at 137.52 83.82 0)
+			(at 136.52 84.015 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -849,7 +850,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 137.52 86.36 0)
+			(at 136.52 86.165 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -918,7 +919,7 @@
 		(dnp no)
 		(uuid "6adb3e92-5aed-52b9-bd13-b1a0ce4d360a")
 		(property "Reference" "R61"
-			(at 150.22 93.98 0)
+			(at 149.22 94.175 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -929,7 +930,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 150.22 96.52 0)
+			(at 149.22 96.325 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1009,7 +1010,7 @@
 			)
 		)
 		(property "Value" "VBAT"
-			(at 167.64 65.405 0)
+			(at 167.64 65.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1085,7 +1086,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 167.64 124.46 0)
+			(at 167.64 123.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1161,7 +1162,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 147.32 105.41 0)
+			(at 147.32 104.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1237,7 +1238,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 134.62 95.25 0)
+			(at 134.62 94.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1302,7 +1303,7 @@
 		(dnp no)
 		(uuid "bb9e28de-ad25-578c-a0e5-c2cb1f8f2ad3")
 		(property "Reference" "Q15"
-			(at 170.84 86.36 0)
+			(at 170.64 86.555 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1313,7 +1314,7 @@
 			)
 		)
 		(property "Value" "BT169D"
-			(at 170.84 88.9 0)
+			(at 170.64 88.705 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1385,7 +1386,7 @@
 		(dnp no)
 		(uuid "c421a28a-d2b3-5d6c-be40-6d1b7468ac97")
 		(property "Reference" "R60"
-			(at 170.84 113.03 0)
+			(at 169.54 113.225 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1396,7 +1397,7 @@
 			)
 		)
 		(property "Value" "68R 0.5W"
-			(at 170.84 115.57 0)
+			(at 169.54 115.375 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

@@ -25,6 +25,36 @@ def read(path):
 
 old, before = read(HERE.parent / "netlist-navrh.xml")
 new, after = read(sys.argv[1] if len(sys.argv) > 1 else HERE / "netlist.xml")
+# The manual edit reannotated Q0/R0 and reversed three nonpolar resistors.
+# Compare the original pins using the new reference numbers.
+def manual_pin(pin):
+    ref, number = pin.split(".")
+    ref = {"Q0": "Q20", "R0": "R81"}.get(ref, ref)
+    if ref in {"R81", "R48", "R79"}:
+        number = {"1": "2", "2": "1"}[number]
+    return ref + "." + number
+
+
+style = HERE.parent / "style"
+previous, nets = read(style / "e1595ee.xml")
+manual, pins = read(style / "8f8d7dc.xml")
+assert {manual_pin(k): v.replace("Net-(Q0-G)", "Net-(Q20-G)") for k, v in nets.items()} == pins
+assert {manual_pin(k + ".1").split(".")[0]: v for k, v in previous.items()} == manual
+assert pins == after, "The new drawing must preserve every manually edited connection"
+assert manual["L0"][2] == "Filter_EMI_CommonMode"
+manual["L0"] = (*manual["L0"][:2], "CMC_Up")
+beads = ["L3", "L4", "L5", "L7"]
+for ref in beads:
+    assert manual[ref][2] == "BLM21PG221SN1D"
+    manual[ref] = (*manual[ref][:2], "L")
+    old[ref] = (*old[ref][:2], "L")
+assert manual == new, "Only the specified inductor symbols may change"
+print(f"OK: both revisions checked, all {len(pins)} pin connections preserved in redraw")
+old["Q20"] = old.pop("Q0")
+old["R81"] = old.pop("R0")
+old["L0"] = (*old["L0"][:2], "CMC_Up")
+before = {manual_pin(k): v.replace("Net-(Q0-G)", "Net-(Q20-G)") for k, v in before.items()}
+
 extra = {**{f"U{i}": "74LVC1G08" for i in range(14, 19)},
          **{f"C{i}": "100n" for i in range(56, 61)},
          **{f"R{i}": "100k" for i in range(77, 81)}}
@@ -61,7 +91,7 @@ for ref, (a, b, out) in gates.items():
 for i in range(56, 61):
     check[f"C{i}.1"], check[f"C{i}.2"] = "+3V3_MCU", "GND"
 for i, signal in enumerate(["DUMP_HOLD", "OUT_EN1", "OUT_EN2", "BOOST_OK"], 77):
-    check[f"R{i}.1"], check[f"R{i}.2"] = signal, "GND"
+    check[manual_pin(f"R{i}.1")], check[manual_pin(f"R{i}.2")] = signal, "GND"
 assert after.keys() == before.keys() | check.keys()
 for name, pins in {
     "VDD": "U1.7 U4.3 U13.5 L6.2", "GND": "U4.1 U13.2 R47.2 R45.2 SW1.3 SW2.3 J5.2 J8.1",

@@ -7,7 +7,212 @@
 	(title_block
 		(title "Breakout device   /   System overview")
 	)
-	(lib_symbols)
+	(lib_symbols
+		(symbol "power:VCC"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "VCC"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "VCC_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "VCC_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(symbol
+		(lib_id "power:VCC")
+		(at 177.8 30.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "78254500-8eb4-5de2-9e90-ff762add27e6")
+		(property "Reference" "#PWR05EF006"
+			(at 177.8 20.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 177.8 26.035 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 177.8 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 177.8 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 177.8 30.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "665c1739-c798-5db8-81e2-bfe159fa0993")
+		)
+		(instances
+			(project "test_project_breakout_device"
+				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d"
+					(reference "#PWR05EF006")
+					(unit 1)
+				)
+			)
+		)
+	)
 	(text "J3   /   isolated"
 		(exclude_from_sim no)
 		(at 52.07 191.77 0)
@@ -25,7 +230,6 @@
 		(effects
 			(font
 				(size 1.35 1.35)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -48,7 +252,6 @@
 		(effects
 			(font
 				(size 1.45 1.45)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -60,7 +263,6 @@
 		(effects
 			(font
 				(size 1.6 1.6)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -83,7 +285,6 @@
 		(effects
 			(font
 				(size 2.4 2.4)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -117,7 +318,6 @@
 		(effects
 			(font
 				(size 1.18 1.18)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -129,7 +329,6 @@
 		(effects
 			(font
 				(size 1.35 1.35)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -196,7 +395,6 @@
 		(effects
 			(font
 				(size 1.4 1.4)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -208,7 +406,6 @@
 		(effects
 			(font
 				(size 1.55 1.55)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -970,7 +1167,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1028,7 +1224,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1226,7 +1421,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1304,7 +1498,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1382,7 +1575,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1440,7 +1632,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1498,7 +1689,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1556,7 +1746,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1664,7 +1853,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1752,7 +1940,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -1940,7 +2127,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -2328,7 +2514,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -2456,7 +2641,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)
@@ -2514,7 +2698,6 @@
 			(effects
 				(font
 					(size 1.65 1.65)
-					(bold yes)
 				)
 				(justify left bottom)
 			)

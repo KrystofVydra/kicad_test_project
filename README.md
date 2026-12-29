@@ -4,11 +4,12 @@
 
 - [Kontrola HV, UVLO a servisního portu](review/hv/README.md)
 - [List HV](review/hv/hv.pdf) · [Celé schéma](review/hv/schema.pdf)
-- [13 porovnání před a po](review/hv/pred-po.pdf) · [Samostatné snímky](review/hv/PNG)
+- [Sjednocení kresby, VDD a EEPROM](review/style/README.md) · [24 porovnání před a po](review/style/pred-po.pdf) · [Snímky](review/style/PNG)
+- [Předchozí elektrická úprava HV v e1595ee](review/hv/pred-po.pdf)
 - [ERC](review/hv/erc.json) · [Netlist](review/hv/netlist.xml) · [Kontrola logiky](review/hv/logic.csv)
 
 Soukromou knihovnu KiCad ulož do adresáře `kicad_library` vedle `kicad_test_project`. Projektové symboly a pouzdra jsou v `libs`. V archivu zachovej vzájemnou polohu složek.
 
 ## Předchozí revize
 
-[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/hv/`. Starý patch znovu neaplikuj.
+[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/hv/` a `review/style/`. Starý patch znovu neaplikuj.

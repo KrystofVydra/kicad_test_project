@@ -903,7 +903,6 @@
 		(effects
 			(font
 				(size 2.2 2.2)
-				(bold yes)
 			)
 			(justify left)
 		)
@@ -1261,7 +1260,7 @@
 		(dnp no)
 		(uuid "30bda47c-f7e8-5d7a-9f01-74814dc85dae")
 		(property "Reference" "U12"
-			(at 110.05 67.05 0)
+			(at 133.65 68.565 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1272,7 +1271,7 @@
 			)
 		)
 		(property "Value" "LIS3DH"
-			(at 110.05 70.05 0)
+			(at 133.65 70.715 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1394,7 +1393,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 165.1 123.19 0)
+			(at 165.1 122.31 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1470,7 +1469,7 @@
 			)
 		)
 		(property "Value" "+3V3_MCU"
-			(at 95.25 70.485 0)
+			(at 95.25 70.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1546,7 +1545,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 146.05 105.41 0)
+			(at 146.05 104.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1622,7 +1621,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 166.37 92.71 0)
+			(at 166.37 91.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1687,7 +1686,7 @@
 		(dnp no)
 		(uuid "989f6533-8f47-56c7-af2e-529e31e85876")
 		(property "Reference" "C43"
-			(at 170.84 111.76 0)
+			(at 170.29 111.955 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1698,7 +1697,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 170.84 114.3 0)
+			(at 170.29 114.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1767,7 +1766,7 @@
 		(dnp no)
 		(uuid "d07c84e7-1ac8-524f-bb51-0fbd99153af8")
 		(property "Reference" "C44"
-			(at 183.54 111.76 0)
+			(at 182.99 111.955 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1778,7 +1777,7 @@
 			)
 		)
 		(property "Value" "1u"
-			(at 183.54 114.3 0)
+			(at 182.99 114.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1858,7 +1857,7 @@
 			)
 		)
 		(property "Value" "+3V3_MCU"
-			(at 143.51 57.785 0)
+			(at 143.51 58.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1934,7 +1933,7 @@
 			)
 		)
 		(property "Value" "+3V3_MCU"
-			(at 165.1 103.505 0)
+			(at 165.1 103.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1999,7 +1998,7 @@
 		(dnp no)
 		(uuid "f70f4aef-0bd2-5909-9e4e-834814d8248c")
 		(property "Reference" "R75"
-			(at 98.15 77.47 0)
+			(at 97.15 77.665 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2010,7 +2009,7 @@
 			)
 		)
 		(property "Value" "47k"
-			(at 98.15 80.01 0)
+			(at 97.15 79.815 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
