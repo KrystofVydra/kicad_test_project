@@ -1,12 +1,14 @@
 # Breakout device · KiCad 10
 
-Pro kontrolu elektrických oprav otevři **[navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro)** a potom editor schémat. Varianta je připravená k revizi. Před výrobou zbývá ověřit napájení, solenoid a bezpečnostní funkce.
+**Aktuální elektrický návrh** otevři přes [navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro). Přehled a společný list HV jsou A3, zbývajících 13 stran je A4. Jde o návrh k ověření. Bezpečné zastavení a časy vybíjení na skutečném zařízení ještě nejsou potvrzené.
 
-[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. Obě varianty sdílejí složku `libs`. Projektové tabulky očekávají soukromý repozitář `kicad_library` vedle `kicad_test_project`.
+- [Kontrola HV, UVLO a servisního portu](review/hv/README.md)
+- [List HV](review/hv/hv.pdf) · [Celé schéma](review/hv/schema.pdf)
+- [13 porovnání před a po](review/hv/pred-po.pdf) · [Samostatné snímky](review/hv/PNG)
+- [ERC](review/hv/erc.json) · [Netlist](review/hv/netlist.xml) · [Kontrola logiky](review/hv/logic.csv)
 
-- [Elektrická revize](review/README.md) a [PDF](review/revize.pdf)
-- [Srovnání před a po](review/pred-po.pdf) a [jednotlivé snímky](review/PNG)
-- [Schéma návrhu v PDF](review/navrh.pdf) a [výsledky ERC](review/erc-navrh.json)
-- [Všechny výstupy](review/)
+Soukromou knihovnu KiCad ulož do adresáře `kicad_library` vedle `kicad_test_project`. Projektové symboly a pouzdra jsou v `libs`. V archivu zachovej vzájemnou polohu složek.
 
-Elektrické změny z patche jsou ve složce `navrh` již zapracované. Archiv v `review` je samostatný export. Pro otevření projektu po stažení z Gitu není potřeba nic rozbalovat.
+## Předchozí revize
+
+[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/hv/`. Starý patch znovu neaplikuj.
