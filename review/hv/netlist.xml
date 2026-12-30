@@ -2,7 +2,7 @@
 <export version="E">
   <design>
     <source>/workspace/kicad_test_project/navrh/test_project_breakout_device.kicad_sch</source>
-    <date>2026-12-29T21:51:49</date>
+    <date>2026-12-30T22:50:33</date>
     <tool>Eeschema 10.0.9+1</tool>
     <sheet number="1" name="/" tstamps="/">
       <title_block>
@@ -3202,6 +3202,7 @@
       <libsource lib="Memory_EEPROM" part="25LCxxx" description=""/>
       <property name="Sheetname" value="10. MCU Core"/>
       <property name="Sheetfile" value="mcu_core.kicad_sch"/>
+      <property name="dnp"/>
       <property name="ki_fp_filters" value="DIP*W7.62mm* SOIC*3.9x4.9mm* TSSOP*4.4x3mm*P0.65mm*"/>
       <sheetpath names="/10. MCU Core/" tstamps="/ce9cac89-0992-5625-a9a1-2b3cd3bb5fba/"/>
       <tstamps>10b9b2fd-8a44-507c-8668-516a2a4ea48d</tstamps>

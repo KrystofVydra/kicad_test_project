@@ -33,6 +33,8 @@ PWR_FLAG říká ERC, že síť má zdroj. Samotný napájecí symbol mívá typ
 
 ## Potřebuje zařízení externí EEPROM U10?
 
+**Aktualizace po druhém kole** • U10 je nyní [DNP](../round2/U10-porovnani.png). C41 a R74 zůstávají osazené. Následující odstavec zachycuje rozhodování při původní grafické revizi.
+
 STM32G0B1CBT6 má 128 KiB programové Flash a nemá samostatnou datovou EEPROM. Pro několik nastavení zapisovaných občas lze použít emulaci EEPROM ve Flash. Firmware musí vyhradit prostor, rozkládat opotřebení a zvládnout přerušení zápisu při podpětí. Je třeba ověřit volnou kapacitu, dobu mazání a počet zápisů za životnost.
 
 25AA640A poskytuje 64 kbit, tedy 8 KiB samostatné sériové EEPROM. Pro průběžné záznamy nebo časté změny je rozumné zachovat možnost osazení, dokud nebude známý objem a četnost zápisů. U10, C41 a R74 zůstaly zapojené. Pokud firmware využije pouze interní Flash, lze připravit variantu bez osazení U10 a C41 a vyhodnotit i R74 na EEP_CS. Sběrnice SPI zůstává potřebná pro akcelerometr.

@@ -2,6 +2,7 @@
 
 **Aktuální elektrický návrh** otevři přes [navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro). Přehled a společný list HV jsou A3, zbývajících 13 stran je A4. Jde o návrh k ověření. Bezpečné zastavení a časy vybíjení na skutečném zařízení ještě nejsou potvrzené.
 
+- [Druhá elektrická revize](review/round2/README.md) · [PDF s výpočty a průběhy](review/round2/revize.pdf) · [U10 je DNP](review/round2/U10-porovnani.png)
 - [Kontrola HV, UVLO a servisního portu](review/hv/README.md)
 - [List HV](review/hv/hv.pdf) · [Celé schéma](review/hv/schema.pdf)
 - [Sjednocení kresby, VDD a EEPROM](review/style/README.md) · [24 porovnání před a po](review/style/pred-po.pdf) · [Snímky](review/style/PNG)
@@ -12,4 +13,4 @@ Soukromou knihovnu KiCad ulož do adresáře `kicad_library` vedle `kicad_test_p
 
 ## Předchozí revize
 
-[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/hv/` a `review/style/`. Starý patch znovu neaplikuj.
+[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/round2/`, `review/hv/` a `review/style/`. Starý patch znovu neaplikuj.
