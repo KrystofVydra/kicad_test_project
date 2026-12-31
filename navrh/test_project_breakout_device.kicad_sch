@@ -312,7 +312,7 @@
 		)
 		(uuid "857e92e8-2d2f-575c-8b04-e34fc77725a4")
 	)
-	(text "VDD   •   mux output"
+	(text "VDD   •   after SW0"
 		(exclude_from_sim no)
 		(at 205.74 27.94 0)
 		(effects
@@ -400,7 +400,7 @@
 		)
 		(uuid "f98c3e74-d138-5962-b0f7-682b4c758bb9")
 	)
-	(text "J0 or J1   →   U1   →   VDD   →   HV   →   J5"
+	(text "J0 or J1   →   U1   →   SW0   →   VDD   →   HV   →   J5"
 		(exclude_from_sim no)
 		(at 236.22 19.05 0)
 		(effects
@@ -422,6 +422,112 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3d4a764-6ac8-5071-8a67-e89252bb2575")
+	)
+	(wire
+		(pts
+			(xy 73.66 50.8)
+			(xy 100.33 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82fd3aa6-a59c-5719-9f32-3f6986d37b97")
+	)
+	(wire
+		(pts
+			(xy 156.21 45.72)
+			(xy 166.37 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42231813-4c7b-55a2-af13-3af22b947408")
+	)
+	(label "MUX_RAW"
+		(at 166.37 45.72 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right bottom)
+		)
+		(uuid "a049cc1c-3577-526f-a9d2-d79612356f9e")
+	)
+	(wire
+		(pts
+			(xy 38.1 139.7)
+			(xy 44.45 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47e48166-e991-5ab2-9777-aa4d83b929ae")
+	)
+	(label "MUX_RAW"
+		(at 38.1 139.7 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right bottom)
+		)
+		(uuid "6fbf1aaf-af6a-5ba9-92e9-eff40839cba0")
+	)
+	(wire
+		(pts
+			(xy 38.1 144.78)
+			(xy 44.45 144.78)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6aec9b0-ca5c-53c4-b2ca-0c01f3b48cb7")
+	)
+	(label "LOAD_P"
+		(at 38.1 144.78 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right bottom)
+		)
+		(uuid "1d4e325f-a886-52a9-bd4d-5d51880abb2f")
+	)
+	(wire
+		(pts
+			(xy 388.62 121.92)
+			(xy 388.62 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5028b322-a5ff-5f59-b7cc-8dafba6acb05")
+	)
+	(wire
+		(pts
+			(xy 388.62 134.62)
+			(xy 388.62 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcf607ea-ffce-5d84-b04b-28bb1ed1ea0b")
+	)
+	(label "LOAD_P"
+		(at 388.62 134.62 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right bottom)
+		)
+		(uuid "760f0fb8-d9a2-58ff-916c-097137fe8e50")
 	)
 	(wire
 		(pts
@@ -696,16 +802,6 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 45.72) (xy 177.8 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "935e1cab-8e3c-5bc2-9171-80261cf2ea8f")
-	)
-	(wire
-		(pts
 			(xy 222.25 226.06) (xy 300.99 226.06)
 		)
 		(stroke
@@ -966,16 +1062,6 @@
 	)
 	(wire
 		(pts
-			(xy 388.62 121.92) (xy 388.62 152.4)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ef04e1d5-fbd0-5db3-8018-030311791d64")
-	)
-	(wire
-		(pts
 			(xy 381 121.92) (xy 381 152.4)
 		)
 		(stroke
@@ -1054,7 +1140,7 @@
 		)
 		(uuid "27ac0cc2-bb33-5afa-bf08-9e823024be78")
 	)
-	(label "SW_GND"
+	(label "EXT_SELECTED"
 		(at 95.25 54.61 180)
 		(effects
 			(font
@@ -1074,7 +1160,7 @@
 		)
 		(uuid "6f74bd3c-9438-5c86-b9ff-8a9e2310f528")
 	)
-	(label "SW_GND"
+	(label "EXT_SELECTED"
 		(at 111.76 144.78 0)
 		(effects
 			(font
@@ -1437,7 +1523,7 @@
 				(justify left top)
 			)
 		)
-		(pin "5V_RAW" passive
+		(pin "EXT_3V3" passive
 			(at 100.33 45.72 180)
 			(uuid "e177df59-8127-5011-b5ad-a886c316a9b3")
 			(effects
@@ -1447,7 +1533,7 @@
 				(justify left)
 			)
 		)
-		(pin "SW_GND" passive
+		(pin "EXT_SELECTED" passive
 			(at 100.33 54.61 180)
 			(uuid "3af10d84-4ba6-545e-87bf-8645b2242d3f")
 			(effects
@@ -1457,7 +1543,7 @@
 				(justify left)
 			)
 		)
-		(pin "VDD" passive
+		(pin "MUX_RAW" passive
 			(at 156.21 45.72 0)
 			(uuid "c4330040-152f-5d40-84c1-5db8c444b096")
 			(effects
@@ -1465,6 +1551,16 @@
 					(size 1.05 1.05)
 				)
 				(justify right)
+			)
+		)
+		(pin "EXT_PG" passive
+			(at 100.33 50.8 180)
+			(uuid "7887c7e9-088a-5553-9914-facdd023c1b2")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -1524,7 +1620,7 @@
 				(justify right)
 			)
 		)
-		(pin "SW_GND_SENSE" passive
+		(pin "EXT_SENSE" passive
 			(at 105.41 139.7 0)
 			(uuid "60afd737-48ca-5f21-90fd-43cb2b403549")
 			(effects
@@ -1534,7 +1630,7 @@
 				(justify right)
 			)
 		)
-		(pin "SW_GND" passive
+		(pin "EXT_SELECTED" passive
 			(at 105.41 144.78 0)
 			(uuid "0b5be2ea-6dd4-5673-bdd4-4d7589807259")
 			(effects
@@ -1542,6 +1638,26 @@
 					(size 1.05 1.05)
 				)
 				(justify right)
+			)
+		)
+		(pin "MUX_RAW" passive
+			(at 44.45 139.7 180)
+			(uuid "9278833b-36e3-5af7-be6a-8e44d3c7905e")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(pin "LOAD_P" passive
+			(at 44.45 144.78 180)
+			(uuid "267c7d63-1f9f-581b-94e1-9e3ffc252de1")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -1682,7 +1798,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "5b42ec74-33f6-5b42-ab3b-1d559450eff8")
-		(property "Sheetname" "1. Power Entry + 5V"
+		(property "Sheetname" "1. Power Entry + 3V3"
 			(at 20.32 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1705,9 +1821,19 @@
 				(justify left top)
 			)
 		)
-		(pin "5V_RAW" passive
+		(pin "EXT_3V3" passive
 			(at 73.66 45.72 0)
 			(uuid "89e5fa41-70de-51c1-89a9-4221817c8a71")
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify right)
+			)
+		)
+		(pin "EXT_PG" passive
+			(at 73.66 50.8 0)
+			(uuid "6c4700cc-627c-579a-8c28-8dcbb2ed697d")
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2213,7 +2339,7 @@
 				(justify left)
 			)
 		)
-		(pin "SW_GND_SENSE" passive
+		(pin "EXT_SENSE" passive
 			(at 139.7 139.7 180)
 			(uuid "8fbe5373-0eaa-54e6-81e9-b6a35cd529f0")
 			(effects

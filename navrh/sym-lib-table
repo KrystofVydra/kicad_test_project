@@ -4,4 +4,5 @@
   (lib (name "personal_footprint")(type "KiCad")(uri "${KIPRJMOD}/../../kicad_library/personal_lib/kicad_personal_library.kicad_sym")(options "")(descr "Personal library"))
   (lib (name "lcsc_imported")(type "KiCad")(uri "${KIPRJMOD}/../libs/lcsc/symbols/lcsc_imported.kicad_sym")(options "")(descr "Project LCSC symbols"))
   (lib (name "Project")(type "KiCad")(uri "${KIPRJMOD}/../libs/Project.kicad_sym")(options "")(descr "Project symbols"))
+  (lib (name "PowerRev")(type "KiCad")(uri "${KIPRJMOD}/../libs/PowerRev.kicad_sym")(options "")(descr "Power and protection"))
 )

@@ -3,4 +3,5 @@
   (lib (name "easyeda2kicad")(type "KiCad")(uri "${KIPRJMOD}/../../kicad_library/easyeda2kicad/easyeda2kicad.pretty")(options "")(descr "EasyEDA"))
   (lib (name "personal_footprint")(type "KiCad")(uri "${KIPRJMOD}/../../kicad_library/personal_lib/my_fp_Library.pretty")(options "")(descr "Personal library"))
   (lib (name "lcsc_footprints")(type "KiCad")(uri "${KIPRJMOD}/../libs/lcsc/footprints.pretty")(options "")(descr "Project LCSC footprints"))
+  (lib (name "PowerRev")(type "KiCad")(uri "${KIPRJMOD}/../libs/PowerRev.pretty")(options "")(descr "Power and protection"))
 )

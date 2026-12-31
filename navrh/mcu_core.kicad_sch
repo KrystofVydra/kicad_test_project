@@ -4007,7 +4007,7 @@
 		)
 		(uuid "12425b99-4369-5246-83ae-702f0549b11e")
 	)
-	(hierarchical_label "SW_GND_SENSE"
+	(hierarchical_label "EXT_SENSE"
 		(shape passive)
 		(at 168.91 99.06 0)
 		(effects
