@@ -2863,14 +2863,6 @@
 		(uuid "03250a2f-4447-51b0-b03a-75fd6ef15245")
 	)
 	(no_connect
-		(at 107.95 73.66)
-		(uuid "372414da-62b5-512c-87b7-c5db94edeb5b")
-	)
-	(no_connect
-		(at 107.95 76.2)
-		(uuid "401fa42f-279c-508f-be33-6aafadd55013")
-	)
-	(no_connect
 		(at 218.44 134.62)
 		(uuid "4bf4b5cb-f152-5d50-8485-ee82cf881d17")
 	)
@@ -2879,16 +2871,8 @@
 		(uuid "82e9cb88-8674-53d0-958f-dcf2295d6563")
 	)
 	(no_connect
-		(at 107.95 86.36)
-		(uuid "c34a2d23-c236-5822-8735-8d5a618555df")
-	)
-	(no_connect
 		(at 107.95 58.42)
 		(uuid "cafcce50-d4de-5c4e-a46f-b11143e67101")
-	)
-	(no_connect
-		(at 163.83 68.58)
-		(uuid "cb6d6791-a945-53a1-86e9-c978692a9ea6")
 	)
 	(no_connect
 		(at 218.44 132.08)
@@ -7638,5 +7622,93 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 163.83 68.58)
+			(xy 170.18 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "687ab302-1373-55b1-a71f-aa3ae2339a7f")
+	)
+	(global_label "CELL_AUTH"
+		(shape passive)
+		(at 170.18 68.58 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left)
+		)
+		(uuid "9a7e106f-d9e1-599c-b516-3ed8d0c3ba0f")
+	)
+	(wire
+		(pts
+			(xy 99.06 86.36)
+			(xy 107.95 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bb2b358-fd66-5caa-bf01-dde98216c1eb")
+	)
+	(global_label "ARM_LATCH"
+		(shape passive)
+		(at 99.06 86.36 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "2de7b7d2-52b7-5dc1-a447-512c693db0e3")
+	)
+	(wire
+		(pts
+			(xy 99.06 73.66)
+			(xy 107.95 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "343f4df3-86bf-5bc0-be50-297871d639bf")
+	)
+	(global_label "UV_SENSE"
+		(shape passive)
+		(at 99.06 73.66 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "36f7cded-0b84-5548-990d-f31968678ac6")
+	)
+	(wire
+		(pts
+			(xy 99.06 76.2)
+			(xy 107.95 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "472535bf-dfb0-527e-bd19-108f54a8e83a")
+	)
+	(global_label "HV_ARM"
+		(shape passive)
+		(at 99.06 76.2 180)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify right)
+		)
+		(uuid "206f0385-5fdb-5740-a3fe-7067b588f45f")
 	)
 )

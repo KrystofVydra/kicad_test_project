@@ -1779,537 +1779,6 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "G6K-2F DC3"
-		(pin_names
-			(offset 0.8)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "K"
-			(at -12.7 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "G6K-2F DC3"
-			(at -12.7 22.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Relay_SMD:Relay_DPDT_Omron_G6K-2F"
-			(at -12.7 20.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf"
-			(at -12.7 17.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(symbol "G6K-2F DC3_0_1"
-			(rectangle
-				(start -12.7 20.32)
-				(end 12.7 -20.32)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "G6K-2F DC3_1_1"
-			(pin passive line
-				(at -16.51 -13.97 0)
-				(length 3.81)
-				(name "COIL+"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "A1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 16.51 -13.97 180)
-				(length 3.81)
-				(name "COIL−"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "A2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -16.51 10.16 0)
-				(length 3.81)
-				(name "NO2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "24"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -16.51 16.51 0)
-				(length 3.81)
-				(name "NC2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "22"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 16.51 10.16 180)
-				(length 3.81)
-				(name "COM2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "21"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -16.51 1.27 0)
-				(length 3.81)
-				(name "NC1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "12"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -16.51 -5.08 0)
-				(length 3.81)
-				(name "NO1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 16.51 1.27 180)
-				(length 3.81)
-				(name "COM1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-		)
-	)
-	(symbol "G6KU-2F-Y DC3"
-		(pin_names
-			(offset 0.8)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "K"
-			(at -12.7 25.4 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "G6KU-2F-Y DC3"
-			(at -12.7 22.86 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Relay_SMD:Relay_DPDT_Omron_G6K-2F-Y"
-			(at -12.7 20.32 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://omronfs.omron.com/en_US/ecb/products/pdf/en-g6k.pdf"
-			(at -12.7 17.78 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(symbol "G6KU-2F-Y DC3_0_1"
-			(rectangle
-				(start -12.7 20.32)
-				(end 12.7 -20.32)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "G6KU-2F-Y DC3_1_1"
-			(pin passive line
-				(at -16.51 -13.97 0)
-				(length 3.81)
-				(name "SET+"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "A1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 16.51 -13.97 180)
-				(length 3.81)
-				(name "SET−"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "A2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -16.51 10.16 0)
-				(length 3.81)
-				(name "NO2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "24"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -16.51 16.51 0)
-				(length 3.81)
-				(name "NC2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "22"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 16.51 10.16 180)
-				(length 3.81)
-				(name "COM2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "21"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -16.51 1.27 0)
-				(length 3.81)
-				(name "NC1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "12"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -16.51 -5.08 0)
-				(length 3.81)
-				(name "NO1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "14"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at 16.51 1.27 180)
-				(length 3.81)
-				(name "COM1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "11"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-		)
-	)
-	(symbol "TLV803EA42R"
-		(pin_names
-			(offset 0.8)
-		)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(duplicate_pin_numbers_are_jumpers no)
-		(property "Reference" "U"
-			(at -8.89 11.43 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TLV803EA42R"
-			(at -8.89 8.89 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-3"
-			(at -8.89 6.35 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlv803e.pdf"
-			(at -8.89 3.81 0)
-			(hide yes)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(symbol "TLV803EA42R_0_1"
-			(rectangle
-				(start -8.89 6.35)
-				(end 8.89 -6.35)
-				(stroke
-					(width 0.254)
-					(type default)
-				)
-				(fill
-					(type background)
-				)
-			)
-		)
-		(symbol "TLV803EA42R_1_1"
-			(pin open_collector line
-				(at 12.7 0 180)
-				(length 3.81)
-				(name "~{RST}"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "1"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at 0 -10.16 90)
-				(length 3.81)
-				(name "GND"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "2"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-			(pin power_in line
-				(at -12.7 0 0)
-				(length 3.81)
-				(name "VDD"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-				(number "3"
-					(effects
-						(font
-							(size 1.05 1.05)
-						)
-					)
-				)
-			)
-		)
-	)
 	(symbol "74LVC1G74"
 		(pin_names
 			(offset 0.8)
@@ -2508,6 +1977,330 @@
 					)
 				)
 				(number "8"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "TPS22917L"
+		(pin_names
+			(offset 0.8)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -10.16 15.24 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TPS22917L"
+			(at -10.16 12.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at -10.16 10.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22917.pdf"
+			(at -10.16 7.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(symbol "TPS22917L_0_1"
+			(rectangle
+				(start -10.16 10.16)
+				(end 10.16 -10.16)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS22917L_1_1"
+			(pin power_in line
+				(at -13.97 6.35 0)
+				(length 3.81)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -13.97 90)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -13.97 -5.08 0)
+				(length 3.81)
+				(name "~{ON}"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 13.97 270)
+				(length 3.81)
+				(name "CT"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 13.97 -5.08 180)
+				(length 3.81)
+				(name "QOD"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin power_out line
+				(at 13.97 6.35 180)
+				(length 3.81)
+				(name "VOUT"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+		)
+	)
+	(symbol "74LVC1G86"
+		(pin_names
+			(offset 0.8)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -7.62 11.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "74LVC1G86"
+			(at -7.62 8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at -7.62 6.35 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74lvc1g86.pdf"
+			(at -7.62 3.81 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(symbol "74LVC1G86_0_1"
+			(rectangle
+				(start -7.62 6.35)
+				(end 7.62 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "74LVC1G86_1_1"
+			(pin input line
+				(at -11.43 2.54 0)
+				(length 3.81)
+				(name "A"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -11.43 -2.54 0)
+				(length 3.81)
+				(name "B"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 3.81)
+				(name "GND"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 11.43 0 180)
+				(length 3.81)
+				(name "Y"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 10.16 270)
+				(length 3.81)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.05 1.05)
+						)
+					)
+				)
+				(number "5"
 					(effects
 						(font
 							(size 1.05 1.05)

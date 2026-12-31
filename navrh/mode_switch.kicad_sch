@@ -2879,7 +2879,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "1n"
 			(at 193.802 70.9295 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3202,7 +3202,7 @@
 			)
 		)
 	)
-	(hierarchical_label "CELL_NC"
+	(hierarchical_label "CELL"
 		(shape passive)
 		(at 43.18 104.14 180)
 		(effects
@@ -3524,7 +3524,7 @@
 				)
 			)
 		)
-		(property "Value" "VBAT"
+		(property "Value" "CELL_SW"
 			(at 209.55 97.536 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4779,7 +4779,7 @@
 		)
 		(uuid "d1886d8a-248b-5b28-8ae2-7ca556baefe9")
 	)
-	(text "OFF   A–1 discharges VBAT. B–5 pulls J5.1 low via R83."
+	(text "OFF   A–1 discharges CELL_SW. B–5 pulls J5.1 low via R83."
 		(exclude_from_sim no)
 		(at 157.48 124.46 0)
 		(effects

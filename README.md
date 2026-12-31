@@ -2,11 +2,15 @@
 
 **Aktuální elektrický návrh** otevři přes [navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro). Přehled a společný list HV jsou A3, zbývajících 13 stran je A4. Jde o návrh k ověření. Bezpečné zastavení a časy vybíjení na skutečném zařízení ještě nejsou potvrzené.
 
-- [Revize 05 · odpojení J1, paměť podpětí, odběr HV a vybití po pulzu](review/round5/README.md)
-- [Aktuální schéma](review/round5/schema.pdf) · [Změněné listy](review/round5/zmeny.pdf) · [13 srovnání před a po](review/round5/pred-po.pdf)
-- [Průběhy nabíjení](review/round5/prubehy.pdf) · [ERC](review/round5/erc.json) · [Netlist](review/round5/netlist.xml) · [Logika](review/round5/logic.csv)
+- [Revize 06 · polovodičové přepínání, paměť podpětí a kontrola po 10 s](review/round6/README.md)
+- [Aktuální schéma](review/round6/schema.pdf) · [Změněné listy](review/round6/zmeny.pdf) · [9 srovnání před a po](review/round6/pred-po.pdf)
+- [Průběhy](review/round6/prubehy.pdf) · [ERC](review/round6/erc.json) · [Netlist](review/round6/netlist.xml) · [Modul C a testy](firmware/README.md)
 
 ## Archiv výsledků
+
+- [Revize 05 · odpojení J1, paměť podpětí, odběr HV a vybití po pulzu](review/round5/README.md)
+- [Schéma](review/round5/schema.pdf) · [Změněné listy](review/round5/zmeny.pdf) · [13 srovnání před a po](review/round5/pred-po.pdf)
+- [Průběhy nabíjení](review/round5/prubehy.pdf) · [ERC](review/round5/erc.json) · [Netlist](review/round5/netlist.xml) · [Logika](review/round5/logic.csv)
 
 - [Revize 04 · J0 a tři izolované vstupy](review/round4/README.md) · [9 porovnání před a po](review/round4/pred-po.pdf)
 - [Celé schéma](review/round4/schema.pdf) · [Pět upravených listů](review/round4/vstupy.pdf)
@@ -27,4 +31,4 @@ Soukromou knihovnu KiCad ulož do adresáře `kicad_library` vedle `kicad_test_p
 
 ## Předchozí revize
 
-[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/round5/`. Starý patch znovu neaplikuj.
+[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/round6/`. Starý patch znovu neaplikuj.

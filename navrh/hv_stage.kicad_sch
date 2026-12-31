@@ -3754,7 +3754,7 @@
 		)
 		(uuid "575ad667-5cdc-5bdd-893d-a90c082a799a")
 	)
-	(text "10    HARDWARE PERMITS   /   SAFE = UV_RAW AND RES_OK AND CYCLE_OK"
+	(text "10    HARDWARE PERMITS   /   SAFE = HV_ARM AND ARM_LATCH AND CYCLE_OK"
 		(exclude_from_sim no)
 		(at 68.58 194.31 0)
 		(effects
@@ -18140,7 +18140,7 @@
 				)
 			)
 		)
-		(property "Value" "20R 1%"
+		(property "Value" "0R"
 			(at 251.46 129.2225 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18150,7 +18150,7 @@
 				)
 			)
 		)
-		(property "Footprint" "PowerRev:PWR263S-35"
+		(property "Footprint" "Resistor_SMD:R_2512_6332Metric"
 			(at 251.46 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -18161,7 +18161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.bourns.com/docs/product-datasheets/pwr263s-35.pdf"
+		(property "Datasheet" "~"
 			(at 251.46 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -20378,7 +20378,7 @@
 			)
 		)
 	)
-	(global_label "UV_RAW"
+	(global_label "HV_ARM"
 		(shape passive)
 		(at 255.27 262.89 180)
 		(effects
@@ -20400,7 +20400,7 @@
 		)
 		(uuid "1c1146bd-c53d-567c-a710-1dcd6647ff53")
 	)
-	(global_label "RES_OK"
+	(global_label "ARM_LATCH"
 		(shape passive)
 		(at 259.08 275.59 180)
 		(effects

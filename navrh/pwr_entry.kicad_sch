@@ -5660,7 +5660,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "8.2k"
 			(at 256.032 106.4895 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5823,7 +5823,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100k"
+		(property "Value" "27k"
 			(at 256.032 136.9695 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6067,7 +6067,7 @@
 		)
 		(uuid "2e91abe1-ae3f-5381-84f8-17aca0954bc3")
 	)
-	(text "PGOOD operates K1 even in OFF. Q1 gates external RUN."
+	(text "PGOOD inhibits U23. Q1 gates external RUN."
 		(exclude_from_sim no)
 		(at 22.86 162.56 0)
 		(effects
