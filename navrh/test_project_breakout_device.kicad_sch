@@ -312,7 +312,7 @@
 		)
 		(uuid "857e92e8-2d2f-575c-8b04-e34fc77725a4")
 	)
-	(text "VDD   •   after SW0"
+	(text "VDD   •   switched"
 		(exclude_from_sim no)
 		(at 205.74 27.94 0)
 		(effects
@@ -378,7 +378,7 @@
 		)
 		(uuid "e6c54edd-1fb1-5983-93d9-170b6eda22e3")
 	)
-	(text "Q15 discharges J1, not the HV bank."
+	(text "Q15 optional   •   DNP"
 		(exclude_from_sim no)
 		(at 20.32 264.16 0)
 		(effects
@@ -400,7 +400,7 @@
 		)
 		(uuid "f98c3e74-d138-5962-b0f7-682b4c758bb9")
 	)
-	(text "J0 or J1   →   U1   →   SW0   →   VDD   →   HV   →   J5"
+	(text "J0 / J1  →  K1 + SW0  →  U1  →  VDD   →   HV   →   J5"
 		(exclude_from_sim no)
 		(at 236.22 19.05 0)
 		(effects
@@ -445,7 +445,7 @@
 		)
 		(uuid "42231813-4c7b-55a2-af13-3af22b947408")
 	)
-	(label "MUX_RAW"
+	(label "CELL_NC"
 		(at 166.37 45.72 180)
 		(effects
 			(font
@@ -466,7 +466,7 @@
 		)
 		(uuid "47e48166-e991-5ab2-9777-aa4d83b929ae")
 	)
-	(label "MUX_RAW"
+	(label "CELL_NC"
 		(at 38.1 139.7 180)
 		(effects
 			(font
@@ -1543,7 +1543,7 @@
 				(justify left)
 			)
 		)
-		(pin "MUX_RAW" passive
+		(pin "CELL_NC" passive
 			(at 156.21 45.72 0)
 			(uuid "c4330040-152f-5d40-84c1-5db8c444b096")
 			(effects
@@ -1640,7 +1640,7 @@
 				(justify right)
 			)
 		)
-		(pin "MUX_RAW" passive
+		(pin "CELL_NC" passive
 			(at 44.45 139.7 180)
 			(uuid "9278833b-36e3-5af7-be6a-8e44d3c7905e")
 			(effects

@@ -4967,7 +4967,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1.15k"
+		(property "Value" "0R"
 			(at 139.192 92.5195 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5031,7 +5031,7 @@
 		(color 0 0 0 0)
 		(uuid "21b8b2f4-0896-541e-afa1-59fd1ad3c766")
 	)
-	(text "U2   /   50 mA input limit"
+	(text "U2   /   CFG2 = GND   /   unlimited"
 		(exclude_from_sim no)
 		(at 158.75 90.17 0)
 		(effects
@@ -5141,7 +5141,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "511R"
+		(property "Value" "0R"
 			(at 139.192 157.2895 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5205,7 +5205,7 @@
 		(color 0 0 0 0)
 		(uuid "bd4e5589-2d54-58c7-9053-6989b1ac59da")
 	)
-	(text "U3   /   100 mA input limit"
+	(text "U3   /   CFG2 = GND   /   unlimited"
 		(exclude_from_sim no)
 		(at 158.75 154.94 0)
 		(effects
