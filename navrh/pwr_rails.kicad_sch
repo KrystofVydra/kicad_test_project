@@ -1447,12 +1447,6 @@
 		(uuid "30f32127-162e-5af9-a47d-3a794447151c")
 	)
 	(junction
-		(at 137.16 148.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5727759d-bcee-445f-870f-2ea7612b8768")
-	)
-	(junction
 		(at 250.19 82.55)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1529,12 +1523,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c22f73fc-b1ad-548c-a7d4-27ce4b4c8848")
-	)
-	(junction
-		(at 137.16 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c9aef741-981c-4bf9-aa83-fa0e0cdca023")
 	)
 	(junction
 		(at 156.21 72.39)
@@ -1714,16 +1702,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 83.82) (xy 137.16 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4068b408-a1ba-4a8d-9167-4e8e3c0527b8")
-	)
-	(wire
-		(pts
 			(xy 105.41 83.82) (xy 100.33 83.82)
 		)
 		(stroke
@@ -1781,16 +1759,6 @@
 			(type default)
 		)
 		(uuid "502199a9-122c-5f42-bbe4-4090fd380d9f")
-	)
-	(wire
-		(pts
-			(xy 137.16 146.05) (xy 137.16 148.59)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5367514a-567b-5295-b6e9-7df26944e0d1")
 	)
 	(wire
 		(pts
@@ -2104,16 +2072,6 @@
 	)
 	(wire
 		(pts
-			(xy 137.16 81.28) (xy 137.16 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cc541bf8-5378-5879-a8bf-e44452155afe")
-	)
-	(wire
-		(pts
 			(xy 194.31 81.28) (xy 194.31 82.55)
 		)
 		(stroke
@@ -2161,16 +2119,6 @@
 			(type default)
 		)
 		(uuid "ecaf77e7-77c6-5cf8-8491-e718908d9438")
-	)
-	(wire
-		(pts
-			(xy 137.16 148.59) (xy 137.16 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "eded55cb-17d7-4856-8b7e-43f87413428f")
 	)
 	(wire
 		(pts
@@ -4930,5 +4878,353 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 137.16 81.28)
+			(xy 140.97 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3ced5111-fa86-503b-80e4-9a91e2e7f507")
+	)
+	(wire
+		(pts
+			(xy 140.97 81.28)
+			(xy 140.97 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "256c5a52-cd04-5825-ab8b-9a67159b4393")
+	)
+	(wire
+		(pts
+			(xy 140.97 87.63)
+			(xy 148.59 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aac0183c-afaa-5a1e-922e-58e35d08deff")
+	)
+	(wire
+		(pts
+			(xy 148.59 87.63)
+			(xy 148.59 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6e75eff4-4bc0-507a-aa86-828e504523ae")
+	)
+	(wire
+		(pts
+			(xy 148.59 95.25)
+			(xy 137.16 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24aceb33-05e8-5017-b0a1-4a7d008519f5")
+	)
+	(wire
+		(pts
+			(xy 137.16 83.82)
+			(xy 137.16 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c4456536-c335-5339-8d5a-bec25abac4b1")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "1a13d7bc-583e-56ea-8dd9-08d0e582cb65")
+		(property "Reference" "R95"
+			(at 139.192 90.3605 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.15k"
+			(at 139.192 92.5195 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 137.16 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 137.16 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 91.44 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e6a2e4fc-61b5-54fa-bef1-81c33601764f")
+		)
+		(pin "2"
+			(uuid "f27f6bfb-7057-57b6-bbc7-c21e96c7c2f6")
+		)
+		(instances
+			(project "test_project_breakout_device"
+				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/45496bda-7ab5-55bc-a6f6-510e95e6bce1"
+					(reference "R95")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 137.16 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21b8b2f4-0896-541e-afa1-59fd1ad3c766")
+	)
+	(text "U2   /   50 mA input limit"
+		(exclude_from_sim no)
+		(at 158.75 90.17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "2bb8cafa-67eb-56ac-ba9a-58b4381ccc25")
+	)
+	(text "CFG resistors   1%   /   ≤ 200 ppm/K"
+		(exclude_from_sim no)
+		(at 158.75 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b02ecb0d-eaa9-5c37-b36c-d2d6bf55e1c1")
+	)
+	(wire
+		(pts
+			(xy 137.16 146.05)
+			(xy 140.97 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81fd5e8c-3a1f-5896-9f77-f01a0af38477")
+	)
+	(wire
+		(pts
+			(xy 140.97 146.05)
+			(xy 140.97 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b2cb057-b923-5339-92f2-86b4541469b3")
+	)
+	(wire
+		(pts
+			(xy 140.97 152.4)
+			(xy 148.59 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5495c54-00c7-5881-9ac8-795adc6ffe27")
+	)
+	(wire
+		(pts
+			(xy 148.59 152.4)
+			(xy 148.59 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bb595fe-7c4b-52ac-8be1-415023d846ae")
+	)
+	(wire
+		(pts
+			(xy 148.59 160.02)
+			(xy 137.16 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34d5a07c-45f4-5750-b61a-521bed073afe")
+	)
+	(wire
+		(pts
+			(xy 137.16 148.59)
+			(xy 137.16 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "025a3bec-28c0-5304-a3a1-36b40e582539")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 156.21 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "441989b0-fd11-5589-a4fa-96aadc38ed9a")
+		(property "Reference" "R96"
+			(at 139.192 155.1305 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "511R"
+			(at 139.192 157.2895 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 137.16 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 137.16 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 137.16 156.21 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "56e865bc-9f4a-55ee-b512-4b71e1e15f6b")
+		)
+		(pin "2"
+			(uuid "e9f50a7d-a6fd-5774-a61d-615417623850")
+		)
+		(instances
+			(project "test_project_breakout_device"
+				(path "/0d861c1f-1929-5e66-bcc4-4eb17936266d/45496bda-7ab5-55bc-a6f6-510e95e6bce1"
+					(reference "R96")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(junction
+		(at 137.16 160.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bd4e5589-2d54-58c7-9053-6989b1ac59da")
+	)
+	(text "U3   /   100 mA input limit"
+		(exclude_from_sim no)
+		(at 158.75 154.94 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c9c885dc-605c-5a61-8a8a-c7109d910594")
+	)
+	(text "CFG resistors   1%   /   ≤ 200 ppm/K"
+		(exclude_from_sim no)
+		(at 158.75 161.29 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "0e94ecab-bcd3-55a0-8710-dd2e1284d812")
 	)
 )

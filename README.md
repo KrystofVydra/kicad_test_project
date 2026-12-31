@@ -2,11 +2,15 @@
 
 **Aktuální elektrický návrh** otevři přes [navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro). Přehled a společný list HV jsou A3, zbývajících 13 stran je A4. Jde o návrh k ověření. Bezpečné zastavení a časy vybíjení na skutečném zařízení ještě nejsou potvrzené.
 
+- [Revize 04 · J0 a tři izolované vstupy](review/round4/README.md) · [9 porovnání před a po](review/round4/pred-po.pdf)
+- [Celé schéma](review/round4/schema.pdf) · [Pět upravených listů](review/round4/vstupy.pdf)
+- [ERC](review/round4/erc.json) · [Netlist](review/round4/netlist.xml) · [Kontrola logiky](review/round4/logic.csv)
+
+## Archiv výsledků
+
 - [Revize 03 · napájení, OFF a zásobník](review/round3/README.md) · [12 porovnání před a po](review/round3/pred-po.pdf)
 - [Schéma](review/round3/schema.pdf) · [List HV](review/round3/hv.pdf) · [Průběhy](review/round3/prubehy.pdf)
 - [ERC](review/round3/erc.json) · [Netlist](review/round3/netlist.xml) · [Kontrola logiky](review/round3/logic.csv)
-
-## Archiv výsledků
 
 - [Druhá elektrická revize](review/round2/README.md) · [PDF s výpočty a průběhy](review/round2/revize.pdf) · [U10 je DNP](review/round2/U10-porovnani.png)
 - [Kontrola HV, UVLO a servisního portu](review/hv/README.md)
@@ -19,4 +23,4 @@ Soukromou knihovnu KiCad ulož do adresáře `kicad_library` vedle `kicad_test_p
 
 ## Předchozí revize
 
-[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/round3/`. Starý patch znovu neaplikuj.
+[Projekt v kořeni](test_project_breakout_device.kicad_pro) zachovává původní zapojení po grafickém úklidu. [Předchozí revize](review/README.md) obsahuje i nadále důležitá omezení napájení, vstupů a solenoidu. Exporty, patch a archivy přímo v `review/` zachycují stav před přepracováním HV v commitu 947343b. Aktuální výstupy jsou v `review/round4/`. Starý patch znovu neaplikuj.
