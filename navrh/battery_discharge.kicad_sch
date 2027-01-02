@@ -5,7 +5,7 @@
 	(uuid "1966d686-e279-5783-9cf1-42773749cdbc")
 	(paper "A4")
 	(title_block
-		(title "13   /   HV arming and service discharge")
+		(title "13   /   Povolení HV a servis článku")
 	)
 	(lib_symbols
 		(symbol "74xGxx:74LVC1G08"
@@ -1251,7 +1251,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "13   /   HV arming and service discharge"
+	(text "13   /   Povolení HV a servis článku"
 		(exclude_from_sim no)
 		(at 20.32 20.32 0)
 		(effects
@@ -1262,7 +1262,7 @@
 		)
 		(uuid "8b0df5c1-bbb9-5397-b122-64b776554ab6")
 	)
-	(text "01   /   SOURCE CHECK"
+	(text "01   /   Kontrola zdroje a napětí"
 		(exclude_from_sim no)
 		(at 22.86 34.29 0)
 		(effects
@@ -1273,7 +1273,7 @@
 		)
 		(uuid "258d54fd-dded-579a-b252-54480cb97e67")
 	)
-	(text "02   /   ARM ON RISING EDGE    •    ASYNC CLEAR"
+	(text "02   /   Povolení náběžnou hranou PD3"
 		(exclude_from_sim no)
 		(at 130.81 34.29 0)
 		(effects
@@ -3612,7 +3612,7 @@
 			)
 		)
 	)
-	(text "PA6 = 1 for J1 only. A source mismatch or low UV_RAW clears U24. PD3 must rise again to rearm. Read PC13."
+	(text "PA6 = 1 jen pro J1. Při podpětí nebo změně zdroje U24 zruší povolení. Stav čte PC13."
 		(exclude_from_sim no)
 		(at 22.86 100.33 0)
 		(effects
@@ -3623,7 +3623,7 @@
 		)
 		(uuid "d0aff8b4-335d-5368-8fb6-94d29350a729")
 	)
-	(text "MCU    /    Commit PENDING before arming on J1. Check TP3 at 10 s. On fault release HOLD and verify TP3 low."
+	(text "Před startem z J1 uložit PENDING. Po 10 s nabíjení změřit TP3. Při chybě zrušit HOLD a ověřit vybití."
 		(exclude_from_sim no)
 		(at 22.86 107.95 0)
 		(effects
@@ -3634,7 +3634,7 @@
 		)
 		(uuid "ba293c5f-4ff6-51f1-bc68-6e02284b52ed")
 	)
-	(text "Valid J0 permits a separate start without clearing the cell lock. PD2 monitors UV_RAW. Pull PD3 low on reset."
+	(text "J0 umožní start i při blokaci J1. PD2 hlídá napětí. Při resetu držet PD3 v nule."
 		(exclude_from_sim no)
 		(at 22.86 115.57 0)
 		(effects
@@ -3645,7 +3645,7 @@
 		)
 		(uuid "d77cdec3-2a0b-5229-970c-578d4db0619b")
 	)
-	(text "03    /    SERVICE ONLY    •    DNP"
+	(text "03   /   Servisní vybití článku"
 		(exclude_from_sim no)
 		(at 22.86 124.46 0)
 		(effects
@@ -4518,7 +4518,7 @@
 			)
 		)
 	)
-	(text "Q15, R60 and R62 are optional. Keep PC7 low."
+	(text "Q15, R60 a R62 neosazovat. PC7 držet v nule."
 		(exclude_from_sim no)
 		(at 104.14 139.7 0)
 		(effects
@@ -4529,7 +4529,7 @@
 		)
 		(uuid "e20693b3-a3ad-582a-b069-4290d78e552c")
 	)
-	(text "This path is for cell service only. Leave it unpopulated."
+	(text "Tato větev slouží jen k servisu článku."
 		(exclude_from_sim no)
 		(at 104.14 147.32 0)
 		(effects
@@ -4540,7 +4540,7 @@
 		)
 		(uuid "38099652-d4d3-590c-b54e-2ec9732dc907")
 	)
-	(text "Q8 and R47 discharge the HV bank on sheet 12."
+	(text "Zásobník HV vybíjejí Q8 a R47 na listu 12."
 		(exclude_from_sim no)
 		(at 104.14 154.94 0)
 		(effects
@@ -4550,5 +4550,27 @@
 			(justify left)
 		)
 		(uuid "492b2797-3394-5179-ae88-9e94e542ab1a")
+	)
+	(text "U25 ověřuje volbu zdroje. U26 kontroluje i napětí."
+		(exclude_from_sim no)
+		(at 22.86 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ab3e6f36-6db8-5784-8efb-2b3ca51094cd")
+	)
+	(text "U24 drží povolení HV do poruchy."
+		(exclude_from_sim no)
+		(at 199.39 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e04c699a-7151-5969-b852-3619fa7977ea")
 	)
 )

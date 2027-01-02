@@ -5,7 +5,7 @@
 	(uuid "3ea30774-a7e9-5c98-b29a-f3b62592c9f0")
 	(paper "A4")
 	(title_block
-		(title "05   /   Voltage and temperature sensing")
+		(title "05   /   Měření napětí a teploty")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -514,7 +514,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "05   /   Voltage and temperature sensing"
+	(text "05   /   Měření napětí a teploty"
 		(exclude_from_sim no)
 		(at 20 20 0)
 		(effects
@@ -525,7 +525,7 @@
 		)
 		(uuid "26bec9f1-f389-59be-a8a6-a6abc1b0819c")
 	)
-	(text "Storage"
+	(text "Zásobník"
 		(exclude_from_sim no)
 		(at 174 73 0)
 		(effects
@@ -536,7 +536,7 @@
 		)
 		(uuid "30d9b251-b76a-5d42-ab08-1d251b3b3cfb")
 	)
-	(text "Battery"
+	(text "Článek"
 		(exclude_from_sim no)
 		(at 72 31 0)
 		(effects
@@ -547,7 +547,7 @@
 		)
 		(uuid "3b231d3a-34f4-5ece-9073-c6573220cf5b")
 	)
-	(text "HV link"
+	(text "Propojka HV"
 		(exclude_from_sim no)
 		(at 174 115 0)
 		(effects
@@ -558,7 +558,7 @@
 		)
 		(uuid "42bb1d89-1c7f-53ce-bad1-5acde9ff77ca")
 	)
-	(text "Temperature"
+	(text "Teplota"
 		(exclude_from_sim no)
 		(at 62 73 0)
 		(effects
@@ -569,7 +569,7 @@
 		)
 		(uuid "7d8a6967-2332-52da-ac39-f3acba141ccd")
 	)
-	(text "System supply"
+	(text "Napájecí napětí"
 		(exclude_from_sim no)
 		(at 184 31 0)
 		(effects
@@ -580,7 +580,7 @@
 		)
 		(uuid "89d9115f-2ce5-532d-81c4-79f24afa7c50")
 	)
-	(text "Switched storage"
+	(text "Za spínačem SW1"
 		(exclude_from_sim no)
 		(at 62 115 0)
 		(effects
@@ -3787,7 +3787,7 @@
 			)
 		)
 	)
-	(text "HV dividers   /   0.1%    •    ADC × 9.25    •    Allow at least 90 ms for settling after a step."
+	(text "Děliče HV   /   0,1 %   •   napětí ADC × 9,25   •   po skoku počkat alespoň 90 ms"
 		(exclude_from_sim no)
 		(at 55.88 170.18 0)
 		(effects

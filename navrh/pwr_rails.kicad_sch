@@ -5,7 +5,7 @@
 	(uuid "1ec18c1c-e157-5f52-82d3-e9c82392c1f2")
 	(paper "A4")
 	(title_block
-		(title "03   /   Logic and peripheral supplies")
+		(title "03   /   Napájení logiky a periferií")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -1393,7 +1393,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "03   /   Logic and peripheral supplies"
+	(text "03   /   Napájení logiky a periferií"
 		(exclude_from_sim no)
 		(at 20 20 0)
 		(effects
@@ -5031,7 +5031,7 @@
 		(color 0 0 0 0)
 		(uuid "21b8b2f4-0896-541e-afa1-59fd1ad3c766")
 	)
-	(text "U2   /   CFG2 = GND   /   unlimited"
+	(text "U2   /   měnič 3,3 V pro logiku"
 		(exclude_from_sim no)
 		(at 158.75 90.17 0)
 		(effects
@@ -5042,7 +5042,7 @@
 		)
 		(uuid "2bb8cafa-67eb-56ac-ba9a-58b4381ccc25")
 	)
-	(text "CFG resistors   1%   /   ≤ 200 ppm/K"
+	(text "CFG2 na GND   •   bez vstupního limitu"
 		(exclude_from_sim no)
 		(at 158.75 96.52 0)
 		(effects
@@ -5205,9 +5205,9 @@
 		(color 0 0 0 0)
 		(uuid "bd4e5589-2d54-58c7-9053-6989b1ac59da")
 	)
-	(text "U3   /   CFG2 = GND   /   unlimited"
+	(text "U3   /   měnič 5 V pro periferie"
 		(exclude_from_sim no)
-		(at 158.75 154.94 0)
+		(at 163.83 152.4 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5216,9 +5216,9 @@
 		)
 		(uuid "c9c885dc-605c-5a61-8a8a-c7109d910594")
 	)
-	(text "CFG resistors   1%   /   ≤ 200 ppm/K"
+	(text "CFG2 na GND   •   bez vstupního limitu"
 		(exclude_from_sim no)
-		(at 158.75 161.29 0)
+		(at 163.83 157.48 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5226,5 +5226,27 @@
 			(justify left)
 		)
 		(uuid "0e94ecab-bcd3-55a0-8710-dd2e1284d812")
+	)
+	(text "Odpory CFG   1 %   •   ≤ 200 ppm/K"
+		(exclude_from_sim no)
+		(at 158.75 102.87 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "784312ba-0104-578c-96ee-e52d1614ea42")
+	)
+	(text "Odpory CFG   1 %   •   ≤ 200 ppm/K"
+		(exclude_from_sim no)
+		(at 163.83 162.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "57873a23-d78c-5df3-96bd-d497b0e28dbb")
 	)
 )

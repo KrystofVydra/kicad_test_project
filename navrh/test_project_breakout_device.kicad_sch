@@ -5,7 +5,7 @@
 	(uuid "0d861c1f-1929-5e66-bcc4-4eb17936266d")
 	(paper "A3")
 	(title_block
-		(title "Breakout device   /   System overview")
+		(title "Přehled zapojení")
 	)
 	(lib_symbols
 		(symbol "power:VCC"
@@ -213,7 +213,7 @@
 			)
 		)
 	)
-	(text "J3   /   isolated"
+	(text "J3   /   oddělený"
 		(exclude_from_sim no)
 		(at 52.07 191.77 0)
 		(effects
@@ -235,7 +235,7 @@
 		)
 		(uuid "2edf23b6-8bd4-515e-8b47-f558247834a6")
 	)
-	(text "J2   /   isolated"
+	(text "J2   /   oddělený"
 		(exclude_from_sim no)
 		(at 52.07 166.37 0)
 		(effects
@@ -246,7 +246,7 @@
 		)
 		(uuid "32215f01-49e2-560d-84fa-fe27c32a0b41")
 	)
-	(text "13   /   HV arm + service"
+	(text "13   /   Povolení HV a servis"
 		(exclude_from_sim no)
 		(at 20.32 256.54 0)
 		(effects
@@ -268,7 +268,7 @@
 		)
 		(uuid "435fcaa6-ebbe-567d-a08b-f9b81c4c5759")
 	)
-	(text "External DC"
+	(text "Externí zdroj"
 		(exclude_from_sim no)
 		(at 22.86 53.34 0)
 		(effects
@@ -279,7 +279,7 @@
 		)
 		(uuid "4d399bf8-2d0d-59d9-bb3c-f0e75d90ac2b")
 	)
-	(text "BREAKOUT DEVICE    /    SYSTEM MAP"
+	(text "Přehled zapojení"
 		(exclude_from_sim no)
 		(at 19.05 19.05 0)
 		(effects
@@ -290,7 +290,7 @@
 		)
 		(uuid "4d4aa4d4-11a6-52ac-90ed-2be8f4262ce4")
 	)
-	(text "See HV sheet for Q8 / R47 and TP3."
+	(text "Q8, R47 a TP3 jsou na listu HV."
 		(exclude_from_sim no)
 		(at 20.32 271.78 0)
 		(effects
@@ -312,7 +312,7 @@
 		)
 		(uuid "857e92e8-2d2f-575c-8b04-e34fc77725a4")
 	)
-	(text "VDD   •   switched"
+	(text "VDD   •   spínané"
 		(exclude_from_sim no)
 		(at 205.74 27.94 0)
 		(effects
@@ -323,7 +323,7 @@
 		)
 		(uuid "8870fb25-e610-5744-992a-b82d98124a4f")
 	)
-	(text "J8    /    RUN or TEST"
+	(text "J8    /    Provoz nebo test"
 		(exclude_from_sim no)
 		(at 312.42 162.56 0)
 		(effects
@@ -345,7 +345,7 @@
 		)
 		(uuid "c29a7b62-94eb-56ea-b4af-cfc7be77ddb6")
 	)
-	(text "SW1 / SW2   →   J8 links   →   J5"
+	(text "SW1 a SW2   →   propojky J8   →   J5"
 		(exclude_from_sim no)
 		(at 330.2 68.58 0)
 		(effects
@@ -356,7 +356,7 @@
 		)
 		(uuid "cafc9432-3da8-5641-b81b-19065519dbc5")
 	)
-	(text "J4   /   isolated"
+	(text "J4   /   oddělený"
 		(exclude_from_sim no)
 		(at 52.07 217.17 0)
 		(effects
@@ -367,7 +367,7 @@
 		)
 		(uuid "d9d8c4f9-830f-5eee-b79b-33e3cbac38e3")
 	)
-	(text "UVLO and discharge on this sheet"
+	(text "Ochrana proti podpětí a vybíjení"
 		(exclude_from_sim no)
 		(at 330.2 60.96 0)
 		(effects
@@ -378,7 +378,7 @@
 		)
 		(uuid "e6c54edd-1fb1-5983-93d9-170b6eda22e3")
 	)
-	(text "Q15 optional   •   DNP"
+	(text "Q15   /   neosazovat"
 		(exclude_from_sim no)
 		(at 20.32 264.16 0)
 		(effects
@@ -400,7 +400,7 @@
 		)
 		(uuid "f98c3e74-d138-5962-b0f7-682b4c758bb9")
 	)
-	(text "J0 / J1  →  SW0 / U23  →  U1  →  VDD   →   HV   →   J5"
+	(text "J0 přes Q1 nebo J1 přes SW0 a U23   →   U1   →   VDD   →   HV   →   J5"
 		(exclude_from_sim no)
 		(at 236.22 19.05 0)
 		(effects
@@ -1246,7 +1246,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "02c45ad4-d0c8-567e-9c70-efcefb5709ba")
-		(property "Sheetname" "7. Input Channel 1"
+		(property "Sheetname" "7. Vstup 1"
 			(at 44.45 157.48 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1303,7 +1303,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "03d942af-824e-5e12-ad9f-7c89f5e0aaa6")
-		(property "Sheetname" "14. Service + IO"
+		(property "Sheetname" "14. Servisní rozhraní"
 			(at 300.99 151.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1500,7 +1500,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "05ef9d3f-7a0e-5ea7-8e51-a0bfe580c890")
-		(property "Sheetname" "2. Power Select + Mux"
+		(property "Sheetname" "2. Volba zdroje"
 			(at 100.33 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1587,7 +1587,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "2e41211b-f196-5c68-97be-796b3a45d427")
-		(property "Sheetname" "6. Mode Switch"
+		(property "Sheetname" "6. Volba režimu"
 			(at 44.45 127 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1684,7 +1684,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "42338ae3-3c26-5705-a42b-668c0e965f58")
-		(property "Sheetname" "8. Input Channel 2"
+		(property "Sheetname" "8. Vstup 2"
 			(at 44.45 182.88 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1741,7 +1741,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "45496bda-7ab5-55bc-a6f6-510e95e6bce1")
-		(property "Sheetname" "3. 3V3 + 5V Rails"
+		(property "Sheetname" "3. Napájení 3,3 V a 5 V"
 			(at 195.58 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1798,7 +1798,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "5b42ec74-33f6-5b42-ab3b-1d559450eff8")
-		(property "Sheetname" "1. Power Entry + 3V3"
+		(property "Sheetname" "1. Externí zdroj 3,3 V"
 			(at 20.32 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1865,7 +1865,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "814a44a0-0cd4-593b-9e13-a39b82711c25")
-		(property "Sheetname" "11. Accelerometer"
+		(property "Sheetname" "11. Akcelerometr"
 			(at 233.68 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1972,7 +1972,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "8dfd8ada-8f71-5d55-9556-431dd71cbe1c")
-		(property "Sheetname" "15. Status LEDs + Buzzer"
+		(property "Sheetname" "15. Stavové LED a bzučák"
 			(at 233.68 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2059,7 +2059,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "be6ba82e-6699-5959-a22e-47e1fd8f109e")
-		(property "Sheetname" "04 + 12. HV Stage and UVLO"
+		(property "Sheetname" "04 + 12. Výkonová část HV a UVLO"
 			(at 300.99 36.83 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2246,7 +2246,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "ce9cac89-0992-5625-a9a1-2b3cd3bb5fba")
-		(property "Sheetname" "10. MCU Core"
+		(property "Sheetname" "10. Mikrokontrolér"
 			(at 139.7 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2633,7 +2633,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "e35a4653-00a8-5c56-bc77-d3940669c76e")
-		(property "Sheetname" "5. Sense Dividers"
+		(property "Sheetname" "5. Měření napětí a teploty"
 			(at 44.45 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2760,7 +2760,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "e5ba4895-867d-5fdd-998f-51e268775e0c")
-		(property "Sheetname" "9. Input Channel 3"
+		(property "Sheetname" "9. Vstup 3"
 			(at 44.45 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2817,7 +2817,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "eedb9409-0aac-5924-a824-c0857d4bf02b")
-		(property "Sheetname" "13. HV Arm + Service"
+		(property "Sheetname" "13. Povolení HV a servis"
 			(at 140.97 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)

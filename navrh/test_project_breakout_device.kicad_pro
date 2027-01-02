@@ -440,59 +440,59 @@
     ],
     [
       "5b42ec74-33f6-5b42-ab3b-1d559450eff8",
-      "1. Power Entry + 5V"
+      "1. Externí zdroj 3,3 V"
     ],
     [
       "05ef9d3f-7a0e-5ea7-8e51-a0bfe580c890",
-      "2. Power Select + Mux"
+      "2. Volba zdroje"
     ],
     [
       "45496bda-7ab5-55bc-a6f6-510e95e6bce1",
-      "3. 3V3 + 5V Rails"
+      "3. Napájení 3,3 V a 5 V"
     ],
     [
       "e35a4653-00a8-5c56-bc77-d3940669c76e",
-      "5. Sense Dividers"
+      "5. Měření napětí a teploty"
     ],
     [
       "2e41211b-f196-5c68-97be-796b3a45d427",
-      "6. Mode Switch"
+      "6. Volba režimu"
     ],
     [
       "02c45ad4-d0c8-567e-9c70-efcefb5709ba",
-      "7. Input Channel 1"
+      "7. Vstup 1"
     ],
     [
       "42338ae3-3c26-5705-a42b-668c0e965f58",
-      "8. Input Channel 2"
+      "8. Vstup 2"
     ],
     [
       "e5ba4895-867d-5fdd-998f-51e268775e0c",
-      "9. Input Channel 3"
+      "9. Vstup 3"
     ],
     [
       "ce9cac89-0992-5625-a9a1-2b3cd3bb5fba",
-      "10. MCU Core"
+      "10. Mikrokontrolér"
     ],
     [
       "814a44a0-0cd4-593b-9e13-a39b82711c25",
-      "11. Accelerometer"
+      "11. Akcelerometr"
     ],
     [
       "be6ba82e-6699-5959-a22e-47e1fd8f109e",
-      "04 + 12. HV Stage and UVLO"
+      "04 + 12. Výkonová část HV a UVLO"
     ],
     [
       "eedb9409-0aac-5924-a824-c0857d4bf02b",
-      "13. Battery Discharge"
+      "13. Povolení HV a servis"
     ],
     [
       "03d942af-824e-5e12-ad9f-7c89f5e0aaa6",
-      "14. Service + IO"
+      "14. Servisní rozhraní"
     ],
     [
       "8dfd8ada-8f71-5d55-9556-431dd71cbe1c",
-      "15. Status LEDs + Buzzer"
+      "15. Stavové LED a bzučák"
     ]
   ],
   "text_variables": {},

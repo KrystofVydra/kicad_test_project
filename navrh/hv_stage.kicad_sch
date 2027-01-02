@@ -5,9 +5,641 @@
 	(uuid "ed7b4709-c81c-568c-9892-b525250b2823")
 	(paper "A3")
 	(title_block
-		(title "HV   /   Supply, protection and solenoid")
+		(title "04 + 12   /   Výkonová část HV a ochrany")
 	)
 	(lib_symbols
+		(symbol "PowerRev:NMOS_GSD"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 3.175 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "NMOS_GSD"
+				(at 3.175 0.381 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.175 -1.778 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 3.175 -3.937 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(symbol "NMOS_GSD_0_1"
+				(circle
+					(center -0.85 0)
+					(radius 3.13)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0)
+						(xy -2.61 0)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.61 -1.85)
+						(xy -2.61 1.85)
+					)
+					(stroke
+						(width 0.26)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -2.16)
+						(xy -2.02 -1.16)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -0.49)
+						(xy -2.02 0.49)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 1.16)
+						(xy -2.02 2.16)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 1.65)
+						(xy 1.13 1.65)
+						(xy 1.13 0.15)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0 1.65)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 1.65)
+					(radius 0.195)
+					(stroke
+						(width 0.09)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -1.65)
+						(xy 1.13 -1.65)
+						(xy 1.13 -0.15)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54)
+						(xy 0 -1.65)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.65)
+					(radius 0.195)
+					(stroke
+						(width 0.09)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.65)
+						(xy 0 0)
+						(xy -2.02 0)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.84 0)
+						(xy -0.63 0.43)
+						(xy -0.63 -0.43)
+						(xy -1.84 0)
+					)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.13 0.53)
+						(xy 0.59 -0.41)
+						(xy 1.67 -0.41)
+						(xy 1.13 0.53)
+					)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.54 0.53)
+						(xy 1.72 0.53)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NMOS_GSD_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "G"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PowerRev:PMOS_GSD"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 3.175 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "PMOS_GSD"
+				(at 3.175 0.381 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.175 -1.778 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 3.175 -3.937 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(symbol "PMOS_GSD_0_1"
+				(circle
+					(center -0.85 0)
+					(radius 3.13)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0)
+						(xy -2.61 0)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.61 -1.85)
+						(xy -2.61 1.85)
+					)
+					(stroke
+						(width 0.26)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -2.16)
+						(xy -2.02 -1.16)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -0.49)
+						(xy -2.02 0.49)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 1.16)
+						(xy -2.02 2.16)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 1.65)
+						(xy 1.13 1.65)
+						(xy 1.13 0.15)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0 1.65)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 1.65)
+					(radius 0.195)
+					(stroke
+						(width 0.09)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -1.65)
+						(xy 1.13 -1.65)
+						(xy 1.13 -0.15)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54)
+						(xy 0 -1.65)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.65)
+					(radius 0.195)
+					(stroke
+						(width 0.09)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.65)
+						(xy 0 0)
+						(xy -2.02 0)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.22 0)
+						(xy -1.43 0.43)
+						(xy -1.43 -0.43)
+						(xy -0.22 0)
+					)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.13 -0.53)
+						(xy 0.59 0.41)
+						(xy 1.67 0.41)
+						(xy 1.13 -0.53)
+					)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.54 -0.53)
+						(xy 1.72 -0.53)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "PMOS_GSD_1_1"
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "G"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "74xGxx:74LVC1G08"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2496,650 +3128,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "easyeda2kicad:TPCA8123,L1Q"
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 0 12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TPCA8123,L1Q"
-				(at 0 -10.16 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "easyeda2kicad:POWERVDFN-8_L6.0-W5.0-P1.27-BL"
-				(at 0 -12.7 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_TOSHIBA_TPCA8123-L1Q_TOSHIBA-TPCA8123-L1Q_C180399.html"
-				(at 0 -15.24 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Manufacturer" "TOSHIBA(东芝)"
-				(at 0 -17.78 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "TPCA8123,L1Q"
-				(at 0 -20.32 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC Part" "C180399"
-				(at 0 -22.86 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TPCA8123,L1Q_0_1"
-				(polyline
-					(pts
-						(xy -1.016 1.905) (xy -1.016 -1.905)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.016 0) (xy -3.81 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 2.286) (xy -0.508 1.27)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 1.778) (xy 2.032 1.778) (xy 2.032 -1.778) (xy -0.508 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 0.508) (xy -0.508 -0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.508 -1.27) (xy -0.508 -2.286)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0.381 0)
-					(radius 2.794)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.016 0) (xy 0 0.381) (xy 0 -0.381) (xy 1.016 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 2.54) (xy 1.27 1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(circle
-					(center 1.27 -1.778)
-					(radius 0.254)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 1.27 0) (xy -0.508 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.524 -0.508) (xy 1.651 -0.381) (xy 2.413 -0.381) (xy 2.54 -0.254)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.032 -0.381) (xy 1.651 0.254) (xy 2.413 0.254) (xy 2.032 -0.381)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "TPCA8123,L1Q_1_1"
-				(pin input line
-					(at -6.35 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 1.27 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "personal_footprint:BSS138LT3G"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 11.43 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "BSS138LT3G"
-				(at 11.43 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "personal_footprint:SOT96P237X111-3N"
-				(at 11.43 -98.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138LT1-D.PDF"
-				(at 11.43 -198.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "1.11"
-				(at 11.43 -398.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "863-BSS138LT3G"
-				(at 11.43 -498.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi/BSS138LT3G?qs=vNc2DXHODiIFTBAtRV5T3Q%3D%3D"
-				(at 11.43 -598.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "onsemi"
-				(at 11.43 -698.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "BSS138LT3G"
-				(at 11.43 -798.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "BSS138LT3G_1_1"
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 5.08) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 5.588) (xy 5.842 4.572)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 2.54) (xy 6.858 3.048) (xy 6.858 2.032) (xy 5.842 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 2.032) (xy 5.842 3.048)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 -0.508) (xy 5.842 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 6.35 2.54)
-					(radius 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 5.842 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 5.842 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 10.16 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "personal_footprint:D2HW"
 			(pin_names
 				(offset 0)
@@ -3655,7 +3643,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "RUN     7–8 and 9–10"
+	(text "Provoz   /   propojit 7–8 a 9–10"
 		(exclude_from_sim no)
 		(at 19.05 158.75 0)
 		(effects
@@ -3666,7 +3654,7 @@
 		)
 		(uuid "09b7f744-9a61-5513-899d-ef05d8a09bf7")
 	)
-	(text "04    DISCHARGE   /   DEFAULT ON"
+	(text "04    Vybíjení   /   výchozí stav"
 		(exclude_from_sim no)
 		(at 290.83 31.75 0)
 		(effects
@@ -3677,7 +3665,7 @@
 		)
 		(uuid "09fe544f-7c0d-5e24-8c01-1965fe5de433")
 	)
-	(text "08    SOLENOID   /   CONTINUITY"
+	(text "08    Solenoid a kontrola spojitosti"
 		(exclude_from_sim no)
 		(at 306.07 113.03 0)
 		(effects
@@ -3688,7 +3676,7 @@
 		)
 		(uuid "0f17d4a4-a11f-5ace-a3bf-7ac956873d49")
 	)
-	(text "They do not discharge the bank."
+	(text "Samy zásobník nevybijí."
 		(exclude_from_sim no)
 		(at 227.33 171.45 0)
 		(effects
@@ -3699,7 +3687,7 @@
 		)
 		(uuid "18a7d1fc-20bb-5df9-b2da-dd181899b83c")
 	)
-	(text "Pressed = COM to GND via NO."
+	(text "Stisk spojí COM přes NO se zemí."
 		(exclude_from_sim no)
 		(at 227.33 158.75 0)
 		(effects
@@ -3710,7 +3698,7 @@
 		)
 		(uuid "30b44224-b60f-585f-a343-5e9eff089925")
 	)
-	(text "E-stop restart inhibit pending."
+	(text "Blokace restartu po stisku je otevřená."
 		(exclude_from_sim no)
 		(at 227.33 179.07 0)
 		(effects
@@ -3721,7 +3709,7 @@
 		)
 		(uuid "3ed49f7c-090e-5fb6-b727-90192a88552e")
 	)
-	(text "Check FET_VDD at TP3 before handling."
+	(text "Před manipulací změřit TP3."
 		(exclude_from_sim no)
 		(at 198.755 84.455 0)
 		(effects
@@ -3732,7 +3720,7 @@
 		)
 		(uuid "4509f804-373c-5283-9580-cad0f0d1be7e")
 	)
-	(text "R45    Passive backup across the bank"
+	(text "R45   /   záložní vybíjení"
 		(exclude_from_sim no)
 		(at 198.755 71.755 0)
 		(effects
@@ -3743,7 +3731,7 @@
 		)
 		(uuid "52b74df8-f4c7-535e-bf54-ebc4c1ae7893")
 	)
-	(text "SW1 / SW2    Released = NC"
+	(text "SW1 a SW2   /   v klidu spojeno COM–NC"
 		(exclude_from_sim no)
 		(at 227.33 151.13 0)
 		(effects
@@ -3754,7 +3742,7 @@
 		)
 		(uuid "575ad667-5cdc-5bdd-893d-a90c082a799a")
 	)
-	(text "10    HARDWARE PERMITS   /   SAFE = HV_ARM AND ARM_LATCH AND CYCLE_OK"
+	(text "10    Povolení HV   /   SAFE = HV_ARM ∧ ARM_LATCH ∧ CYCLE_OK"
 		(exclude_from_sim no)
 		(at 68.58 194.31 0)
 		(effects
@@ -3765,7 +3753,7 @@
 		)
 		(uuid "5a5e6735-d4cd-5edf-8c4d-6918ee953233")
 	)
-	(text "03    STORAGE   /   410 µF"
+	(text "03    Zásobník   /   410 µF"
 		(exclude_from_sim no)
 		(at 196.85 31.75 0)
 		(effects
@@ -3776,7 +3764,7 @@
 		)
 		(uuid "6fa58d69-b573-54b7-a3c7-7809142b3d0e")
 	)
-	(text "01    VDD   /   24 V BOOST"
+	(text "01    U13 zvyšuje VDD na 24 V"
 		(exclude_from_sim no)
 		(at 17.78 31.75 0)
 		(effects
@@ -3787,7 +3775,7 @@
 		)
 		(uuid "945dcb62-2436-5aa8-991c-4d69e2a8fbea")
 	)
-	(text "EMPTY    Both paths open"
+	(text "Bez zástrčky jsou obě cesty rozpojené."
 		(exclude_from_sim no)
 		(at 19.05 171.45 0)
 		(effects
@@ -3798,7 +3786,7 @@
 		)
 		(uuid "9ba839bd-8e84-5ca5-bf55-233192f6d225")
 	)
-	(text "TEST    7–8, load on 9–1, clamp 10–1"
+	(text "Test   /   spojit 7–8, zátěž 9–1, spojit 10–1"
 		(exclude_from_sim no)
 		(at 19.05 165.1 0)
 		(effects
@@ -3809,7 +3797,7 @@
 		)
 		(uuid "a4570222-1f29-5200-8457-c0a8a1c2f0bc")
 	)
-	(text "Contacts interrupt the load path."
+	(text "Spínače přeruší proud do cívky."
 		(exclude_from_sim no)
 		(at 227.33 165.1 0)
 		(effects
@@ -3820,7 +3808,7 @@
 		)
 		(uuid "a8b15583-99c9-534b-bed7-764889cca005")
 	)
-	(text "J8    /    External links only"
+	(text "J8   /   propojky v zástrčce"
 		(exclude_from_sim no)
 		(at 19.05 151.13 0)
 		(effects
@@ -3831,7 +3819,7 @@
 		)
 		(uuid "a94b9216-edfb-5e76-a223-634bcc233bd9")
 	)
-	(text "09    SUPPLY MONITOR"
+	(text "09    Hlídání VDD"
 		(exclude_from_sim no)
 		(at 17.78 194.31 0)
 		(effects
@@ -3842,7 +3830,7 @@
 		)
 		(uuid "c7db153c-ce10-5ce6-b6bc-4a207e7f8d51")
 	)
-	(text "05    STOP 1   /   J8.7–8"
+	(text "05    Nouzové zastavení 1   /   J8.7–8"
 		(exclude_from_sim no)
 		(at 17.78 113.03 0)
 		(effects
@@ -3853,7 +3841,7 @@
 		)
 		(uuid "d67d0e76-3f50-59ba-ab16-ee39d90cbdac")
 	)
-	(text "04 + 12    /    HV POWER PATH"
+	(text "04 + 12    /    Výkonová část HV"
 		(exclude_from_sim no)
 		(at 17.78 19.05 0)
 		(effects
@@ -3864,7 +3852,7 @@
 		)
 		(uuid "d8b388ac-09fc-5ac6-a6f0-1589769b2873")
 	)
-	(text "07    STOP 2   /   J8.9–10"
+	(text "07    Nouzové zastavení 2   /   J8.9–10"
 		(exclude_from_sim no)
 		(at 218.44 113.03 0)
 		(effects
@@ -3875,7 +3863,7 @@
 		)
 		(uuid "e2c9ffe2-190e-5072-8a64-551ea8cac265")
 	)
-	(text "J8.6 is live upstream of SW1."
+	(text "J8.6 může být pod napětím i při stisku SW1."
 		(exclude_from_sim no)
 		(at 198.755 90.805 0)
 		(effects
@@ -3886,7 +3874,7 @@
 		)
 		(uuid "e87256b1-36a4-50cb-8a09-cf632e9bd343")
 	)
-	(text "Change plugs only after discharge."
+	(text "Zástrčku měnit až po vybití."
 		(exclude_from_sim no)
 		(at 19.05 179.07 0)
 		(effects
@@ -3897,7 +3885,7 @@
 		)
 		(uuid "ebc00ea6-a8ed-5218-8e0a-712568143806")
 	)
-	(text "02    CHARGE SWITCH"
+	(text "02    Spínání nabíjení"
 		(exclude_from_sim no)
 		(at 121.92 31.75 0)
 		(effects
@@ -3908,7 +3896,7 @@
 		)
 		(uuid "f41411cc-7b5b-5fd3-9871-64786365945b")
 	)
-	(text "06    SERIES OUTPUT SWITCHES"
+	(text "06    Výstupní spínače v sérii"
 		(exclude_from_sim no)
 		(at 95.25 113.03 0)
 		(effects
@@ -4551,7 +4539,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 142.24) (xy 135.89 146.05)
+			(xy 135.89 142.24) (xy 135.89 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4721,7 +4709,7 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 142.24) (xy 198.12 148.59)
+			(xy 198.12 142.24) (xy 198.12 153.67)
 		)
 		(stroke
 			(width 0)
@@ -5471,7 +5459,7 @@
 	)
 	(wire
 		(pts
-			(xy 156.21 71.12) (xy 156.21 72.39)
+			(xy 156.21 71.12) (xy 156.21 77.47)
 		)
 		(stroke
 			(width 0)
@@ -9086,8 +9074,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 313.69 160.02 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 321.31 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9097,7 +9085,7 @@
 		(dnp no)
 		(uuid "643a9b67-76a2-5beb-8386-efdebca7e163")
 		(property "Reference" "Q14"
-			(at 325.59 156.795 0)
+			(at 324.5485 157.2895 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9108,7 +9096,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 325.59 158.945 0)
+			(at 324.5485 159.4485 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9169,8 +9157,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPCA8123,L1Q")
-		(at 114.3 130.81 270)
+		(lib_id "PowerRev:PMOS_GSD")
+		(at 114.3 129.54 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -9181,7 +9169,7 @@
 		(dnp no)
 		(uuid "64f5792c-e0a0-53da-8149-cc59dc8136cb")
 		(property "Reference" "Q10"
-			(at 114.3 122.385 90)
+			(at 114.3 122.174 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9191,7 +9179,7 @@
 			)
 		)
 		(property "Value" "TPCA8123"
-			(at 114.3 124.535 90)
+			(at 114.3 124.333 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9871,8 +9859,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 128.27 156.21 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 135.89 156.21 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9882,7 +9870,7 @@
 		(dnp no)
 		(uuid "7dd88353-4e85-5bfd-986e-51e3991d2809")
 		(property "Reference" "Q11"
-			(at 140.17 152.985 0)
+			(at 139.1285 153.4795 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9893,7 +9881,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 140.17 155.135 0)
+			(at 139.1285 155.6385 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10520,8 +10508,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 148.59 82.55 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 156.21 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10531,7 +10519,7 @@
 		(dnp no)
 		(uuid "a520023e-ef00-5d75-a8a7-8f046bf3f823")
 		(property "Reference" "Q6"
-			(at 160.49 79.325 0)
+			(at 159.4485 79.8195 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10542,7 +10530,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 160.49 81.475 0)
+			(at 159.4485 81.9785 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10911,8 +10899,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 190.5 158.75 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 198.12 158.75 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10922,7 +10910,7 @@
 		(dnp no)
 		(uuid "bb933dfd-beef-5296-a95c-65c8d5508915")
 		(property "Reference" "Q13"
-			(at 202.4 155.525 0)
+			(at 201.3585 156.0195 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10933,7 +10921,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 202.4 157.675 0)
+			(at 201.3585 158.1785 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12783,8 +12771,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPCA8123,L1Q")
-		(at 182.88 130.81 270)
+		(lib_id "PowerRev:PMOS_GSD")
+		(at 182.88 129.54 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -12795,7 +12783,7 @@
 		(dnp no)
 		(uuid "eba134ef-cfd6-5da2-9b0f-1d7168b9a5b4")
 		(property "Reference" "Q12"
-			(at 182.88 122.385 90)
+			(at 182.88 122.174 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12805,7 +12793,7 @@
 			)
 		)
 		(property "Value" "TPCA8123"
-			(at 182.88 124.535 90)
+			(at 182.88 124.333 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13110,8 +13098,8 @@
 		)
 	)
 	(symbol
-		(lib_id "easyeda2kicad:TPCA8123,L1Q")
-		(at 156.21 50.8 270)
+		(lib_id "PowerRev:PMOS_GSD")
+		(at 156.21 49.53 270)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -13122,7 +13110,7 @@
 		(dnp no)
 		(uuid "f7f84159-31cb-57c4-824c-ec726be9b96e")
 		(property "Reference" "Q5"
-			(at 156.21 42.375 90)
+			(at 156.21 42.164 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13132,7 +13120,7 @@
 			)
 		)
 		(property "Value" "TPCA8123"
-			(at 156.21 44.525 90)
+			(at 156.21 44.323 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13495,7 +13483,7 @@
 			)
 		)
 	)
-	(text "VDD = U1   •   EXT_3V3 or LS14250     |     +3V3_MCU = logic     |     J8 links are external"
+	(text "VDD z U1   •   zdroj J0 nebo článek J1     |     +3V3_MCU napájí logiku     |     Propojky jsou v zástrčce J8."
 		(exclude_from_sim no)
 		(at 119.38 19.05 0)
 		(effects
@@ -13506,7 +13494,7 @@
 		)
 		(uuid "e166cebc-24d7-5f4d-8e6e-e919777bacae")
 	)
-	(text "330 kΩ × 410 µF = 135 s nominal time constant"
+	(text "R45 a C48–C52   /   časová konstanta 135 s"
 		(exclude_from_sim no)
 		(at 198.755 78.105 0)
 		(effects
@@ -13517,9 +13505,9 @@
 		)
 		(uuid "ede9ef0f-aa93-5e32-b24f-152f4036732e")
 	)
-	(text "Any OUT request inhibits U13 and Q5. Allow TP2 to settle before CHARGE_EN. Drop HOLD to discharge."
+	(text "OUT blokuje U13 a Q5. Před CHARGE_EN počkat na ustálení TP2. Pro vybití zrušit HOLD."
 		(exclude_from_sim no)
-		(at 19.05 274.32 0)
+		(at 19.05 276.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13528,9 +13516,9 @@
 		)
 		(uuid "68b2e441-89e7-52a4-b5b3-e636c788ad00")
 	)
-	(text "Last OUT falling edge releases HOLD. Check TP2, TP3 and C64 before handling."
+	(text "Po pulzu ověřit vybití TP2, TP3 a C64."
 		(exclude_from_sim no)
-		(at 19.05 280.67 0)
+		(at 19.05 281.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16191,7 +16179,7 @@
 			)
 		)
 	)
-	(text "C46 / C62 ≥ 50 V"
+	(text "C46 a C62   ≥ 50 V"
 		(exclude_from_sim no)
 		(at 101.6 76.2 0)
 		(effects
@@ -16202,7 +16190,7 @@
 		)
 		(uuid "56a62653-c49c-57f9-bcc5-d7d689c507ce")
 	)
-	(text "C48–C52   ≥ 35 V   /   verify leakage"
+	(text "C48–C52   ≥ 35 V   /   ověřit svod"
 		(exclude_from_sim no)
 		(at 198.755 62.23 0)
 		(effects
@@ -16213,7 +16201,7 @@
 		)
 		(uuid "d2978fb4-53b5-5c83-9135-fc34770c938e")
 	)
-	(text "R39 / R40   0.1%"
+	(text "R39 a R40   0,1 %"
 		(exclude_from_sim no)
 		(at 101.6 82.55 0)
 		(effects
@@ -16887,7 +16875,7 @@
 			)
 		)
 	)
-	(text "C64   ≥ 2.2 µF effective at 26 V   /   50 V"
+	(text "C64   ≥ 2,2 µF při 26 V   /   50 V"
 		(exclude_from_sim no)
 		(at 293.37 41.91 0)
 		(effects
@@ -17083,7 +17071,7 @@
 	(wire
 		(pts
 			(xy 363.22 62.23)
-			(xy 363.22 71.12)
+			(xy 363.22 76.2)
 		)
 		(stroke
 			(width 0)
@@ -17102,8 +17090,8 @@
 		(uuid "e26321ff-c788-5820-9ae5-fa7527a2e9e3")
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 355.6 81.28 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 363.22 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17113,7 +17101,7 @@
 		(dnp no)
 		(uuid "9a927c29-4fa6-57ef-a252-7123281ecf8c")
 		(property "Reference" "Q8"
-			(at 365.76 77.6605 0)
+			(at 366.4585 78.5495 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17124,7 +17112,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 365.76 79.8195 0)
+			(at 366.4585 80.7085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17701,8 +17689,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 317.5 81.28 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 325.12 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17712,7 +17700,7 @@
 		(dnp no)
 		(uuid "d3599222-a095-585e-9caa-abd70922cf66")
 		(property "Reference" "Q9"
-			(at 327.66 77.6605 0)
+			(at 328.3585 78.5495 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17723,7 +17711,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 327.66 79.8195 0)
+			(at 328.3585 80.7085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18086,7 +18074,7 @@
 			)
 		)
 	)
-	(text "Q9 ON   = HOLD"
+	(text "Q9 sepne, Q8 vypne"
 		(exclude_from_sim no)
 		(at 334.01 57.15 0)
 		(effects
@@ -18097,7 +18085,7 @@
 		)
 		(uuid "2ca6f5eb-fe7f-56fc-adff-3735194790e7")
 	)
-	(text "Q9 OFF = DUMP"
+	(text "Q9 vypne, Q8 vybíjí"
 		(exclude_from_sim no)
 		(at 334.01 63.5 0)
 		(effects
@@ -18108,7 +18096,7 @@
 		)
 		(uuid "5ef06c36-f21e-5212-b7bb-f4dd01710c44")
 	)
-	(text "Check TP3."
+	(text "Změřit TP3."
 		(exclude_from_sim no)
 		(at 368.3 92.71 0)
 		(effects
@@ -18697,7 +18685,7 @@
 	(wire
 		(pts
 			(xy 321.31 146.05)
-			(xy 321.31 149.86)
+			(xy 321.31 154.94)
 		)
 		(stroke
 			(width 0)
@@ -21657,5 +21645,104 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 325.12 71.12)
+			(xy 325.12 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ac5913b-ae7f-54e8-ae40-c319a659565a")
+	)
+	(text "U4   /   podpětí 2,93 V"
+		(exclude_from_sim no)
+		(at 17.78 200.66 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "06e2cedc-0fa3-50a3-a525-03c92467a54f")
+	)
+	(text "U14   /   povolí měnič"
+		(exclude_from_sim no)
+		(at 66.04 200.66 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "f930d837-9efe-52b9-9b67-1336e5e435a7")
+	)
+	(text "U15   /   blokuje vybíjení"
+		(exclude_from_sim no)
+		(at 119.38 200.66 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "98d5462f-9e09-535e-8b7a-8668f964c177")
+	)
+	(text "U16   /   ověří povely BOOST a HOLD"
+		(exclude_from_sim no)
+		(at 182.88 200.66 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "2662958e-afa7-534a-842e-ffd3d25f37a9")
+	)
+	(text "U5   /   spíná nabíjení"
+		(exclude_from_sim no)
+		(at 233.68 200.66 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "78cd5c31-f458-50eb-b57d-70cc2fce9a40")
+	)
+	(text "U17   /   povolí Q10"
+		(exclude_from_sim no)
+		(at 288.29 200.66 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "14057952-5062-5ae9-8fdf-428de3419c8c")
+	)
+	(text "U18   /   povolí Q12"
+		(exclude_from_sim no)
+		(at 346.71 200.66 0)
+		(effects
+			(font
+				(size 1.15 1.15)
+			)
+			(justify left)
+		)
+		(uuid "5024ebcf-bc8b-5e73-acea-e63d932890e6")
+	)
+	(text "U19 hlídá oba povely OUT. U20 ukončí cyklus po pulzu. U22 povolí HV."
+		(exclude_from_sim no)
+		(at 19.05 271.78 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "239fedd3-6c8f-5770-b71f-3006cec3f7fb")
 	)
 )

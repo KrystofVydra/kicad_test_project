@@ -5,7 +5,7 @@
 	(uuid "81dde5cf-6085-5673-a39e-87d80c096849")
 	(paper "A4")
 	(title_block
-		(title "06   /   Mode selector and power switch")
+		(title "06   /   Volba režimu a vypínač")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -1394,7 +1394,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "06   /   Mode selector and power switch"
+	(text "06   /   Volba režimu a vypínač"
 		(exclude_from_sim no)
 		(at 20.32 20.32 0)
 		(effects
@@ -1405,7 +1405,7 @@
 		)
 		(uuid "c8a4e8e1-4856-5b14-8685-5955779e59b4")
 	)
-	(text "01   /   MODE AND OUTPUT CLAMP"
+	(text "01   /   Režim a stažení výstupu k zemi"
 		(exclude_from_sim no)
 		(at 35.56 45.72 0)
 		(effects
@@ -1416,7 +1416,7 @@
 		)
 		(uuid "6841ce31-a23b-5d53-8b41-efe66e2a441a")
 	)
-	(text "02   /   SWITCHED SUPPLY"
+	(text "02   /   Spínání článku"
 		(exclude_from_sim no)
 		(at 167.64 45.72 0)
 		(effects
@@ -4779,7 +4779,7 @@
 		)
 		(uuid "d1886d8a-248b-5b28-8ae2-7ca556baefe9")
 	)
-	(text "OFF   A–1 discharges CELL_SW. B–5 pulls J5.1 low via R83."
+	(text "OFF   /   A–1 vybíjí CELL_SW. B–5 stáhne J5.1 přes R83 k zemi."
 		(exclude_from_sim no)
 		(at 157.48 124.46 0)
 		(effects
@@ -4790,7 +4790,7 @@
 		)
 		(uuid "2b7f65ae-b1cc-5c5e-943e-b58f4ae140bb")
 	)
-	(text "RUN   B–6/7/8 selects ROT_ADC and enables Q1 via RUN_N."
+	(text "Provoz   /   B–6 až B–8 volí režim a přes RUN_N spínají Q1."
 		(exclude_from_sim no)
 		(at 157.48 132.08 0)
 		(effects
@@ -4801,7 +4801,7 @@
 		)
 		(uuid "ebbc8331-bc64-576d-a534-7722faf07c5c")
 	)
-	(text "EXT_SENSE high = J0 selected. Voltage on J5 must be absent before switching modes."
+	(text "EXT_SENSE = 1 při napájení z J0. Režim měnit jen bez napětí na J5."
 		(exclude_from_sim no)
 		(at 35.56 173.99 0)
 		(effects
@@ -4811,5 +4811,16 @@
 			(justify left)
 		)
 		(uuid "c5b2ca82-b86e-5492-80ad-cbe297bb46b5")
+	)
+	(text "D25–D27 spínají Q1 přes D29. D28 brání zpětnému napájení MCU."
+		(exclude_from_sim no)
+		(at 157.48 140.97 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "3da53025-bc6c-5237-8436-9593c0482226")
 	)
 )

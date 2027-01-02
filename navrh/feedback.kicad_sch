@@ -5,9 +5,325 @@
 	(uuid "d667a02d-814e-5c46-93c5-30f9182a7793")
 	(paper "A4")
 	(title_block
-		(title "15   /   Status indicators and buzzer")
+		(title "15   /   Stavové LED a bzučák")
 	)
 	(lib_symbols
+		(symbol "PowerRev:NMOS_GSD"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 3.175 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "NMOS_GSD"
+				(at 3.175 0.381 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.175 -1.778 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 3.175 -3.937 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(symbol "NMOS_GSD_0_1"
+				(circle
+					(center -0.85 0)
+					(radius 3.13)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0)
+						(xy -2.61 0)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.61 -1.85)
+						(xy -2.61 1.85)
+					)
+					(stroke
+						(width 0.26)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -2.16)
+						(xy -2.02 -1.16)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -0.49)
+						(xy -2.02 0.49)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 1.16)
+						(xy -2.02 2.16)
+					)
+					(stroke
+						(width 0.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 1.65)
+						(xy 1.13 1.65)
+						(xy 1.13 0.15)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0 1.65)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 1.65)
+					(radius 0.195)
+					(stroke
+						(width 0.09)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -1.65)
+						(xy 1.13 -1.65)
+						(xy 1.13 -0.15)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54)
+						(xy 0 -1.65)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.65)
+					(radius 0.195)
+					(stroke
+						(width 0.09)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.65)
+						(xy 0 0)
+						(xy -2.02 0)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.84 0)
+						(xy -0.63 0.43)
+						(xy -0.63 -0.43)
+						(xy -1.84 0)
+					)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.13 0.53)
+						(xy 0.59 -0.41)
+						(xy 1.67 -0.41)
+						(xy 1.13 0.53)
+					)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.54 0.53)
+						(xy 1.72 0.53)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NMOS_GSD_1_1"
+				(pin passive line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "G"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -864,333 +1180,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "personal_footprint:BSS138LT3G"
-			(pin_names
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 11.43 3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Value" "BSS138LT3G"
-				(at 11.43 1.27 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Footprint" "personal_footprint:SOT96P237X111-3N"
-				(at 11.43 -98.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Datasheet" "https://www.onsemi.com/pub/Collateral/BSS138LT1-D.PDF"
-				(at 11.43 -198.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Height" "1.11"
-				(at 11.43 -398.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Part Number" "863-BSS138LT3G"
-				(at 11.43 -498.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Mouser Price/Stock" "https://www.mouser.co.uk/ProductDetail/onsemi/BSS138LT3G?qs=vNc2DXHODiIFTBAtRV5T3Q%3D%3D"
-				(at 11.43 -598.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Name" "onsemi"
-				(at 11.43 -698.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(property "Manufacturer_Part_Number" "BSS138LT3G"
-				(at 11.43 -798.73 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left top)
-				)
-			)
-			(symbol "BSS138LT3G_1_1"
-				(polyline
-					(pts
-						(xy 2.54 0) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 5.08) (xy 5.08 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 5.588) (xy 5.842 4.572)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 2.54) (xy 6.858 3.048) (xy 6.858 2.032) (xy 5.842 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 2.032) (xy 5.842 3.048)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 0) (xy 7.62 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.842 -0.508) (xy 5.842 0.508)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 6.35 2.54)
-					(radius 3.81)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 5.842 5.08)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 5.08) (xy 7.62 7.62)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 5.842 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 7.62 2.54) (xy 7.62 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(pin passive line
-					(at 0 0 0)
-					(length 2.54)
-					(name "G"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 10.16 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -1424,7 +1413,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "15   /   Status indicators and buzzer"
+	(text "15   /   Stavové LED a bzučák"
 		(exclude_from_sim no)
 		(at 20 20 0)
 		(effects
@@ -1533,7 +1522,7 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 81.28) (xy 223.52 101.6)
+			(xy 223.52 81.28) (xy 223.52 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1653,7 +1642,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 87.63) (xy 111.76 95.25)
+			(xy 111.76 87.63) (xy 111.76 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1673,7 +1662,7 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 87.63) (xy 71.12 95.25)
+			(xy 71.12 87.63) (xy 71.12 100.33)
 		)
 		(stroke
 			(width 0)
@@ -1703,7 +1692,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 87.63) (xy 153.67 95.25)
+			(xy 153.67 87.63) (xy 153.67 100.33)
 		)
 		(stroke
 			(width 0)
@@ -2114,8 +2103,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 104.14 105.41 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 111.76 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2125,7 +2114,7 @@
 		(dnp no)
 		(uuid "2c9be6fa-b688-5777-aeb2-896baa63ba77")
 		(property "Reference" "Q17"
-			(at 106.14 98.385 0)
+			(at 106.934 100.457 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2136,7 +2125,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 106.14 100.535 0)
+			(at 106.934 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2277,8 +2266,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 146.05 105.41 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 153.67 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2288,7 +2277,7 @@
 		(dnp no)
 		(uuid "3ce80d52-70a6-50ee-8830-df0839d23fe5")
 		(property "Reference" "Q18"
-			(at 148.05 98.385 0)
+			(at 148.844 100.457 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2299,7 +2288,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 148.05 100.535 0)
+			(at 148.844 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2440,8 +2429,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 63.5 105.41 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 71.12 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2451,7 +2440,7 @@
 		(dnp no)
 		(uuid "5237cf02-005b-5f42-894c-c9d51199a309")
 		(property "Reference" "Q16"
-			(at 65.5 98.385 0)
+			(at 66.294 100.457 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2462,7 +2451,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 65.5 100.535 0)
+			(at 66.294 102.616 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3459,8 +3448,8 @@
 		)
 	)
 	(symbol
-		(lib_id "personal_footprint:BSS138LT3G")
-		(at 215.9 111.76 0)
+		(lib_id "PowerRev:NMOS_GSD")
+		(at 223.52 111.76 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3470,7 +3459,7 @@
 		(dnp no)
 		(uuid "bb46132d-e26f-589a-aafb-86a9cd7776e2")
 		(property "Reference" "Q19"
-			(at 217.9 104.735 0)
+			(at 218.694 106.807 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3481,7 +3470,7 @@
 			)
 		)
 		(property "Value" "BSS138LT3G"
-			(at 217.9 106.885 0)
+			(at 218.694 108.966 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

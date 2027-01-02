@@ -5,7 +5,7 @@
 	(uuid "32231e84-833e-5d61-bacb-647466f7481f")
 	(paper "A4")
 	(title_block
-		(title "11   /   SPI accelerometer")
+		(title "11   /   Tříosý akcelerometr SPI")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -897,7 +897,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "11   /   SPI accelerometer"
+	(text "11   /   Tříosý akcelerometr SPI"
 		(exclude_from_sim no)
 		(at 20 20 0)
 		(effects
@@ -2065,5 +2065,16 @@
 				)
 			)
 		)
+	)
+	(text "U12   /   měření zrychlení ve třech osách"
+		(exclude_from_sim no)
+		(at 115.57 49.53 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left)
+		)
+		(uuid "166d622e-229b-52b6-8145-711f67ff943c")
 	)
 )

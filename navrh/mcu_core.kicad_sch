@@ -5,7 +5,7 @@
 	(uuid "9ea25a6b-4997-589d-af56-200ebc961239")
 	(paper "A4")
 	(title_block
-		(title "10   /   Controller, EEPROM and watchdog")
+		(title "10   /   Mikrokontrolér, EEPROM a dohled")
 	)
 	(lib_symbols
 		(symbol "Device:C"
@@ -2673,7 +2673,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Supply bypass"
+	(text "Blokovací kondenzátory"
 		(exclude_from_sim no)
 		(at 53.975 157.48 0)
 		(effects
@@ -2684,9 +2684,9 @@
 		)
 		(uuid "0d52e886-6909-5476-91df-c6137c388675")
 	)
-	(text "Watchdog"
+	(text "U11 hlídá běh MCU"
 		(exclude_from_sim no)
-		(at 239.395 114.935 0)
+		(at 201.93 107.95 0)
 		(effects
 			(font
 				(size 1.55 1.55)
@@ -2695,7 +2695,7 @@
 		)
 		(uuid "160037a2-bda5-51e1-a908-1c2b1dd5bf27")
 	)
-	(text "LSE"
+	(text "Krystal LSE"
 		(exclude_from_sim no)
 		(at 27.94 75.565 0)
 		(effects
@@ -2706,7 +2706,7 @@
 		)
 		(uuid "7c7be39a-f108-53ed-99d1-cf91e6ab92c5")
 	)
-	(text "10   /   Controller, EEPROM and watchdog"
+	(text "10   /   Mikrokontrolér, EEPROM a dohled"
 		(exclude_from_sim no)
 		(at 20 20 0)
 		(effects
@@ -2717,9 +2717,9 @@
 		)
 		(uuid "94b78977-ffc7-51a8-a77b-fae0a78347a4")
 	)
-	(text "Reset"
+	(text "Reset MCU"
 		(exclude_from_sim no)
-		(at 62.23 59.055 0)
+		(at 55.88 59.055 0)
 		(effects
 			(font
 				(size 1.55 1.55)
@@ -2728,9 +2728,9 @@
 		)
 		(uuid "97dea873-2353-5702-b3da-72befbe7958d")
 	)
-	(text "SPI EEPROM"
+	(text "U10   /   paměť EEPROM na SPI"
 		(exclude_from_sim no)
-		(at 236.22 60.325 0)
+		(at 203.2 44.45 0)
 		(effects
 			(font
 				(size 1.55 1.55)
@@ -2739,9 +2739,9 @@
 		)
 		(uuid "cbf36e5d-faca-599a-99ce-180fd524e19e")
 	)
-	(text "STM32G0"
+	(text "U9   /   řízení zařízení"
 		(exclude_from_sim no)
-		(at 116.205 40.005 0)
+		(at 101.6 35.56 0)
 		(effects
 			(font
 				(size 1.55 1.55)
@@ -5145,7 +5145,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "3e75e4f4-1e9b-5e07-b883-44c3d4797509")
 		(property "Reference" "R74"
 			(at 197.48 85.285 0)
@@ -5379,7 +5379,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "57fcf7e1-355d-5796-b458-e1e0ba35d85f")
 		(property "Reference" "C41"
 			(at 245.22 85.285 0)
@@ -7710,5 +7710,16 @@
 			(justify right)
 		)
 		(uuid "206f0385-5fdb-5740-a3fe-7067b588f45f")
+	)
+	(text "U10, C41 a R74 neosazovat."
+		(exclude_from_sim no)
+		(at 203.2 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "d310aaba-2b68-57d7-bcbc-c43ee33a8ba0")
 	)
 )

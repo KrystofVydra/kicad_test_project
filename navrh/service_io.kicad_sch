@@ -5,7 +5,7 @@
 	(uuid "e0f3a235-a3c5-5a51-a94f-ef5fc8b787a9")
 	(paper "A4")
 	(title_block
-		(title "14   /   Service connectors and test points")
+		(title "14   /   Servisní konektory a měřicí body")
 	)
 	(lib_symbols
 		(symbol "Connector:TestPoint"
@@ -1438,7 +1438,7 @@
 		)
 		(uuid "00428993-6348-55ee-9fa2-6a945e18eeb5")
 	)
-	(text "Discharge"
+	(text "Vybití článku"
 		(exclude_from_sim no)
 		(at 33.02 152.4 0)
 		(effects
@@ -1449,7 +1449,7 @@
 		)
 		(uuid "2261e56c-a1ee-58c4-accd-b3bd706541e3")
 	)
-	(text "TEST   |   Link 7–8. Leave 9–10 OPEN."
+	(text "Test   /   spojit 7–8. Piny 9 a 10 nepropojovat."
 		(exclude_from_sim no)
 		(at 121.34 120.87 0)
 		(effects
@@ -1460,7 +1460,7 @@
 		)
 		(uuid "2799a9f8-98c9-5b60-94d6-f969330619f4")
 	)
-	(text "Test points"
+	(text "Měřicí body"
 		(exclude_from_sim no)
 		(at 229.87 35.56 0)
 		(effects
@@ -1471,7 +1471,7 @@
 		)
 		(uuid "3907902c-ca31-58cc-8f1d-1e124a605d98")
 	)
-	(text "J5 stays connected to the sense circuit."
+	(text "J5 zůstává připojený k měření."
 		(exclude_from_sim no)
 		(at 121.34 141.87 0)
 		(effects
@@ -1493,7 +1493,7 @@
 		)
 		(uuid "5ffa1838-6031-5f58-9a2e-050759187c68")
 	)
-	(text "14   /   Service connectors and test points"
+	(text "14   /   Servisní konektory a měřicí body"
 		(exclude_from_sim no)
 		(at 20 20 0)
 		(effects
@@ -1504,7 +1504,7 @@
 		)
 		(uuid "770b53f8-325c-57ee-9c3f-6168242597ff")
 	)
-	(text "Do not drive VBAT, OUT_SW or DISCHARGE."
+	(text "Na VBAT, OUT_SW a DISCHARGE nepřivádět napětí."
 		(exclude_from_sim no)
 		(at 121.34 161.87 0)
 		(effects
@@ -1515,7 +1515,7 @@
 		)
 		(uuid "811e92a5-f650-5260-b636-ae074d2efd8a")
 	)
-	(text "9 to rated dummy load, return to 1 (GND)."
+	(text "Zkušební zátěž připojit mezi 9 a 1 (GND)."
 		(exclude_from_sim no)
 		(at 121.34 127.87 0)
 		(effects
@@ -1526,7 +1526,7 @@
 		)
 		(uuid "89635930-a6b3-5e29-993a-f84bfa956478")
 	)
-	(text "J8   /   External plug options"
+	(text "J8   /   Zapojení zástrčky"
 		(exclude_from_sim no)
 		(at 121.34 90.87 0)
 		(effects
@@ -1537,7 +1537,7 @@
 		)
 		(uuid "9943cb8c-7d00-5c88-a69a-5edb135c7e77")
 	)
-	(text "13–15 monitor MCU inputs after isolation."
+	(text "Piny 13–15 sledují vstupy MCU za oddělením."
 		(exclude_from_sim no)
 		(at 121.34 168.87 0)
 		(effects
@@ -1548,7 +1548,7 @@
 		)
 		(uuid "aa6ffd31-b5b9-5a4a-8cae-d95189c02728")
 	)
-	(text "Power off and discharge before changing plugs."
+	(text "Před výměnou vypnout napájení a vybít zásobník."
 		(exclude_from_sim no)
 		(at 121.34 154.87 0)
 		(effects
@@ -1559,7 +1559,7 @@
 		)
 		(uuid "ac03bbed-1bce-5bda-9e12-b8bb663d1f61")
 	)
-	(text "Exercise field inputs at J2–J4."
+	(text "Vyzkoušet vstupy J2 až J4."
 		(exclude_from_sim no)
 		(at 121.34 175.87 0)
 		(effects
@@ -1570,7 +1570,7 @@
 		)
 		(uuid "b6b6bce2-9a95-5ed3-b104-340829adc3dd")
 	)
-	(text "Empty header opens both paths."
+	(text "Bez zástrčky jsou obě cesty rozpojené."
 		(exclude_from_sim no)
 		(at 121.34 107.87 0)
 		(effects
@@ -1581,7 +1581,7 @@
 		)
 		(uuid "c2b983fc-3bff-5a4c-9377-f0424438e6e1")
 	)
-	(text "RUN   |   Link 7–8 and 9–10 only"
+	(text "Provoz   /   spojit pouze 7–8 a 9–10"
 		(exclude_from_sim no)
 		(at 121.34 100.87 0)
 		(effects
@@ -1592,7 +1592,7 @@
 		)
 		(uuid "c56fa95f-2053-588f-bd74-e974133fc9f9")
 	)
-	(text "Service header"
+	(text "Servisní konektor"
 		(exclude_from_sim no)
 		(at 33.02 100.33 0)
 		(effects
@@ -1603,7 +1603,7 @@
 		)
 		(uuid "c62e1017-cb07-54ff-9942-9d9e5293650f")
 	)
-	(text "10 to 1 clamps J5.1. J5.2 is already GND."
+	(text "Spojit 10–1 pro uzemnění J5.1. J5.2 je na GND."
 		(exclude_from_sim no)
 		(at 121.34 134.87 0)
 		(effects
