@@ -1,0 +1,43 @@
+﻿Vývod U9,Pin MCU,Signál,Směr vůči MCU,Barva,Další listy se součástkami na síti
+1,PC13,MCU_ARM_LATCH,vstup,modrá,13. Logika HV a ochrany
+2,PC14,MCU_OSC_IN,vstup,modrá,místní na MCU
+3,PC15,MCU_OSC_OUT,výstup,oranžová,místní na MCU
+10,PF2,MCU_NRST,obousměrný,fialová,14. Servisní rozhraní
+11,PA0,MCU_ADC_FET_VDD_SENSE,vstup,modrá,5. Měření napětí a teploty
+12,PA1,MCU_ADC_JP_HV_SW1_SENSE,vstup,modrá,5. Měření napětí a teploty
+13,PA2,MCU_ADC_VBAT_SENSE,vstup,modrá,5. Měření napětí a teploty
+14,PA3,MCU_ADC_VDD_SENSE,vstup,modrá,5. Měření napětí a teploty
+15,PA4,MCU_ADC_NTC,vstup,modrá,5. Měření napětí a teploty
+16,PA5,MCU_ADC_ROT,vstup,modrá,6. Volič režimu
+17,PA6,MCU_CELL_AUTH,výstup,oranžová,13. Logika HV a ochrany
+18,PA7,MCU_ADC_CONT_SENSE,vstup,modrá,12. Výkon HV
+19,PB0,MCU_ADC_JP_HV_Q10_SENSE,vstup,modrá,5. Měření napětí a teploty
+20,PB1,MCU_EXT_SENSE,vstup,modrá,6. Volič režimu
+21,PB2,MCU_ACC_CS,výstup,oranžová,11. Akcelerometr
+22,PB10,MCU_LED2,výstup,oranžová,15. Stavové LED a bzučák
+23,PB11,MCU_LED3,výstup,oranžová,15. Stavové LED a bzučák
+24,PB12,MCU_WDI,výstup,oranžová,místní na MCU
+25,PB13,MCU_DUMP_HOLD,výstup,oranžová,13. Logika HV a ochrany
+26,PB14,MCU_CHARGE_EN,výstup,oranžová,13. Logika HV a ochrany
+27,PB15,MCU_OUT_EN1,výstup,oranžová,13. Logika HV a ochrany
+28,PA8,MCU_LED1,výstup,oranžová,15. Stavové LED a bzučák
+29,PA9/UCPD1_DBCC1,MCU_UART_TX,výstup,oranžová,14. Servisní rozhraní
+30,PC6,MCU_OUT_EN2,výstup,oranžová,13. Logika HV a ochrany
+31,PC7,MCU_DISCHARGE,výstup,oranžová,14. Servisní rozhraní
+32,PA10/UCPD1_DBCC2,MCU_UART_RX,vstup,modrá,14. Servisní rozhraní
+33,PA9/PA11,MCU_BUZZER,výstup,oranžová,15. Stavové LED a bzučák
+34,PA10/PA12,MCU_CONT,výstup,oranžová,12. Výkon HV
+35,PA13,MCU_SWDIO,obousměrný,fialová,14. Servisní rozhraní
+36,PA14,MCU_SWCLK,vstup,modrá,14. Servisní rozhraní
+37,PA15,MCU_EEP_CS,výstup,oranžová,místní na MCU
+38,PD0,MCU_ACC_INT1,vstup,modrá,11. Akcelerometr
+39,PD1,MCU_ACC_INT2,vstup,modrá,11. Akcelerometr
+40,PD2,MCU_UV_SENSE,vstup,modrá,13. Logika HV a ochrany
+41,PD3,MCU_HV_ARM,výstup,oranžová,13. Logika HV a ochrany
+42,PB3,MCU_SPI_SCK,výstup,oranžová,11. Akcelerometr
+43,PB4,MCU_SPI_MISO,vstup,modrá,11. Akcelerometr
+44,PB5,MCU_SPI_MOSI,výstup,oranžová,11. Akcelerometr
+45,PB6,MCU_IN1,vstup,modrá,14. Servisní rozhraní / 7. Vstup 1
+46,PB7,MCU_IN2,vstup,modrá,14. Servisní rozhraní / 8. Vstup 2
+47,PB8,MCU_IN3,vstup,modrá,14. Servisní rozhraní / 9. Vstup 3
+48,PB9,MCU_BOOST_EN,výstup,oranžová,13. Logika HV a ochrany

@@ -2996,8 +2996,9 @@
 			(xy 359.41 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "00012390-7a08-5a06-bc32-b375a9567754")
 	)
@@ -3106,8 +3107,9 @@
 			(xy 330.2 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "18273787-8761-5d17-a803-ac2fcc67de6a")
 	)
@@ -3117,8 +3119,9 @@
 			(xy 345.44 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "19ac551b-a24e-510b-a21a-3e29090f512d")
 	)
@@ -3161,8 +3164,9 @@
 			(xy 102.87 177.8)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "2d8addf4-c127-41ed-a26a-eb3a3615b91d")
 	)
@@ -3294,8 +3298,9 @@
 			(xy 359.41 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "5473c2e6-ac47-57f1-8ca6-ddc8e2c3e379")
 	)
@@ -3349,8 +3354,9 @@
 			(xy 43.18 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "5a22fa6b-e9b9-5ef5-ba29-7ce23bcdce75")
 	)
@@ -3615,8 +3621,9 @@
 			(xy 384.81 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "8e8d1c9d-2b5e-4bb2-a734-392e13376c9f")
 	)
@@ -3769,8 +3776,9 @@
 			(xy 109.22 177.8)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "a7e81511-9474-42b7-8346-e217839e4d23")
 	)
@@ -3803,8 +3811,9 @@
 			(xy 330.2 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "b303c3c5-8e0a-4eb1-8899-3631f40ddbda")
 	)
@@ -3891,8 +3900,9 @@
 			(xy 87.63 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "c4f746a9-76f7-5a05-91f7-6409492d3a85")
 	)
@@ -3935,8 +3945,9 @@
 			(xy 372.11 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "cacbc749-2cc7-55ce-a292-229a6d9c1251")
 	)
@@ -4024,8 +4035,9 @@
 			(xy 372.11 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "d6f16c14-6095-494c-871f-fd6006888942")
 	)
@@ -4090,8 +4102,9 @@
 			(xy 102.87 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "e3cddd82-ee7a-5135-b438-ea913735af31")
 	)
@@ -4145,8 +4158,9 @@
 			(xy 345.44 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "f1e93c1f-0fa1-5385-bb99-23bf2df64bb3")
 	)
@@ -4178,8 +4192,9 @@
 			(xy 87.63 177.8)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "fa49109b-9e5a-501e-ba5e-6cc6c8b3c738")
 	)
@@ -4302,7 +4317,7 @@
 		)
 		(uuid "0367c508-98cd-5f8a-aea4-be8b1b4b1925")
 	)
-	(hierarchical_label "OUT_SW"
+	(hierarchical_label "MON_SW2_IN"
 		(shape passive)
 		(at 207.01 175.26 90)
 		(effects
@@ -4313,7 +4328,7 @@
 		)
 		(uuid "12b164af-5bc8-54a8-bd1f-cfe570e51f14")
 	)
-	(hierarchical_label "PULSE_OUT"
+	(hierarchical_label "JP_OUT_L7"
 		(shape passive)
 		(at 280.67 180.34 0)
 		(effects
@@ -4336,29 +4351,31 @@
 		)
 		(uuid "8d5cc478-8040-57ce-a323-9ed398bbfa09")
 	)
-	(hierarchical_label "FET_VDD_SW"
+	(hierarchical_label "JP_HV_SW1"
 		(shape passive)
 		(at 43.18 180.34 0)
 		(effects
 			(font
 				(size 1 1)
+				(color 179 19 89 1)
 			)
 			(justify left)
 		)
 		(uuid "db196863-d2e7-5e9a-a43e-0221ad148fab")
 	)
-	(hierarchical_label "HV_LINK"
+	(hierarchical_label "JP_HV_Q10"
 		(shape passive)
 		(at 80.01 177.8 180)
 		(effects
 			(font
 				(size 1 1)
+				(color 179 19 89 1)
 			)
 			(justify right)
 		)
 		(uuid "e3c0743f-5acf-53ce-abff-619689b8cac3")
 	)
-	(hierarchical_label "OUTPUT_P"
+	(hierarchical_label "MON_L7_IN"
 		(shape passive)
 		(at 261.62 184.15 270)
 		(effects
@@ -13347,12 +13364,13 @@
 			)
 		)
 	)
-	(hierarchical_label "LOAD_P"
+	(hierarchical_label "JP_OUT_J5"
 		(shape passive)
 		(at 299.72 194.31 180)
 		(effects
 			(font
 				(size 1.05 1.05)
+				(color 179 19 89 1)
 			)
 			(justify right)
 		)
@@ -13364,8 +13382,9 @@
 			(xy 309.88 194.31)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "141d7b0e-8bf1-537e-839c-9f7e48751f8b")
 	)
@@ -13375,8 +13394,9 @@
 			(xy 309.88 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "97bf9d33-9ded-5ea0-929f-19b2609d9d4f")
 	)
@@ -13386,8 +13406,9 @@
 			(xy 321.31 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "c694d25a-999f-5ad9-80ee-a43ded8f30c6")
 	)
@@ -13403,8 +13424,9 @@
 			(xy 321.31 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "265f6900-8dc8-55ea-8f1b-a33323b67015")
 	)
@@ -13414,8 +13436,9 @@
 			(xy 321.31 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "4675421c-206e-5ebc-9b8c-c449bea01c01")
 	)
@@ -13425,8 +13448,9 @@
 			(xy 321.31 186.69)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "e42ee526-8f7c-565e-a3ea-cc9550c42c30")
 	)
@@ -14330,9 +14354,9 @@
 		)
 		(uuid "dc0443f0-cba5-5b6a-9fcc-d687e03f4bd7")
 	)
-	(text "Servis/J8   •   7–8"
+	(text "JP_HV   /   Servis/J8.7–8"
 		(exclude_from_sim no)
-		(at 48.26 172.72 0)
+		(at 44.45 172.72 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -14342,7 +14366,7 @@
 		)
 		(uuid "76d49d70-ba8b-5ed6-80f1-11a6cde119dd")
 	)
-	(text "FET_VDD_SW   ↔   HV_LINK"
+	(text "JP_HV_SW1   ↔   JP_HV_Q10"
 		(exclude_from_sim no)
 		(at 45.72 187.96 0)
 		(effects
@@ -14375,9 +14399,9 @@
 		)
 		(uuid "01d3882e-ef31-5139-81d4-aeb5663e903c")
 	)
-	(text "Servis/J8   •   9–10"
+	(text "JP_OUT   /   Servis/J8.9–10"
 		(exclude_from_sim no)
-		(at 266.7 172.72 0)
+		(at 261.62 172.72 0)
 		(effects
 			(font
 				(size 1.65 1.65)
@@ -14387,9 +14411,9 @@
 		)
 		(uuid "88f3ac2c-5853-5aa3-a7bb-18d16a0b78c3")
 	)
-	(text "PULSE_OUT   ↔   LOAD_P"
+	(text "JP_OUT_L7   ↔   JP_OUT_J5"
 		(exclude_from_sim no)
-		(at 270.51 187.96 0)
+		(at 266.7 187.96 0)
 		(effects
 			(font
 				(size 1.4 1.4)
@@ -14399,7 +14423,7 @@
 		)
 		(uuid "391c1dd1-4905-567b-8e90-5c0571317d5b")
 	)
-	(text "Při testu nepropojit"
+	(text "Jen v provozu"
 		(exclude_from_sim no)
 		(at 269.24 195.58 0)
 		(effects
@@ -14422,5 +14446,29 @@
 			(justify left)
 		)
 		(uuid "47a2012b-54fa-5d67-999a-98d6273ab741")
+	)
+	(text "Servis/J8.10 vede i na Volič/R83."
+		(exclude_from_sim no)
+		(at 322.58 226.06 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(color 179 19 89 1)
+			)
+			(justify left)
+		)
+		(uuid "d0798142-5507-5796-98eb-94a8b8004747")
+	)
+	(text "Servis/J8.7 a Servis/J8.8 vedou také na list Měření."
+		(exclude_from_sim no)
+		(at 96.52 223.52 0)
+		(effects
+			(font
+				(size 1.35 1.35)
+				(color 179 19 89 1)
+			)
+			(justify left)
+		)
+		(uuid "ca5afab4-1ceb-529f-8591-7b58a96f21b8")
 	)
 )

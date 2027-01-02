@@ -1629,12 +1629,13 @@
 			)
 		)
 	)
-	(hierarchical_label "LOAD_P"
+	(hierarchical_label "JP_OUT_J5"
 		(shape passive)
 		(at 43.18 96.52 180)
 		(effects
 			(font
 				(size 1.05 1.05)
+				(color 179 19 89 1)
 			)
 			(justify right)
 		)
@@ -1646,8 +1647,9 @@
 			(xy 52.07 96.52)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "d029a755-374b-54de-8084-eb187f2fe1f9")
 	)
@@ -4791,7 +4793,7 @@
 		)
 		(uuid "d1886d8a-248b-5b28-8ae2-7ca556baefe9")
 	)
-	(text "OFF   /   A–1 vybíjí CELL_SW. B–5 stáhne Výkon HV/J5.1 přes R83 k zemi."
+	(text "OFF   /   A–1 vybíjí CELL_SW. B–5 stáhne Servis/J8.10 a Výkon HV/J5.1 přes R83 k zemi."
 		(exclude_from_sim no)
 		(at 157.48 124.46 0)
 		(effects

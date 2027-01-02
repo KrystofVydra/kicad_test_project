@@ -458,12 +458,13 @@
 				(justify right)
 			)
 		)
-		(pin "LOAD_P" passive
+		(pin "JP_OUT_J5" passive
 			(at 262.89 55.88 0)
 			(uuid "267c7d63-1f9f-581b-94e1-9e3ffc252de1")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify right)
 			)
@@ -561,16 +562,18 @@
 			(xy 288.29 55.88)
 		)
 		(stroke
-			(width 0)
+			(width 0.45)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "9c9d3955-e72f-5059-a46d-2c65c15917cd")
 	)
-	(label "LOAD_P"
+	(label "JP_OUT_J5"
 		(at 288.29 55.88 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.12 1.12)
+				(color 179 19 89 1)
 			)
 			(justify right bottom)
 		)
@@ -831,22 +834,24 @@
 				(justify left top)
 			)
 		)
-		(pin "FET_VDD_SW" input
+		(pin "JP_HV_SW1" input
 			(at 40.64 107.95 180)
 			(uuid "79ad3841-e8c6-5d0e-995f-c7c9c8d478f7")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify left)
 			)
 		)
-		(pin "HV_LINK" input
+		(pin "JP_HV_Q10" input
 			(at 40.64 118.11 180)
 			(uuid "95e36fc5-0f44-5ec6-8f26-919e44764272")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify left)
 			)
@@ -895,7 +900,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_ADC_FET_VDD_SW_SENSE" output
+		(pin "MCU_ADC_JP_HV_SW1_SENSE" output
 			(at 100.33 113.03 0)
 			(uuid "447ce4c0-a0bb-5a7e-9e40-8fccafacb990")
 			(effects
@@ -906,7 +911,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_ADC_HV_LINK_SENSE" output
+		(pin "MCU_ADC_JP_HV_Q10_SENSE" output
 			(at 100.33 118.11 0)
 			(uuid "9510a9a1-82de-5e48-b579-1a9b358f1110")
 			(effects
@@ -931,16 +936,18 @@
 			(xy 36.83 107.95)
 		)
 		(stroke
-			(width 0)
+			(width 0.45)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "be7f829b-9fc3-5068-b14f-6fbf39b3233a")
 	)
-	(label "FET_VDD_SW"
+	(label "JP_HV_SW1"
 		(at 36.83 107.95 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.12 1.12)
+				(color 179 19 89 1)
 			)
 			(justify right bottom)
 		)
@@ -952,16 +959,18 @@
 			(xy 36.83 118.11)
 		)
 		(stroke
-			(width 0)
+			(width 0.45)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "37117069-8179-5a49-8d72-756e74f5f286")
 	)
-	(label "HV_LINK"
+	(label "JP_HV_Q10"
 		(at 36.83 118.11 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.12 1.12)
+				(color 179 19 89 1)
 			)
 			(justify right bottom)
 		)
@@ -1444,7 +1453,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_ADC_FET_VDD_SW_SENSE" passive
+		(pin "MCU_ADC_JP_HV_SW1_SENSE" passive
 			(at 127 113.03 180)
 			(uuid "829c600e-4f3e-552b-bfaf-174ccc88112e")
 			(effects
@@ -1455,7 +1464,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_ADC_HV_LINK_SENSE" passive
+		(pin "MCU_ADC_JP_HV_Q10_SENSE" passive
 			(at 127 118.11 180)
 			(uuid "39c09bbb-1af2-5e15-acca-ea8ff082ef02")
 			(effects
@@ -2293,62 +2302,65 @@
 				(justify left)
 			)
 		)
-		(pin "FET_VDD_SW" passive
+		(pin "JP_HV_SW1" passive
 			(at 358.14 158.75 270)
 			(uuid "a6386a85-d65b-58d2-a298-43e8b37d75b6")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify left)
 			)
 		)
-		(pin "HV_LINK" passive
+		(pin "JP_HV_Q10" passive
 			(at 365.76 158.75 270)
 			(uuid "8f9bb180-34b5-5c07-a0f4-6e33efb73db9")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify left)
 			)
 		)
-		(pin "OUT_SW" passive
+		(pin "MON_SW2_IN" passive
 			(at 373.38 158.75 270)
 			(uuid "a2cd79e7-410f-5017-83ae-3d5b9e1def9d")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
 				)
 				(justify left)
 			)
 		)
-		(pin "OUTPUT_P" passive
+		(pin "MON_L7_IN" passive
 			(at 381 158.75 270)
 			(uuid "36a71389-dc03-5f86-abf3-b13dae96b28b")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
 				)
 				(justify left)
 			)
 		)
-		(pin "PULSE_OUT" passive
+		(pin "JP_OUT_L7" passive
 			(at 388.62 158.75 270)
 			(uuid "1d5951de-1f9a-5d8f-b48c-e78b42d8d56b")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
 				)
 				(justify left)
 			)
 		)
-		(pin "LOAD_P" passive
+		(pin "JP_OUT_J5" passive
 			(at 396.24 158.75 270)
 			(uuid "c8933984-8284-5dbb-abd3-c6b17f0e2380")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify left)
 			)
@@ -2807,62 +2819,65 @@
 				(justify left)
 			)
 		)
-		(pin "FET_VDD_SW" passive
+		(pin "JP_HV_SW1" passive
 			(at 358.14 176.53 90)
 			(uuid "c9c3523e-69ff-575a-bbb7-0e32e1e406a1")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify right)
 			)
 		)
-		(pin "HV_LINK" passive
+		(pin "JP_HV_Q10" passive
 			(at 365.76 176.53 90)
 			(uuid "441f495c-3d56-5a85-b0b6-3a82073253cf")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify right)
 			)
 		)
-		(pin "OUT_SW" passive
+		(pin "MON_SW2_IN" passive
 			(at 373.38 176.53 90)
 			(uuid "0ebe9fbe-3c4e-5222-be49-b9bf8b66e318")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
 				)
 				(justify right)
 			)
 		)
-		(pin "OUTPUT_P" passive
+		(pin "MON_L7_IN" passive
 			(at 381 176.53 90)
 			(uuid "ccea3a88-ff3f-5057-b9ce-50da24e2a1c8")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
 				)
 				(justify right)
 			)
 		)
-		(pin "PULSE_OUT" passive
+		(pin "JP_OUT_L7" passive
 			(at 388.62 176.53 90)
 			(uuid "fa0fb1fe-2eaf-550d-8bd3-c9f38f673a0a")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
 				)
 				(justify right)
 			)
 		)
-		(pin "LOAD_P" passive
+		(pin "JP_OUT_J5" passive
 			(at 396.24 176.53 90)
 			(uuid "f7036f86-514e-5367-a426-2205052dd1d8")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.21 1.21)
+					(color 179 19 89 1)
 				)
 				(justify right)
 			)
@@ -3022,16 +3037,18 @@
 			(xy 358.14 176.53)
 		)
 		(stroke
-			(width 0)
+			(width 0.45)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "5280b727-9319-55cb-b823-daecd18f4036")
 	)
-	(label "FET_VDD_SW"
+	(label "JP_HV_SW1"
 		(at 358.14 172.72 90)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.12 1.12)
+				(color 179 19 89 1)
 			)
 			(justify left bottom)
 		)
@@ -3043,16 +3060,18 @@
 			(xy 365.76 176.53)
 		)
 		(stroke
-			(width 0)
+			(width 0.45)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "bcf950d7-20d4-515f-9951-6c01f2068914")
 	)
-	(label "HV_LINK"
+	(label "JP_HV_Q10"
 		(at 365.76 172.72 90)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.12 1.12)
+				(color 179 19 89 1)
 			)
 			(justify left bottom)
 		)
@@ -3097,16 +3116,18 @@
 			(xy 396.24 176.53)
 		)
 		(stroke
-			(width 0)
+			(width 0.45)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "5157e825-3df8-59ea-88be-8668b5c4f22b")
 	)
-	(label "LOAD_P"
+	(label "JP_OUT_J5"
 		(at 396.24 172.72 90)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.12 1.12)
+				(color 179 19 89 1)
 			)
 			(justify left bottom)
 		)
@@ -3410,6 +3431,264 @@
 			(justify left)
 		)
 		(uuid "c0237db9-7bb3-56a9-9b12-a0d091b5720e")
+	)
+	(label "MON_SW2_IN"
+		(at 373.38 172.72 90)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left bottom)
+		)
+		(uuid "db6bda59-4ecf-5972-8ef9-620591d9ad74")
+	)
+	(label "MON_L7_IN"
+		(at 381 172.72 90)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left bottom)
+		)
+		(uuid "3cdf37ee-5a30-5e0b-86f0-a5245ed67a86")
+	)
+	(label "JP_OUT_L7"
+		(at 388.62 172.72 90)
+		(effects
+			(font
+				(size 1.12 1.12)
+			)
+			(justify left bottom)
+		)
+		(uuid "65d773ca-6209-552f-956b-edf8097bab5f")
+	)
+	(rectangle
+		(start 355.219 130.81)
+		(end 368.681 194.945)
+		(stroke
+			(width 0.36)
+			(type default)
+			(color 10 107 109 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "0e606ed2-6f11-55ca-bcdd-6c260ae1c43d")
+	)
+	(text "JP_HV"
+		(exclude_from_sim no)
+		(at 361.95 135.255 0)
+		(effects
+			(font
+				(size 1.56 1.56)
+				(color 10 107 109 1)
+			)
+		)
+		(uuid "3e8c548a-9d1c-563e-b845-c39cf96be8ab")
+	)
+	(text "J8 / 7–8"
+		(exclude_from_sim no)
+		(at 361.95 139.7 0)
+		(effects
+			(font
+				(size 1.23 1.23)
+				(color 10 107 109 1)
+			)
+		)
+		(uuid "28857201-efd9-5cc1-b395-f05ddf46a759")
+	)
+	(polyline
+		(pts
+			(xy 356.87 142.24)
+			(xy 367.03 142.24)
+		)
+		(stroke
+			(width 0.21)
+			(type default)
+			(color 10 107 109 1)
+		)
+		(uuid "8e6314b7-9f49-504c-9fdc-3bce7060bade")
+	)
+	(rectangle
+		(start 385.699 130.81)
+		(end 399.161 194.945)
+		(stroke
+			(width 0.36)
+			(type default)
+			(color 10 107 109 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "12370ed3-b6a5-50dc-b01c-33c227e54688")
+	)
+	(text "JP_OUT"
+		(exclude_from_sim no)
+		(at 392.43 135.255 0)
+		(effects
+			(font
+				(size 1.56 1.56)
+				(color 10 107 109 1)
+			)
+		)
+		(uuid "1f047cec-fe19-57e3-bda4-647bc3317e8a")
+	)
+	(text "J8 / 9–10"
+		(exclude_from_sim no)
+		(at 392.43 139.7 0)
+		(effects
+			(font
+				(size 1.23 1.23)
+				(color 10 107 109 1)
+			)
+		)
+		(uuid "e44cd8b9-a9e2-5fc9-b0a1-0433557f0324")
+	)
+	(polyline
+		(pts
+			(xy 387.35 142.24)
+			(xy 397.51 142.24)
+		)
+		(stroke
+			(width 0.21)
+			(type default)
+			(color 10 107 109 1)
+		)
+		(uuid "dd10e5ff-8457-5cb5-8c63-df840e026c90")
+	)
+	(text "Měření"
+		(exclude_from_sim no)
+		(at 377.19 135.255 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(color 51 77 99 1)
+			)
+		)
+		(uuid "39182dcc-ce48-59a2-8023-23ce5000d531")
+	)
+	(text "11 a 12"
+		(exclude_from_sim no)
+		(at 377.19 139.7 0)
+		(effects
+			(font
+				(size 1.2 1.2)
+				(color 51 77 99 1)
+			)
+		)
+		(uuid "d2fb0efc-6867-5946-8795-c188f20480ad")
+	)
+	(text "7"
+		(exclude_from_sim no)
+		(at 358.14 191.77 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(color 179 19 89 1)
+			)
+		)
+		(uuid "ef5826df-68a1-51f8-a052-df0651eee0a5")
+	)
+	(text "8"
+		(exclude_from_sim no)
+		(at 365.76 191.77 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(color 179 19 89 1)
+			)
+		)
+		(uuid "8133eba1-3fa9-5115-bd3b-683dd56bb5d3")
+	)
+	(text "11"
+		(exclude_from_sim no)
+		(at 373.38 191.77 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(color 51 77 99 1)
+			)
+		)
+		(uuid "43dc75b4-6e31-503c-a645-4159208cc254")
+	)
+	(text "12"
+		(exclude_from_sim no)
+		(at 381 191.77 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(color 51 77 99 1)
+			)
+		)
+		(uuid "df0117d2-2a54-5fa6-9ba3-6d4d2ce10f30")
+	)
+	(text "9"
+		(exclude_from_sim no)
+		(at 388.62 191.77 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(color 10 107 109 1)
+			)
+		)
+		(uuid "95f0287e-54bf-5806-8b5a-f05f1735d4a3")
+	)
+	(text "10"
+		(exclude_from_sim no)
+		(at 396.24 191.77 0)
+		(effects
+			(font
+				(size 1.36 1.36)
+				(color 179 19 89 1)
+			)
+		)
+		(uuid "c2fef4cf-d4a8-54d2-80f1-18615fa03134")
+	)
+	(text "7, 8 → 5. Měření"
+		(exclude_from_sim no)
+		(at 361.95 198.755 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(color 179 19 89 1)
+			)
+		)
+		(uuid "4eafaf3d-575a-5ec4-a3b7-cc430cb30044")
+	)
+	(text "10 → 6. Volič"
+		(exclude_from_sim no)
+		(at 392.43 198.755 0)
+		(effects
+			(font
+				(size 1.18 1.18)
+				(color 179 19 89 1)
+			)
+		)
+		(uuid "546ae17b-a7fd-5a31-8121-b43dbff358a1")
+	)
+	(polyline
+		(pts
+			(xy 19.05 276.86)
+			(xy 26.67 276.86)
+		)
+		(stroke
+			(width 1.1)
+			(type default)
+			(color 179 19 89 1)
+		)
+		(uuid "30f880e9-7869-5c23-bad0-846b7afb508f")
+	)
+	(text "Odbočka z rozhraní Servis/J8 na další list"
+		(exclude_from_sim no)
+		(at 29.21 276.86 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 179 19 89 1)
+			)
+			(justify left)
+		)
+		(uuid "09c258eb-48d9-50e8-816d-3296fd085114")
 	)
 	(sheet_instances
 		(path "/"

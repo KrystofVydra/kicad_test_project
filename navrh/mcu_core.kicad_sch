@@ -4312,7 +4312,7 @@
 		)
 		(uuid "91a2a64f-74a3-57ad-a50b-283a3efd9a03")
 	)
-	(hierarchical_label "MCU_ADC_FET_VDD_SW_SENSE"
+	(hierarchical_label "MCU_ADC_JP_HV_SW1_SENSE"
 		(shape passive)
 		(at 168.91 55.88 0)
 		(effects
@@ -4468,7 +4468,7 @@
 		)
 		(uuid "ed5d5799-a35e-5aae-8aef-23c64a750de7")
 	)
-	(hierarchical_label "MCU_ADC_HV_LINK_SENSE"
+	(hierarchical_label "MCU_ADC_JP_HV_Q10_SENSE"
 		(shape passive)
 		(at 168.91 96.52 0)
 		(effects

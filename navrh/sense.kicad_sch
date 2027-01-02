@@ -547,7 +547,7 @@
 		)
 		(uuid "3b231d3a-34f4-5ece-9073-c6573220cf5b")
 	)
-	(text "Propojka HV"
+	(text "Servis/J8.8   /   před Výkon HV/Q10"
 		(exclude_from_sim no)
 		(at 174.0 120.08 0)
 		(effects
@@ -580,7 +580,7 @@
 		)
 		(uuid "89d9115f-2ce5-532d-81c4-79f24afa7c50")
 	)
-	(text "Za spínačem Výkon HV/SW1"
+	(text "Servis/J8.7   /   za Výkon HV/SW1"
 		(exclude_from_sim no)
 		(at 62.0 120.08 0)
 		(effects
@@ -953,21 +953,25 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 125.73) (xy 198.12 130.81)
+			(xy 198.12 125.73)
+			(xy 198.12 130.81)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "c1c6a3a5-9fad-58b8-a9c1-0acca91d9776")
 	)
 	(wire
 		(pts
-			(xy 173.99 125.73) (xy 198.12 125.73)
+			(xy 173.99 125.73)
+			(xy 198.12 125.73)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "ca317d87-f0ee-5b18-b7e1-e02c0cfb3823")
 	)
@@ -1027,11 +1031,13 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 125.73) (xy 87.63 125.73)
+			(xy 63.5 125.73)
+			(xy 87.63 125.73)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "e80658e0-12d4-528b-8f35-10b58aae8f84")
 	)
@@ -1059,11 +1065,13 @@
 	)
 	(wire
 		(pts
-			(xy 87.63 125.73) (xy 87.63 130.81)
+			(xy 87.63 125.73)
+			(xy 87.63 130.81)
 		)
 		(stroke
-			(width 0)
+			(width 0.38)
 			(type default)
+			(color 179 19 89 1)
 		)
 		(uuid "fe49e819-c57c-53e8-832d-286a3b7d3b1f")
 	)
@@ -1091,18 +1099,19 @@
 		)
 		(uuid "77f104d3-967d-5ec8-b786-4409c226368c")
 	)
-	(hierarchical_label "FET_VDD_SW"
+	(hierarchical_label "JP_HV_SW1"
 		(shape input)
 		(at 63.5 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(color 179 19 89 1)
 			)
 			(justify right)
 		)
 		(uuid "80fa536b-6688-50b6-b8f9-6696fe2b5852")
 	)
-	(hierarchical_label "MCU_ADC_HV_LINK_SENSE"
+	(hierarchical_label "MCU_ADC_JP_HV_Q10_SENSE"
 		(shape output)
 		(at 223.52 139.7 0)
 		(effects
@@ -1126,7 +1135,7 @@
 		)
 		(uuid "9e774810-52bf-5af7-9bf6-b683ce631fd2")
 	)
-	(hierarchical_label "MCU_ADC_FET_VDD_SW_SENSE"
+	(hierarchical_label "MCU_ADC_JP_HV_SW1_SENSE"
 		(shape output)
 		(at 114.3 139.7 0)
 		(effects
@@ -1150,12 +1159,13 @@
 		)
 		(uuid "bfe7818b-93a6-5ae4-8640-85fa449bc266")
 	)
-	(hierarchical_label "HV_LINK"
+	(hierarchical_label "JP_HV_Q10"
 		(shape input)
 		(at 173.99 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(color 179 19 89 1)
 			)
 			(justify right)
 		)
