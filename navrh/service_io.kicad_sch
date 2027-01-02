@@ -1936,11 +1936,13 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 132.08) (xy 52.07 132.08)
+			(xy 62.23 132.08)
+			(xy 52.07 132.08)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "038d9a9f-4285-5943-b227-a961e7900495")
 	)
@@ -1956,11 +1958,13 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 57.15) (xy 67.31 57.15)
+			(xy 59.69 57.15)
+			(xy 67.31 57.15)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 135 51 171 1)
 		)
 		(uuid "1a088e9e-1163-567f-816b-c18e79262858")
 	)
@@ -2006,11 +2010,13 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 64.77) (xy 67.31 64.77)
+			(xy 59.69 64.77)
+			(xy 67.31 64.77)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 135 51 171 1)
 		)
 		(uuid "2b90087b-ad45-5a0a-82ee-dafd7b1ba6be")
 	)
@@ -2036,11 +2042,13 @@
 	)
 	(wire
 		(pts
-			(xy 57.15 168.91) (xy 45.72 168.91)
+			(xy 57.15 168.91)
+			(xy 45.72 168.91)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "37bf53b6-4045-5312-bcd5-cddc7fa15f3c")
 	)
@@ -2076,11 +2084,13 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 66.04) (xy 120.65 66.04)
+			(xy 140.97 66.04)
+			(xy 120.65 66.04)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "52c9cca5-3a06-5910-8f65-a189ee08e2ee")
 	)
@@ -2106,11 +2116,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 129.54) (xy 85.09 129.54)
+			(xy 74.93 129.54)
+			(xy 85.09 129.54)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "74c3c0dc-4839-58ff-a535-b4d66ba25175")
 	)
@@ -2126,11 +2138,13 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 129.54) (xy 52.07 129.54)
+			(xy 62.23 129.54)
+			(xy 52.07 129.54)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "8b163b41-699d-5400-8c5d-4f790795f6ec")
 	)
@@ -2146,11 +2160,13 @@
 	)
 	(wire
 		(pts
-			(xy 74.93 132.08) (xy 85.09 132.08)
+			(xy 74.93 132.08)
+			(xy 85.09 132.08)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "9e87eeef-f089-5269-b6b0-7a70c2cc671f")
 	)
@@ -2256,11 +2272,13 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 62.23) (xy 67.31 62.23)
+			(xy 59.69 62.23)
+			(xy 67.31 62.23)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "e6f952da-e92b-5a8b-b70d-6c262dbbf5ea")
 	)
@@ -2286,11 +2304,13 @@
 	)
 	(wire
 		(pts
-			(xy 140.97 63.5) (xy 120.65 63.5)
+			(xy 140.97 63.5)
+			(xy 120.65 63.5)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "faa6df44-9d0e-5b49-aad6-a8eebf395f7a")
 	)
@@ -2298,7 +2318,8 @@
 		(at 45.72 168.91 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 201 73 0 1)
 			)
 			(justify right bottom)
 		)
@@ -2441,7 +2462,8 @@
 		(at 67.31 64.77 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 135 51 171 1)
 			)
 			(justify left)
 		)
@@ -2463,7 +2485,8 @@
 		(at 52.07 132.08 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 0 100 199 1)
 			)
 			(justify right)
 		)
@@ -2474,7 +2497,8 @@
 		(at 85.09 132.08 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 201 73 0 1)
 			)
 			(justify left)
 		)
@@ -2496,7 +2520,8 @@
 		(at 85.09 129.54 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 0 100 199 1)
 			)
 			(justify left)
 		)
@@ -2518,7 +2543,8 @@
 		(at 67.31 62.23 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 0 100 199 1)
 			)
 			(justify left)
 		)
@@ -2529,7 +2555,8 @@
 		(at 120.65 66.04 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 0 100 199 1)
 			)
 			(justify right)
 		)
@@ -2551,7 +2578,8 @@
 		(at 67.31 57.15 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 135 51 171 1)
 			)
 			(justify left)
 		)
@@ -2562,7 +2590,8 @@
 		(at 52.07 129.54 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 0 100 199 1)
 			)
 			(justify right)
 		)
@@ -2573,7 +2602,8 @@
 		(at 120.65 63.5 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 201 73 0 1)
 			)
 			(justify right)
 		)
@@ -3899,7 +3929,8 @@
 		(at 166.37 52.07 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.2 1.2)
+				(color 201 73 0 1)
 			)
 			(justify right bottom)
 		)
@@ -3911,8 +3942,9 @@
 			(xy 176.53 52.07)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "fd03c45d-5cc1-58ab-aba3-99c0d25c9ee8")
 	)
@@ -3922,8 +3954,9 @@
 			(xy 190.5 52.07)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "c7e403a5-4e42-5e11-aae9-ee5cd1df9b03")
 	)
@@ -4019,8 +4052,9 @@
 			(xy 176.53 54.61)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "c43c3a02-e35f-5df0-bcc4-c5879e6e2c5c")
 	)
@@ -4197,8 +4231,9 @@
 			(xy 190.5 53.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "237904b4-213f-5caa-9e2b-871f2cf32033")
 	)
@@ -4799,5 +4834,77 @@
 			(justify left)
 		)
 		(uuid "04e9101a-9798-576d-9852-6856a3bd97d2")
+	)
+	(polyline
+		(pts
+			(xy 165.1 19.939)
+			(xy 171.45 19.939)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 0 100 199 1)
+		)
+		(uuid "a4809a12-fc75-511d-8e1f-f9926731174b")
+	)
+	(text "Vstup do MCU"
+		(exclude_from_sim no)
+		(at 173.99 19.939 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 0 100 199 1)
+			)
+			(justify left)
+		)
+		(uuid "c75a38fa-1af0-50b7-af3b-689b01dfc9a8")
+	)
+	(polyline
+		(pts
+			(xy 204.47 19.939)
+			(xy 210.82 19.939)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 201 73 0 1)
+		)
+		(uuid "cc116a3d-fbb8-5ea3-9712-ea0a4580b91b")
+	)
+	(text "Výstup z MCU"
+		(exclude_from_sim no)
+		(at 213.36 19.939 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 201 73 0 1)
+			)
+			(justify left)
+		)
+		(uuid "1a2e56c9-e5f2-5d00-8233-2e16ecc9012e")
+	)
+	(polyline
+		(pts
+			(xy 243.84 19.939)
+			(xy 250.19 19.939)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 135 51 171 1)
+		)
+		(uuid "d77389fc-d2ce-540f-b32a-35c0d4808ce8")
+	)
+	(text "Obousměrný"
+		(exclude_from_sim no)
+		(at 252.73 19.939 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 135 51 171 1)
+			)
+			(justify left)
+		)
+		(uuid "a093dfa5-8475-53ce-b563-45f754389023")
 	)
 )

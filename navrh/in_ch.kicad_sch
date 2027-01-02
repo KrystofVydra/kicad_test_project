@@ -2058,11 +2058,13 @@
 	)
 	(wire
 		(pts
-			(xy 198.12 104.14) (xy 214.63 104.14)
+			(xy 198.12 104.14)
+			(xy 214.63 104.14)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "be2ff4b1-4eb3-563b-9380-bbf538bb1671")
 	)
@@ -2152,6 +2154,7 @@
 		(effects
 			(font
 				(size 1.27 1.27)
+				(color 0 100 199 1)
 			)
 			(justify left)
 		)
@@ -3469,5 +3472,53 @@
 			(justify left)
 		)
 		(uuid "c66c49fe-e60a-5f37-8617-c9dbbd8894e6")
+	)
+	(polyline
+		(pts
+			(xy 165.1 19.939)
+			(xy 171.45 19.939)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 0 100 199 1)
+		)
+		(uuid "9c274731-9c28-5810-ba11-ebf52f99262d")
+	)
+	(text "Vstup do MCU"
+		(exclude_from_sim no)
+		(at 173.99 19.939 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 0 100 199 1)
+			)
+			(justify left)
+		)
+		(uuid "44d4a184-2118-587e-9aa2-0e77ced55ecf")
+	)
+	(polyline
+		(pts
+			(xy 204.47 19.939)
+			(xy 210.82 19.939)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 201 73 0 1)
+		)
+		(uuid "f96528b9-0555-5a6b-a605-0f7bc720a4e0")
+	)
+	(text "Výstup z MCU"
+		(exclude_from_sim no)
+		(at 213.36 19.939 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 201 73 0 1)
+			)
+			(justify left)
+		)
+		(uuid "fdfc2738-18d3-5ea7-9f17-2a47b35cbe2f")
 	)
 )

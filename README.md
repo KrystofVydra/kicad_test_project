@@ -1,12 +1,16 @@
 # Breakout device · KiCad 10
 
-**Aktuální elektrický návrh** otevři přes [navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro). Přehled a výkonový list HV jsou A3, zbývajících 13 stran je A4. Jde o návrh k ověření. Bezpečné zastavení a časy vybíjení na skutečném zařízení ještě nejsou potvrzené.
+**Aktuální elektrický návrh** otevři přes [navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro). Přehled a oba listy HV mají formát A3, zbývajících 12 stran má formát A4. Jde o návrh k ověření. Bezpečné zastavení a časy vybíjení na skutečném zařízení ještě nejsou potvrzené.
+
+- [Revize 09 · propojky J8, logika HV a směry signálů](review/round9/README.md)
+- [Výkon, logika, přehled a MCU](review/round9/hv.pdf) · [Celé schéma](review/round9/schema.pdf) · [19 srovnání před a po](review/round9/pred-po.pdf) · [Snímky](review/round9/PNG)
+- [Směry signálů MCU](review/round9/signaly.csv) · [Kusovník s DNP](review/round9/soucastky.csv) · [K osazení](review/round9/osazeni.csv) · [ERC](review/round9/erc.json) · [Netlist](review/round9/netlist.xml)
+
+## Archiv výsledků
 
 - [Revize 08 · rozdělení HV, signály MCU a parametry součástek](review/round8/README.md)
 - [Přehled a oba listy HV](review/round8/hv.pdf) · [Celé schéma](review/round8/schema.pdf) · [24 srovnání před a po](review/round8/pred-po.pdf) · [Snímky](review/round8/PNG)
 - [Signály MCU](review/round8/signaly.csv) · [Kusovník s DNP](review/round8/soucastky.csv) · [K osazení](review/round8/osazeni.csv) · [ERC](review/round8/erc.json) · [Netlist](review/round8/netlist.xml)
-
-## Archiv výsledků
 
 - [Revize 07 · české poznámky, sjednocené MOSFETy a osazení EEPROM](review/round7/README.md)
 - [Schéma](review/round7/schema.pdf) · [19 porovnání před a po](review/round7/pred-po.pdf) · [Snímky](review/round7/PNG)

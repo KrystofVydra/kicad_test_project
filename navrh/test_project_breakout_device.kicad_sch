@@ -441,7 +441,8 @@
 			(uuid "e958468b-c70f-52e2-af3a-ed8d2dcdd578")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -451,7 +452,8 @@
 			(uuid "60afd737-48ca-5f21-90fd-43cb2b403549")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -513,8 +515,9 @@
 			(xy 288.29 43.18)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "3d9861e8-5059-5007-a0fd-9975bcd4e6cf")
 	)
@@ -522,7 +525,8 @@
 		(at 288.29 43.18 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify right bottom)
 		)
@@ -534,8 +538,9 @@
 			(xy 288.29 49.53)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "4e2769a1-b6af-5a90-a760-28e3aa5deae8")
 	)
@@ -543,7 +548,8 @@
 		(at 288.29 49.53 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify right bottom)
 		)
@@ -850,7 +856,8 @@
 			(uuid "e2310ade-21c5-5b5f-91fa-5c54f940eb4e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -860,7 +867,8 @@
 			(uuid "9001ba62-2e55-5d58-820b-d0d6646c6100")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -870,7 +878,8 @@
 			(uuid "e029d482-76d7-518f-84ca-d251e1545cae")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -880,7 +889,8 @@
 			(uuid "603ae3f8-9e01-5531-b0e9-1cbff5cb7605")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -890,7 +900,8 @@
 			(uuid "447ce4c0-a0bb-5a7e-9e40-8fccafacb990")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -900,7 +911,8 @@
 			(uuid "9510a9a1-82de-5e48-b579-1a9b358f1110")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -961,8 +973,9 @@
 			(xy 127 92.71)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "6b0e6d0c-0e22-5b7e-b7ed-2fd08ece3261")
 	)
@@ -972,8 +985,9 @@
 			(xy 127 97.79)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "814c0a22-0938-5856-a1c9-d10ade935c21")
 	)
@@ -983,8 +997,9 @@
 			(xy 127 102.87)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "d443820c-98e2-5f9e-823e-b2c78c0795f7")
 	)
@@ -994,8 +1009,9 @@
 			(xy 127 107.95)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "82835657-37d8-5724-9480-76381f61e378")
 	)
@@ -1005,8 +1021,9 @@
 			(xy 127 113.03)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "b9318b37-b7f2-5f3a-b341-3342d0c2963c")
 	)
@@ -1016,8 +1033,9 @@
 			(xy 127 118.11)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "cd935658-4488-5636-b35f-9c87b9d4e3e9")
 	)
@@ -1027,8 +1045,9 @@
 			(xy 105.41 132.08)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "d250e5a4-c118-5f41-a6d9-8f8785aae9be")
 	)
@@ -1036,7 +1055,8 @@
 		(at 105.41 132.08 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify left bottom)
 		)
@@ -1048,8 +1068,9 @@
 			(xy 105.41 138.43)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "16774c8c-b17f-51b2-a89a-207177457303")
 	)
@@ -1057,7 +1078,8 @@
 		(at 105.41 138.43 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify left bottom)
 		)
@@ -1107,7 +1129,8 @@
 			(uuid "a4613277-9231-5841-9144-1968088098af")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1126,8 +1149,9 @@
 			(xy 127 158.75)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "62efd9bd-6403-5804-8497-3ba7c4dbb487")
 	)
@@ -1135,7 +1159,8 @@
 		(at 105.41 158.75 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify left bottom)
 		)
@@ -1196,7 +1221,8 @@
 			(uuid "7422bd0a-b0e1-567f-859f-9705bb5d5cb0")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1215,8 +1241,9 @@
 			(xy 127 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "7a7b55e1-3790-5787-9c08-a74697654258")
 	)
@@ -1224,7 +1251,8 @@
 		(at 105.41 185.42 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify left bottom)
 		)
@@ -1285,7 +1313,8 @@
 			(uuid "ceb5fbc0-9c9e-578b-9a01-845788f615b8")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1304,8 +1333,9 @@
 			(xy 127 212.09)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "58c203bd-c448-54b2-ac3b-3365491dd23a")
 	)
@@ -1313,7 +1343,8 @@
 		(at 105.41 212.09 0)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify left bottom)
 		)
@@ -1374,7 +1405,8 @@
 			(uuid "cfa0fd23-4d46-5887-a325-e6ec69e1bf0b")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1384,7 +1416,8 @@
 			(uuid "203aa2a1-45bf-5d93-b095-b1d85e415819")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1394,7 +1427,8 @@
 			(uuid "93e5ad61-3c53-5e6d-a2c3-65d2ccb8973d")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1404,7 +1438,8 @@
 			(uuid "ab7e2039-74a7-507d-833c-f9408f9f6811")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1414,7 +1449,8 @@
 			(uuid "829c600e-4f3e-552b-bfaf-174ccc88112e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1424,7 +1460,8 @@
 			(uuid "39c09bbb-1af2-5e15-acca-ea8ff082ef02")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1434,7 +1471,8 @@
 			(uuid "4c2e258c-0b76-5d8b-90f5-8930256c6a31")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1444,7 +1482,8 @@
 			(uuid "8fbe5373-0eaa-54e6-81e9-b6a35cd529f0")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1454,7 +1493,8 @@
 			(uuid "e9a4cb9d-e4a9-5201-a83c-c831600f7c7f")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1464,7 +1504,8 @@
 			(uuid "f28b3d92-b727-5d22-bf10-1be2aef3951d")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1474,7 +1515,8 @@
 			(uuid "51ce3602-23c7-5f2d-b53f-8e2c16415b3e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1484,7 +1526,8 @@
 			(uuid "cdeeeffc-eed6-5b33-bebe-986a8dd8bf2e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1494,7 +1537,8 @@
 			(uuid "756174ec-5fdc-55b1-8eae-bade4c30f83b")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1504,7 +1548,8 @@
 			(uuid "f4a48c42-f883-5f4b-b03f-c82d7030c267")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1514,7 +1559,8 @@
 			(uuid "b4524b7c-4703-5d8b-97f7-eb71678e4586")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1524,7 +1570,8 @@
 			(uuid "c91407e8-26f1-511a-843e-49a8dac6fc5f")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1534,7 +1581,8 @@
 			(uuid "08f6c349-8f71-50c8-8c65-f79e97bff599")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1544,7 +1592,8 @@
 			(uuid "d4f63032-fd38-54ac-b333-75b810a09bfe")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1554,7 +1603,8 @@
 			(uuid "3c9b4ecd-7e6a-567b-939f-9ec78f92f30e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1564,7 +1614,8 @@
 			(uuid "5cb6b7e3-7c86-5552-910c-9044b9f26491")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1574,7 +1625,8 @@
 			(uuid "51e8e843-f3e2-572c-8f26-1ff7559d5ac6")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1584,7 +1636,8 @@
 			(uuid "41d378b8-2823-5aae-a52a-de8d0f8f5837")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1594,7 +1647,8 @@
 			(uuid "89d7c21d-ccff-530a-b33a-3261da5f043f")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1604,7 +1658,8 @@
 			(uuid "1c3778c5-89d5-5a5d-8669-d634d6fb70a1")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1614,7 +1669,8 @@
 			(uuid "8739f67d-38c0-5a3d-b2f7-27a3b4d85f79")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1624,7 +1680,8 @@
 			(uuid "a0b4ac44-c7d9-5b43-ac5c-8f569293d20e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1634,7 +1691,8 @@
 			(uuid "08dc3288-5faf-523c-9d0c-a40ea3070c5b")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1644,7 +1702,8 @@
 			(uuid "23a92e62-01a9-5e66-99d9-5a65a40d31ff")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1654,7 +1713,8 @@
 			(uuid "a5392d72-f661-5f23-83f4-092628184c0a")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 135 51 171 1)
 				)
 				(justify right)
 			)
@@ -1664,7 +1724,8 @@
 			(uuid "dbf4b603-3665-5072-952f-30bbcbf990ca")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1674,7 +1735,8 @@
 			(uuid "a155a530-401e-556b-a045-a337fd453742")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 135 51 171 1)
 				)
 				(justify right)
 			)
@@ -1684,7 +1746,8 @@
 			(uuid "41d44ae9-3591-5975-91fd-143d8d6dac6e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1694,7 +1757,8 @@
 			(uuid "12661e81-e4b7-5e62-aed7-51bd37540b61")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify right)
 			)
@@ -1704,7 +1768,8 @@
 			(uuid "654029e6-9c0e-5ea0-b5ac-b1c8e155e4e2")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1714,7 +1779,8 @@
 			(uuid "878d27fb-a6ee-5d90-b10b-56be8901b2ef")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1724,7 +1790,8 @@
 			(uuid "5fd35e2e-4b41-5149-a526-01c72fc11c83")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1734,7 +1801,8 @@
 			(uuid "bc1be70b-5bfe-5c6f-81b3-688c4bb243cf")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1744,7 +1812,8 @@
 			(uuid "77202c82-c338-5175-b752-eeea0adf6f12")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify right)
 			)
@@ -1812,7 +1881,8 @@
 			(uuid "3283fa55-834e-5006-9b7b-f4233c4caedf")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -1822,7 +1892,8 @@
 			(uuid "bc058b54-5915-53d4-8808-4bfa51c971c9")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -1832,7 +1903,8 @@
 			(uuid "1d37b6db-098f-5ad2-b6a9-08aab1e1cbee")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1842,7 +1914,8 @@
 			(uuid "e5c70d10-b206-5cae-907c-a95892027da0")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -1852,7 +1925,8 @@
 			(uuid "a6254d1f-a7c5-5bae-a1a4-903bc9dfea2f")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -1862,7 +1936,8 @@
 			(uuid "22190be8-2dfd-5d15-a098-deda17ddf823")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -1872,7 +1947,8 @@
 			(uuid "3ad6faa1-8423-5cfb-93a5-04fdbbfd4bb2")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -1882,7 +1958,8 @@
 			(uuid "2895884e-a50a-5b97-a796-29c839aabd2c")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -1892,7 +1969,8 @@
 			(uuid "866b4906-5e95-5bc6-9a83-4840e512dacd")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -1992,8 +2070,9 @@
 			(xy 226.06 91.44)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "a3116820-8618-5984-b2dc-9bcebe6ee2cb")
 	)
@@ -2003,8 +2082,9 @@
 			(xy 226.06 96.52)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "574596e6-a05e-5077-a30a-69347d54fe92")
 	)
@@ -2014,8 +2094,9 @@
 			(xy 226.06 101.6)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "f55b4ab1-2a52-51d2-a600-61c53e361180")
 	)
@@ -2025,8 +2106,9 @@
 			(xy 226.06 106.68)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "11b232cd-5269-5884-9977-5222b5edc549")
 	)
@@ -2036,8 +2118,9 @@
 			(xy 226.06 111.76)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "2253c82d-3bbd-5853-826c-86b6daecc121")
 	)
@@ -2047,8 +2130,9 @@
 			(xy 226.06 116.84)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "a80b1dd0-e9a9-5cfa-a5a3-c9c56672d65f")
 	)
@@ -2058,8 +2142,9 @@
 			(xy 226.06 121.92)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "957041c7-eadb-546a-951a-926972179b5c")
 	)
@@ -2069,8 +2154,9 @@
 			(xy 226.06 127)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "8b8c7abd-4e5a-5625-bedd-3b0e9a1e1fd9")
 	)
@@ -2080,8 +2166,9 @@
 			(xy 226.06 132.08)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "150a759e-4659-5d6c-a2ad-5711f4f009da")
 	)
@@ -2189,7 +2276,8 @@
 			(uuid "a4d5cbee-6859-573a-b7a8-b3a7bc297b02")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -2199,7 +2287,8 @@
 			(uuid "ad198dca-9391-5f11-90e5-fac93089579e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2333,8 +2422,9 @@
 			(xy 327.66 147.32)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "9e1c365a-67e1-5d4b-9d3f-8881141345e5")
 	)
@@ -2344,8 +2434,9 @@
 			(xy 327.66 153.67)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "e12d4241-3918-50c0-a008-b32ffcd0cffe")
 	)
@@ -2426,7 +2517,8 @@
 			(uuid "7e793089-7485-5a4c-a632-768e3cdb210d")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2436,7 +2528,8 @@
 			(uuid "07068dc1-84f0-5b97-bc6f-eeef695cec81")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2446,7 +2539,8 @@
 			(uuid "fc74a7ef-ff48-5700-814f-b91308f1658e")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2456,7 +2550,8 @@
 			(uuid "98542da8-c2f7-5365-95b7-101809d86e10")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -2466,7 +2561,8 @@
 			(uuid "8e831500-1744-5f5a-a830-e85c23eba53f")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -2476,7 +2572,8 @@
 			(uuid "161f3c45-248f-52d9-bb88-6c73f834e60d")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -2495,8 +2592,9 @@
 			(xy 226.06 165.1)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "62f2b493-d67b-5a98-9b5e-d93e1f967aea")
 	)
@@ -2506,8 +2604,9 @@
 			(xy 226.06 170.18)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "9a2a2c06-2c9d-5124-b2f1-18b5dcbae64e")
 	)
@@ -2517,8 +2616,9 @@
 			(xy 226.06 175.26)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "990bdd29-b086-5ab8-81ed-b4e6d2319559")
 	)
@@ -2528,8 +2628,9 @@
 			(xy 226.06 180.34)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "b71e2137-2cb6-5600-9ea9-bf443acc60e0")
 	)
@@ -2539,8 +2640,9 @@
 			(xy 226.06 185.42)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "f4932180-a755-5477-bb59-425f691c1f1b")
 	)
@@ -2550,8 +2652,9 @@
 			(xy 226.06 190.5)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "242e22ab-159c-5a22-bef2-ff02de9ac433")
 	)
@@ -2610,7 +2713,8 @@
 			(uuid "fded1049-e844-54d4-a8c2-25bac454b3b5")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2620,7 +2724,8 @@
 			(uuid "dc5255b4-af6d-57eb-bd4e-99cc96cb18cb")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2630,7 +2735,8 @@
 			(uuid "92355a7b-1b14-540f-b3a4-b3f08d2aa165")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2640,7 +2746,8 @@
 			(uuid "9ce6a593-724d-5c04-8e5b-bc12f38f5ed2")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 135 51 171 1)
 				)
 				(justify left)
 			)
@@ -2650,7 +2757,8 @@
 			(uuid "b01d5c9d-a8eb-5e2b-b921-be908908e299")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2660,7 +2768,8 @@
 			(uuid "6a26cadb-56ea-51e6-b772-85782f522560")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 135 51 171 1)
 				)
 				(justify left)
 			)
@@ -2670,7 +2779,8 @@
 			(uuid "5c45f23d-f53c-5526-9a6c-007146016b78")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -2680,7 +2790,8 @@
 			(uuid "dc1cf11f-0129-5c48-8111-d4225e8e4a79")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 0 100 199 1)
 				)
 				(justify left)
 			)
@@ -2690,7 +2801,8 @@
 			(uuid "257861b1-2d02-5ec0-9374-4c9a27029384")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -2769,8 +2881,9 @@
 			(xy 327.66 200.66)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 135 51 171 1)
 		)
 		(uuid "98b4a899-05dc-5019-b167-b73252599240")
 	)
@@ -2780,8 +2893,9 @@
 			(xy 327.66 207.01)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "914854d9-5a53-5802-9660-6a46b1342db4")
 	)
@@ -2791,8 +2905,9 @@
 			(xy 327.66 213.36)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 135 51 171 1)
 		)
 		(uuid "f1f7a829-07eb-5966-9bf7-0142bd9cadd1")
 	)
@@ -2802,8 +2917,9 @@
 			(xy 327.66 219.71)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "8316213e-f099-540b-8976-04edf6825197")
 	)
@@ -2813,8 +2929,9 @@
 			(xy 327.66 226.06)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "9ecdd90b-4009-5d97-8f1b-82f970248ab3")
 	)
@@ -2824,8 +2941,9 @@
 			(xy 327.66 232.41)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "5dd4e818-42d1-5945-869e-e98f803b1a13")
 	)
@@ -2835,8 +2953,9 @@
 			(xy 320.04 181.61)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "baac3357-382c-52c8-b05d-0b33d3b1e03e")
 	)
@@ -2844,7 +2963,8 @@
 		(at 320.04 181.61 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify right bottom)
 		)
@@ -2856,8 +2976,9 @@
 			(xy 320.04 187.96)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "9c004b9b-5ceb-5b97-a7e4-4a1e94b2aaea")
 	)
@@ -2865,7 +2986,8 @@
 		(at 320.04 187.96 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify right bottom)
 		)
@@ -2877,8 +2999,9 @@
 			(xy 320.04 194.31)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "f22f785a-f8d3-5501-a160-8317e739a1e9")
 	)
@@ -2886,7 +3009,8 @@
 		(at 320.04 194.31 180)
 		(effects
 			(font
-				(size 1.05 1.05)
+				(size 1.3 1.3)
+				(color 0 100 199 1)
 			)
 			(justify right bottom)
 		)
@@ -3065,7 +3189,8 @@
 			(uuid "222107c9-6f52-5494-93e8-8211cd93137a")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -3075,7 +3200,8 @@
 			(uuid "52940aaa-3d67-5a4a-84d2-9dce6497330c")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -3085,7 +3211,8 @@
 			(uuid "944ba8ef-aa51-5bd7-849c-2e8e3151efc9")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -3095,7 +3222,8 @@
 			(uuid "c66fb46b-7df0-5fa6-985e-eb154c2a789d")
 			(effects
 				(font
-					(size 1.05 1.05)
+					(size 1.3 1.3)
+					(color 201 73 0 1)
 				)
 				(justify left)
 			)
@@ -3114,8 +3242,9 @@
 			(xy 226.06 245.11)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "7f802757-588e-5de9-ac1b-13572e835a70")
 	)
@@ -3125,8 +3254,9 @@
 			(xy 226.06 251.46)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "64d9cc6d-f7f6-5981-a349-8ce11a684a55")
 	)
@@ -3136,8 +3266,9 @@
 			(xy 226.06 257.81)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "c3383352-17fc-5d4e-ba2c-6ef1274d8407")
 	)
@@ -3147,8 +3278,9 @@
 			(xy 226.06 264.16)
 		)
 		(stroke
-			(width 0)
+			(width 0.48)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "86506f1d-4f1e-5752-aba1-2429eac10e74")
 	)
@@ -3206,6 +3338,78 @@
 			(justify left)
 		)
 		(uuid "82392b35-fa9e-515d-b9f2-89cb2597553d")
+	)
+	(polyline
+		(pts
+			(xy 287.02 17.78)
+			(xy 293.37 17.78)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 0 100 199 1)
+		)
+		(uuid "9257b224-9b96-563e-b01c-d77eb4b1315b")
+	)
+	(text "Vstup do MCU"
+		(exclude_from_sim no)
+		(at 295.91 17.78 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 0 100 199 1)
+			)
+			(justify left)
+		)
+		(uuid "9c8a9659-febd-5f09-aa66-5b05ad346276")
+	)
+	(polyline
+		(pts
+			(xy 326.39 17.78)
+			(xy 332.74 17.78)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 201 73 0 1)
+		)
+		(uuid "bbc247ec-4346-527c-a287-30c3786e5b42")
+	)
+	(text "Výstup z MCU"
+		(exclude_from_sim no)
+		(at 335.28 17.78 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 201 73 0 1)
+			)
+			(justify left)
+		)
+		(uuid "5ae7d561-8105-58b2-8163-976335292381")
+	)
+	(polyline
+		(pts
+			(xy 365.76 17.78)
+			(xy 372.11 17.78)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 135 51 171 1)
+		)
+		(uuid "526ddeec-34bf-5cf1-8742-2d5e88f46a1e")
+	)
+	(text "Obousměrný"
+		(exclude_from_sim no)
+		(at 374.65 17.78 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 135 51 171 1)
+			)
+			(justify left)
+		)
+		(uuid "c0237db9-7bb3-56a9-9b12-a0d091b5720e")
 	)
 	(sheet_instances
 		(path "/"

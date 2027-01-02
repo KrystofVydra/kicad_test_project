@@ -3194,8 +3194,9 @@
 			(xy 379.73 207.01)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "391368cf-8752-4b65-980d-844ee0e41422")
 	)
@@ -3425,8 +3426,9 @@
 			(xy 372.11 208.28)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "6eaee058-a987-5caf-b88f-a99af2d4bf06")
 	)
@@ -3480,8 +3482,9 @@
 			(xy 359.41 207.01)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "75d61aa7-c4c1-58ff-8334-a5554b153ba3")
 	)
@@ -3788,8 +3791,9 @@
 			(xy 372.11 207.01)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "b148b2a6-177d-4311-8845-270254c4a432")
 	)
@@ -4008,8 +4012,9 @@
 			(xy 359.41 208.28)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 0 100 199 1)
 		)
 		(uuid "d361187e-ce48-532c-a860-12d2a85a9ab9")
 	)
@@ -4290,7 +4295,8 @@
 		(at 379.73 207.01 0)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.2 1.2)
+				(color 0 100 199 1)
 			)
 			(justify left)
 		)
@@ -4323,7 +4329,8 @@
 		(at 302.26 208.28 180)
 		(effects
 			(font
-				(size 1 1)
+				(size 1.2 1.2)
+				(color 201 73 0 1)
 			)
 			(justify right)
 		)
@@ -13520,8 +13527,9 @@
 			(xy 308.61 208.28)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "e0ef4ff2-dde4-5503-aae9-bc674398d77d")
 	)
@@ -13531,8 +13539,9 @@
 			(xy 313.69 208.28)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "af3dd064-e922-56d1-9ff0-9801e2dbeb3c")
 	)
@@ -13628,8 +13637,9 @@
 			(xy 308.61 212.09)
 		)
 		(stroke
-			(width 0)
+			(width 0.41)
 			(type default)
+			(color 201 73 0 1)
 		)
 		(uuid "5b1cbfd0-037d-5fef-bf4c-1e26a7877a58")
 	)
@@ -13942,7 +13952,7 @@
 		)
 		(uuid "bbadd3d8-635d-5730-bd93-76c64c721622")
 	)
-	(text "05   /   SW1 a Servis/J8.7–8"
+	(text "05   /   Nouzové zastavení SW1"
 		(exclude_from_sim no)
 		(at 17.78 152.4 0)
 		(effects
@@ -13964,7 +13974,7 @@
 		)
 		(uuid "52db7a0a-d808-588d-a148-261d7a487d78")
 	)
-	(text "07   /   SW2 a Servis/J8.9–10"
+	(text "07   /   Nouzové zastavení SW2"
 		(exclude_from_sim no)
 		(at 218.44 152.4 0)
 		(effects
@@ -14030,7 +14040,7 @@
 		)
 		(uuid "8b8732b2-9da4-5dfa-b5f2-5f503d11ca9f")
 	)
-	(text "R56   /   propojka bez omezení proudu"
+	(text "R56   /   0 Ω bez omezení proudu"
 		(exclude_from_sim no)
 		(at 217.17 201.93 0)
 		(effects
@@ -14250,5 +14260,167 @@
 			(justify left)
 		)
 		(uuid "43fafbae-767a-5a2c-9aa2-7796c696e1e8")
+	)
+	(polyline
+		(pts
+			(xy 325.12 19.05)
+			(xy 331.47 19.05)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 0 100 199 1)
+		)
+		(uuid "fcfd802a-b74e-521a-9e64-14f9725fec8b")
+	)
+	(text "Vstup do MCU"
+		(exclude_from_sim no)
+		(at 334.01 19.05 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 0 100 199 1)
+			)
+			(justify left)
+		)
+		(uuid "0f03fef8-ff44-5afa-abe2-6f4e815c2706")
+	)
+	(polyline
+		(pts
+			(xy 364.49 19.05)
+			(xy 370.84 19.05)
+		)
+		(stroke
+			(width 1.18)
+			(type default)
+			(color 201 73 0 1)
+		)
+		(uuid "ced99e5c-c549-595e-b348-09fbc17e73c8")
+	)
+	(text "Výstup z MCU"
+		(exclude_from_sim no)
+		(at 373.38 19.05 0)
+		(effects
+			(font
+				(size 1.78 1.78)
+				(color 201 73 0 1)
+			)
+			(justify left)
+		)
+		(uuid "15b17a98-3f8c-515b-9a08-7cb256fb5c54")
+	)
+	(text_box "PROPOJKA"
+		(exclude_from_sim no)
+		(at 46.99 160.02 0)
+		(size 31.75 8.89)
+		(stroke
+			(width 0.36)
+			(type default)
+			(color 10 107 109 1)
+		)
+		(fill
+			(type color)
+			(color 224 245 239 1)
+		)
+		(effects
+			(font
+				(size 2.12 2.12)
+				(color 10 107 109 1)
+			)
+		)
+		(uuid "dc0443f0-cba5-5b6a-9fcc-d687e03f4bd7")
+	)
+	(text "Servis/J8   •   7–8"
+		(exclude_from_sim no)
+		(at 48.26 172.72 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 10 107 109 1)
+			)
+			(justify left)
+		)
+		(uuid "76d49d70-ba8b-5ed6-80f1-11a6cde119dd")
+	)
+	(text "FET_VDD_SW   ↔   HV_LINK"
+		(exclude_from_sim no)
+		(at 45.72 187.96 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 51 77 99 1)
+			)
+			(justify left)
+		)
+		(uuid "efca7a1d-afee-5296-ba3a-56c45416c6e2")
+	)
+	(text_box "PROPOJKA"
+		(exclude_from_sim no)
+		(at 265.43 160.02 0)
+		(size 31.75 8.89)
+		(stroke
+			(width 0.36)
+			(type default)
+			(color 10 107 109 1)
+		)
+		(fill
+			(type color)
+			(color 224 245 239 1)
+		)
+		(effects
+			(font
+				(size 2.12 2.12)
+				(color 10 107 109 1)
+			)
+		)
+		(uuid "01d3882e-ef31-5139-81d4-aeb5663e903c")
+	)
+	(text "Servis/J8   •   9–10"
+		(exclude_from_sim no)
+		(at 266.7 172.72 0)
+		(effects
+			(font
+				(size 1.65 1.65)
+				(color 10 107 109 1)
+			)
+			(justify left)
+		)
+		(uuid "88f3ac2c-5853-5aa3-a7bb-18d16a0b78c3")
+	)
+	(text "PULSE_OUT   ↔   LOAD_P"
+		(exclude_from_sim no)
+		(at 270.51 187.96 0)
+		(effects
+			(font
+				(size 1.4 1.4)
+				(color 51 77 99 1)
+			)
+			(justify left)
+		)
+		(uuid "391c1dd1-4905-567b-8e90-5c0571317d5b")
+	)
+	(text "Při testu nepropojit"
+		(exclude_from_sim no)
+		(at 269.24 195.58 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(color 10 107 109 1)
+			)
+			(justify left)
+		)
+		(uuid "40a8db8e-e296-5f72-849b-d96c52edc983")
+	)
+	(text "Provoz i test"
+		(exclude_from_sim no)
+		(at 52.07 195.58 0)
+		(effects
+			(font
+				(size 1.45 1.45)
+				(color 10 107 109 1)
+			)
+			(justify left)
+		)
+		(uuid "47a2012b-54fa-5d67-999a-98d6273ab741")
 	)
 )
