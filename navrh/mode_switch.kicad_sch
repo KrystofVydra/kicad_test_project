@@ -2849,7 +2849,7 @@
 		(color 0 0 0 0)
 		(uuid "4c3ab608-1f29-5c23-9263-b314f52b8b3a")
 	)
-	(hierarchical_label "MCU_ROT_ADC"
+	(hierarchical_label "MCU_ADC_ROT"
 		(shape passive)
 		(at 238.76 62.23 0)
 		(effects

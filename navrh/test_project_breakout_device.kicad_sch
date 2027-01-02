@@ -436,7 +436,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_ROT_ADC" passive
+		(pin "MCU_ADC_ROT" passive
 			(at 262.89 43.18 0)
 			(uuid "e958468b-c70f-52e2-af3a-ed8d2dcdd578")
 			(effects
@@ -521,7 +521,7 @@
 		)
 		(uuid "3d9861e8-5059-5007-a0fd-9975bcd4e6cf")
 	)
-	(label "MCU_ROT_ADC"
+	(label "MCU_ADC_ROT"
 		(at 288.29 43.18 180)
 		(effects
 			(font
@@ -851,7 +851,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_VBAT_SENSE" output
+		(pin "MCU_ADC_VBAT_SENSE" output
 			(at 100.33 92.71 0)
 			(uuid "e2310ade-21c5-5b5f-91fa-5c54f940eb4e")
 			(effects
@@ -862,7 +862,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_VDD_SENSE" output
+		(pin "MCU_ADC_VDD_SENSE" output
 			(at 100.33 97.79 0)
 			(uuid "9001ba62-2e55-5d58-820b-d0d6646c6100")
 			(effects
@@ -873,7 +873,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_NTC_ADC" output
+		(pin "MCU_ADC_NTC" output
 			(at 100.33 102.87 0)
 			(uuid "e029d482-76d7-518f-84ca-d251e1545cae")
 			(effects
@@ -884,7 +884,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_FET_VDD_SENSE" output
+		(pin "MCU_ADC_FET_VDD_SENSE" output
 			(at 100.33 107.95 0)
 			(uuid "603ae3f8-9e01-5531-b0e9-1cbff5cb7605")
 			(effects
@@ -895,7 +895,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_FET_VDD_SW_SENSE" output
+		(pin "MCU_ADC_FET_VDD_SW_SENSE" output
 			(at 100.33 113.03 0)
 			(uuid "447ce4c0-a0bb-5a7e-9e40-8fccafacb990")
 			(effects
@@ -906,7 +906,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_HV_LINK_SENSE" output
+		(pin "MCU_ADC_HV_LINK_SENSE" output
 			(at 100.33 118.11 0)
 			(uuid "9510a9a1-82de-5e48-b579-1a9b358f1110")
 			(effects
@@ -1051,7 +1051,7 @@
 		)
 		(uuid "d250e5a4-c118-5f41-a6d9-8f8785aae9be")
 	)
-	(label "MCU_ROT_ADC"
+	(label "MCU_ADC_ROT"
 		(at 105.41 132.08 0)
 		(effects
 			(font
@@ -1400,7 +1400,7 @@
 				(justify left top)
 			)
 		)
-		(pin "MCU_VBAT_SENSE" passive
+		(pin "MCU_ADC_VBAT_SENSE" passive
 			(at 127 92.71 180)
 			(uuid "cfa0fd23-4d46-5887-a325-e6ec69e1bf0b")
 			(effects
@@ -1411,7 +1411,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_VDD_SENSE" passive
+		(pin "MCU_ADC_VDD_SENSE" passive
 			(at 127 97.79 180)
 			(uuid "203aa2a1-45bf-5d93-b095-b1d85e415819")
 			(effects
@@ -1422,7 +1422,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_NTC_ADC" passive
+		(pin "MCU_ADC_NTC" passive
 			(at 127 102.87 180)
 			(uuid "93e5ad61-3c53-5e6d-a2c3-65d2ccb8973d")
 			(effects
@@ -1433,7 +1433,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_FET_VDD_SENSE" passive
+		(pin "MCU_ADC_FET_VDD_SENSE" passive
 			(at 127 107.95 180)
 			(uuid "ab7e2039-74a7-507d-833c-f9408f9f6811")
 			(effects
@@ -1444,7 +1444,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_FET_VDD_SW_SENSE" passive
+		(pin "MCU_ADC_FET_VDD_SW_SENSE" passive
 			(at 127 113.03 180)
 			(uuid "829c600e-4f3e-552b-bfaf-174ccc88112e")
 			(effects
@@ -1455,7 +1455,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_HV_LINK_SENSE" passive
+		(pin "MCU_ADC_HV_LINK_SENSE" passive
 			(at 127 118.11 180)
 			(uuid "39c09bbb-1af2-5e15-acca-ea8ff082ef02")
 			(effects
@@ -1466,7 +1466,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_ROT_ADC" passive
+		(pin "MCU_ADC_ROT" passive
 			(at 127 132.08 180)
 			(uuid "4c2e258c-0b76-5d8b-90f5-8930256c6a31")
 			(effects
@@ -1631,7 +1631,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_CONT_SENSE" passive
+		(pin "MCU_ADC_CONT_SENSE" passive
 			(at 198.12 153.67 0)
 			(uuid "41d378b8-2823-5aae-a52a-de8d0f8f5837")
 			(effects
@@ -1741,7 +1741,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_TX" passive
+		(pin "MCU_UART_TX" passive
 			(at 198.12 219.71 0)
 			(uuid "41d44ae9-3591-5975-91fd-143d8d6dac6e")
 			(effects
@@ -1752,7 +1752,7 @@
 				(justify right)
 			)
 		)
-		(pin "MCU_RX" passive
+		(pin "MCU_UART_RX" passive
 			(at 198.12 226.06 0)
 			(uuid "12661e81-e4b7-5e62-aed7-51bd37540b61")
 			(effects
@@ -2282,7 +2282,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_CONT_SENSE" passive
+		(pin "MCU_ADC_CONT_SENSE" passive
 			(at 327.66 153.67 180)
 			(uuid "ad198dca-9391-5f11-90e5-fac93089579e")
 			(effects
@@ -2774,7 +2774,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_TX" passive
+		(pin "MCU_UART_TX" passive
 			(at 327.66 219.71 180)
 			(uuid "5c45f23d-f53c-5526-9a6c-007146016b78")
 			(effects
@@ -2785,7 +2785,7 @@
 				(justify left)
 			)
 		)
-		(pin "MCU_RX" passive
+		(pin "MCU_UART_RX" passive
 			(at 327.66 226.06 180)
 			(uuid "dc1cf11f-0129-5c48-8111-d4225e8e4a79")
 			(effects

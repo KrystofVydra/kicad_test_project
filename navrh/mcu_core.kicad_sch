@@ -4096,7 +4096,7 @@
 		)
 		(uuid "0197b9ea-6dd5-56b7-a0b9-cde8cdf6dda9")
 	)
-	(hierarchical_label "MCU_TX"
+	(hierarchical_label "MCU_UART_TX"
 		(shape passive)
 		(at 168.91 78.74 0)
 		(effects
@@ -4204,7 +4204,7 @@
 		)
 		(uuid "4a95523b-107b-5909-a78d-d307a3c79811")
 	)
-	(hierarchical_label "MCU_NTC_ADC"
+	(hierarchical_label "MCU_ADC_NTC"
 		(shape passive)
 		(at 168.91 63.5 0)
 		(effects
@@ -4252,7 +4252,7 @@
 		)
 		(uuid "63e91048-2792-5286-8c76-6989eaf48f90")
 	)
-	(hierarchical_label "MCU_VDD_SENSE"
+	(hierarchical_label "MCU_ADC_VDD_SENSE"
 		(shape passive)
 		(at 168.91 60.96 0)
 		(effects
@@ -4264,7 +4264,7 @@
 		)
 		(uuid "65bda482-5c09-5585-8d39-01bf325a5554")
 	)
-	(hierarchical_label "MCU_CONT_SENSE"
+	(hierarchical_label "MCU_ADC_CONT_SENSE"
 		(shape passive)
 		(at 168.91 71.12 0)
 		(effects
@@ -4312,7 +4312,7 @@
 		)
 		(uuid "91a2a64f-74a3-57ad-a50b-283a3efd9a03")
 	)
-	(hierarchical_label "MCU_FET_VDD_SW_SENSE"
+	(hierarchical_label "MCU_ADC_FET_VDD_SW_SENSE"
 		(shape passive)
 		(at 168.91 55.88 0)
 		(effects
@@ -4360,7 +4360,7 @@
 		)
 		(uuid "a47d0a5b-b2e6-5c5a-bbcd-dcf36f02f6fd")
 	)
-	(hierarchical_label "MCU_VBAT_SENSE"
+	(hierarchical_label "MCU_ADC_VBAT_SENSE"
 		(shape passive)
 		(at 168.91 58.42 0)
 		(effects
@@ -4384,7 +4384,7 @@
 		)
 		(uuid "b99059a6-5f6e-5226-b018-af3f0602fd6f")
 	)
-	(hierarchical_label "MCU_FET_VDD_SENSE"
+	(hierarchical_label "MCU_ADC_FET_VDD_SENSE"
 		(shape passive)
 		(at 168.91 53.34 0)
 		(effects
@@ -4396,7 +4396,7 @@
 		)
 		(uuid "cd9e5f53-f2cf-5505-8e5d-b80516c595b1")
 	)
-	(hierarchical_label "MCU_ROT_ADC"
+	(hierarchical_label "MCU_ADC_ROT"
 		(shape passive)
 		(at 168.91 66.04 0)
 		(effects
@@ -4408,7 +4408,7 @@
 		)
 		(uuid "cf96dedb-75e3-53b6-9b20-c3c248c135a6")
 	)
-	(hierarchical_label "MCU_RX"
+	(hierarchical_label "MCU_UART_RX"
 		(shape passive)
 		(at 168.91 83.82 0)
 		(effects
@@ -4468,7 +4468,7 @@
 		)
 		(uuid "ed5d5799-a35e-5aae-8aef-23c64a750de7")
 	)
-	(hierarchical_label "MCU_HV_LINK_SENSE"
+	(hierarchical_label "MCU_ADC_HV_LINK_SENSE"
 		(shape passive)
 		(at 168.91 96.52 0)
 		(effects

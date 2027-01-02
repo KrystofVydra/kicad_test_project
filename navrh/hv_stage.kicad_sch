@@ -4290,7 +4290,7 @@
 		)
 		(uuid "fd51d4dc-6316-5085-a1bd-66839b3f2980")
 	)
-	(hierarchical_label "MCU_CONT_SENSE"
+	(hierarchical_label "MCU_ADC_CONT_SENSE"
 		(shape passive)
 		(at 379.73 207.01 0)
 		(effects

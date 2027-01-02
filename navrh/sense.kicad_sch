@@ -1067,7 +1067,7 @@
 		)
 		(uuid "fe49e819-c57c-53e8-832d-286a3b7d3b1f")
 	)
-	(hierarchical_label "MCU_VBAT_SENSE"
+	(hierarchical_label "MCU_ADC_VBAT_SENSE"
 		(shape output)
 		(at 114.3 55.88 0)
 		(effects
@@ -1079,7 +1079,7 @@
 		)
 		(uuid "5c2b1e75-0f04-5c43-b456-d3ca6c4d1b52")
 	)
-	(hierarchical_label "MCU_VDD_SENSE"
+	(hierarchical_label "MCU_ADC_VDD_SENSE"
 		(shape output)
 		(at 223.52 55.88 0)
 		(effects
@@ -1102,7 +1102,7 @@
 		)
 		(uuid "80fa536b-6688-50b6-b8f9-6696fe2b5852")
 	)
-	(hierarchical_label "MCU_HV_LINK_SENSE"
+	(hierarchical_label "MCU_ADC_HV_LINK_SENSE"
 		(shape output)
 		(at 223.52 139.7 0)
 		(effects
@@ -1114,7 +1114,7 @@
 		)
 		(uuid "98ec6d06-ad0d-54cc-a4a3-02bc0eb0551b")
 	)
-	(hierarchical_label "MCU_NTC_ADC"
+	(hierarchical_label "MCU_ADC_NTC"
 		(shape output)
 		(at 114.3 97.79 0)
 		(effects
@@ -1126,7 +1126,7 @@
 		)
 		(uuid "9e774810-52bf-5af7-9bf6-b683ce631fd2")
 	)
-	(hierarchical_label "MCU_FET_VDD_SW_SENSE"
+	(hierarchical_label "MCU_ADC_FET_VDD_SW_SENSE"
 		(shape output)
 		(at 114.3 139.7 0)
 		(effects
@@ -1138,7 +1138,7 @@
 		)
 		(uuid "ab55106d-163a-58ac-a415-427801b16d17")
 	)
-	(hierarchical_label "MCU_FET_VDD_SENSE"
+	(hierarchical_label "MCU_ADC_FET_VDD_SENSE"
 		(shape output)
 		(at 223.52 97.79 0)
 		(effects

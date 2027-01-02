@@ -4,7 +4,7 @@ Přenositelný modul C11. Repozitář neobsahuje cílovou aplikaci, linker skrip
 
 ## Rozhraní desky
 
-V revizi 08 mají signály na MCU/U9 prefix `MCU_`. [Převodní tabulka](../review/round8/signaly.csv) uvádí původní i nové názvy a čísla vývodů. Číslování pinů a kód modulu zůstávají stejné. Níže jsou názvy z revize 08, popis postupu dál používá původní zkratky.
+V revizi 10 používají analogové vstupy prefix `MCU_ADC_` a servisní UART prefix `MCU_UART_`. [Tabulka signálů](../review/round10/signaly.csv) uvádí vývody a směry. Číslování pinů a kód modulu zůstávají stejné.
 
 | Pin | Směr MCU | Funkce |
 |---|---|---|
@@ -13,8 +13,8 @@ V revizi 08 mají signály na MCU/U9 prefix `MCU_`. [Převodní tabulka](../revi
 | PD2 | vstup | MCU_UV_SENSE přes Logika HV/R112, logická 0 znamená podpětí |
 | PC13 | vstup | MCU_ARM_LATCH, zpětná vazba ze západky Logika HV/U24 |
 | PB1 | vstup | MCU_EXT_SENSE, 1 odpovídá VIN1 muxu. Ověřit i VDD na PA3 a stav přepínače Volič/SW0 |
-| PA5 | ADC | MCU_ROT_ADC. OFF vyhodnotit rychle, povolení RUN až po odeznění zákmitů |
-| PA0 | ADC | MCU_FET_VDD_SENSE. Servis/TP3 = 9,25 × napětí pinu. Kalibrovat proti VREFINT, kontrolovat rozsah a svody |
+| PA5 | ADC | MCU_ADC_ROT. OFF vyhodnotit rychle, povolení RUN až po odeznění zákmitů |
+| PA0 | ADC | MCU_ADC_FET_VDD_SENSE. Servis/TP3 = 9,25 × napětí pinu. Kalibrovat proti VREFINT, kontrolovat rozsah a svody |
 | PB13, PB9, PB14 | výstupy | MCU_DUMP_HOLD, MCU_BOOST_EN, MCU_CHARGE_EN |
 | PB15, PC6, PC7 | výstupy | MCU_OUT_EN1, MCU_OUT_EN2 a MCU_DISCHARGE ponechat nízko během testu |
 

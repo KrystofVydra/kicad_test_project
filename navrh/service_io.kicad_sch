@@ -2550,7 +2550,7 @@
 		)
 		(uuid "404fd7e3-d3b5-5a2f-aeba-e3a5769b54d7")
 	)
-	(hierarchical_label "MCU_RX"
+	(hierarchical_label "MCU_UART_RX"
 		(shape passive)
 		(at 120.65 66.04 180)
 		(effects
@@ -2597,7 +2597,7 @@
 		)
 		(uuid "784c34d3-8a3f-5111-8b56-56e792f6801e")
 	)
-	(hierarchical_label "MCU_TX"
+	(hierarchical_label "MCU_UART_TX"
 		(shape passive)
 		(at 120.65 63.5 180)
 		(effects
