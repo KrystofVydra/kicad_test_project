@@ -1,12 +1,16 @@
 # Breakout device · KiCad 10
 
-**Aktuální elektrický návrh** otevři přes [navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro). Přehled a společný list HV jsou A3, zbývajících 13 stran je A4. Jde o návrh k ověření. Bezpečné zastavení a časy vybíjení na skutečném zařízení ještě nejsou potvrzené.
+**Aktuální elektrický návrh** otevři přes [navrh/test_project_breakout_device.kicad_pro](navrh/test_project_breakout_device.kicad_pro). Přehled a výkonový list HV jsou A3, zbývajících 13 stran je A4. Jde o návrh k ověření. Bezpečné zastavení a časy vybíjení na skutečném zařízení ještě nejsou potvrzené.
 
-- [Revize 07 · české poznámky, sjednocené MOSFETy a osazení EEPROM](review/round7/README.md)
-- [Aktuální schéma](review/round7/schema.pdf) · [19 porovnání před a po](review/round7/pred-po.pdf) · [Snímky](review/round7/PNG)
-- [Kusovník s DNP](review/round7/soucastky.csv) · [K osazení](review/round7/osazeni.csv) · [ERC](review/round7/erc.json) · [Netlist](review/round7/netlist.xml)
+- [Revize 08 · rozdělení HV, signály MCU a parametry součástek](review/round8/README.md)
+- [Přehled a oba listy HV](review/round8/hv.pdf) · [Celé schéma](review/round8/schema.pdf) · [24 srovnání před a po](review/round8/pred-po.pdf) · [Snímky](review/round8/PNG)
+- [Signály MCU](review/round8/signaly.csv) · [Kusovník s DNP](review/round8/soucastky.csv) · [K osazení](review/round8/osazeni.csv) · [ERC](review/round8/erc.json) · [Netlist](review/round8/netlist.xml)
 
 ## Archiv výsledků
+
+- [Revize 07 · české poznámky, sjednocené MOSFETy a osazení EEPROM](review/round7/README.md)
+- [Schéma](review/round7/schema.pdf) · [19 porovnání před a po](review/round7/pred-po.pdf) · [Snímky](review/round7/PNG)
+- [Kusovník s DNP](review/round7/soucastky.csv) · [K osazení](review/round7/osazeni.csv) · [ERC](review/round7/erc.json) · [Netlist](review/round7/netlist.xml)
 
 - [Revize 06 · polovodičové přepínání, paměť podpětí a kontrola po 10 s](review/round6/README.md)
 - [Schéma](review/round6/schema.pdf) · [Změněné listy](review/round6/zmeny.pdf) · [9 srovnání před a po](review/round6/pred-po.pdf)

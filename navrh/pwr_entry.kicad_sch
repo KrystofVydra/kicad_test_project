@@ -1900,7 +1900,7 @@
 		(dnp no)
 		(uuid "f469b7a5-6f18-57d3-aac9-487cc5214687")
 		(property "Reference" "F0"
-			(at 40.64 69.6595 90)
+			(at 40.64 67.6275 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1910,7 +1910,7 @@
 			)
 		)
 		(property "Value" "0.75 A"
-			(at 40.64 71.8185 90)
+			(at 40.64 69.7865 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1950,6 +1950,27 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Voltage" "125 V DC"
+			(at 40.64 72.009 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SF-2410FP075W-2"
+			(at 40.64 69.7865 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
 		)
 		(pin "1"
 			(uuid "9d5d4a91-ba05-5efc-8ba0-3321630e8eec")
@@ -2056,7 +2077,7 @@
 		(dnp no)
 		(uuid "77a5984a-1b00-5f87-8990-3aa1b68c036b")
 		(property "Reference" "R89"
-			(at 72.39 66.1035 90)
+			(at 72.39 64.2874 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2065,8 +2086,8 @@
 				)
 			)
 		)
-		(property "Value" "4.7R 1%"
-			(at 72.39 68.2625 90)
+		(property "Value" "4.7R"
+			(at 72.39 66.4464 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2106,6 +2127,27 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "1 %"
+			(at 72.39 68.6689 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "CRS2512"
+			(at 72.39 66.4464 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
 		)
 		(pin "1"
 			(uuid "360a08ba-f991-54e0-826f-f348dbc7d32b")
@@ -2156,7 +2198,7 @@
 		(dnp no)
 		(uuid "3a825c78-bfae-5e79-a039-392c4430f504")
 		(property "Reference" "R93"
-			(at 72.39 74.9935 90)
+			(at 72.39 73.1774 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2165,8 +2207,8 @@
 				)
 			)
 		)
-		(property "Value" "4.7R 1%"
-			(at 72.39 77.1525 90)
+		(property "Value" "4.7R"
+			(at 72.39 75.3364 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2206,6 +2248,27 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "1 %"
+			(at 72.39 77.5589 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "CRS2512"
+			(at 72.39 75.3364 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
 		)
 		(pin "1"
 			(uuid "15c7331a-27ef-5524-a252-b82a5313f6af")
@@ -2256,7 +2319,7 @@
 		(dnp no)
 		(uuid "e11eb719-f7d1-5ae6-b998-01a8037a483e")
 		(property "Reference" "R94"
-			(at 72.39 83.8835 90)
+			(at 72.39 82.0674 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2265,8 +2328,8 @@
 				)
 			)
 		)
-		(property "Value" "4.7R 1%"
-			(at 72.39 86.0425 90)
+		(property "Value" "4.7R"
+			(at 72.39 84.2264 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2306,6 +2369,27 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "1 %"
+			(at 72.39 86.4489 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Series" "CRS2512"
+			(at 72.39 84.2264 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+			(hide yes)
 		)
 		(pin "1"
 			(uuid "c4efe81a-8934-56b7-8d1f-e9f2399d5f03")
@@ -2960,6 +3044,17 @@
 				)
 			)
 		)
+		(property "Voltage" "100 V"
+			(at 101.092 85.852 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "1"
 			(uuid "fd449fb8-e104-5cbd-83a7-22261b39fa49")
 		)
@@ -3138,6 +3233,17 @@
 				)
 			)
 		)
+		(property "Voltage" "100 V"
+			(at 112.522 85.852 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "1"
 			(uuid "2d2003db-3bd5-5142-b42b-716ff686f444")
 		)
@@ -3314,6 +3420,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Voltage" "100 V"
+			(at 123.952 85.852 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -4053,6 +4170,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "1 %"
+			(at 123.952 111.252 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "1"
 			(uuid "1a86eff4-098a-5a1d-96ea-601588cf54fc")
 		)
@@ -4476,7 +4604,7 @@
 		(dnp no)
 		(uuid "967a023f-9a41-527a-82b3-24e2cc3b4ad3")
 		(property "Reference" "L8"
-			(at 200.66 77.5335 90)
+			(at 200.66 75.7174 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4486,7 +4614,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 200.66 79.6925 90)
+			(at 200.66 77.8764 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4519,6 +4647,16 @@
 		)
 		(property "Description" ""
 			(at 200.66 82.55 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Isat" ">2,7 A"
+			(at 200.66 80.0989 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4787,6 +4925,17 @@
 				)
 			)
 		)
+		(property "Dielectric" "C0G"
+			(at 186.182 106.172 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "1"
 			(uuid "962069ee-a758-5f1a-bff9-637ac0b16922")
 		)
@@ -4889,6 +5038,17 @@
 				)
 			)
 		)
+		(property "Tolerance" "0,1 %"
+			(at 201.422 106.172 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 		(pin "1"
 			(uuid "1390c30d-a75f-5c24-925c-30e002649f59")
 		)
@@ -4989,6 +5149,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Tolerance" "0,1 %"
+			(at 201.422 118.872 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -6001,7 +6172,7 @@
 		)
 		(uuid "8ad659f4-d64e-5fb0-a178-946cd73f21d8")
 	)
-	(text "F0   SF-2410FP075W   /   125 V DC"
+	(text "F0   /   vstupní pojistka"
 		(exclude_from_sim no)
 		(at 22.86 107.95 0)
 		(effects
@@ -6012,7 +6183,7 @@
 		)
 		(uuid "c8129893-af0b-5eab-86a4-c257dca55f8b")
 	)
-	(text "R89, R93 a R94   /   CRS2512 paralelně, celkem 1,57 Ω"
+	(text "R89, R93 a R94   /   paralelně 1,57 Ω"
 		(exclude_from_sim no)
 		(at 22.86 115.57 0)
 		(effects
@@ -6023,7 +6194,7 @@
 		)
 		(uuid "ae6def1f-60ff-5692-b08f-8fee43f5ee32")
 	)
-	(text "C0–C2   ≥ 100 V   /   celkem ≥ 2,2 µF při 60 V"
+	(text "C0–C2   /   celkem alespoň 2,2 µF při 60 V"
 		(exclude_from_sim no)
 		(at 22.86 132.08 0)
 		(effects
@@ -6045,18 +6216,7 @@
 		)
 		(uuid "e3111e5b-c660-52dc-9c9c-46abb9f87740")
 	)
-	(text "R90   1 %     •     R91 a R92   0,1 %     •     C67   C0G"
-		(exclude_from_sim no)
-		(at 22.86 153.67 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "5b1c7b98-7b18-582c-aa72-45fbc81a55c9")
-	)
-	(text "L8   Isat > 2,7 A     •     C4 + C5 + C61   ≥ 47 µF v provozu"
+	(text "C4, C5 a C61   /   celkem alespoň 47 µF v provozu"
 		(exclude_from_sim no)
 		(at 140.97 153.67 0)
 		(effects
@@ -6067,7 +6227,7 @@
 		)
 		(uuid "2e91abe1-ae3f-5381-84f8-17aca0954bc3")
 	)
-	(text "PGOOD odpojí článek přes U23. Q1 spíná větev J0."
+	(text "EXT_PG vypíná Volba zdroje/U23. Větev J0 spíná Volba zdroje/Q1."
 		(exclude_from_sim no)
 		(at 22.86 162.56 0)
 		(effects

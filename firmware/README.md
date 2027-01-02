@@ -4,17 +4,19 @@ Přenositelný modul C11. Repozitář neobsahuje cílovou aplikaci, linker skrip
 
 ## Rozhraní desky
 
+V revizi 08 mají signály na MCU/U9 prefix `MCU_`. [Převodní tabulka](../review/round8/signaly.csv) uvádí původní i nové názvy a čísla vývodů. Číslování pinů a kód modulu zůstávají stejné. Níže jsou názvy z revize 08, popis postupu dál používá původní zkratky.
+
 | Pin | Směr MCU | Funkce |
 |---|---|---|
-| PA6 | výstup | CELL_AUTH = 1 pouze při povoleném provozu z J1 |
-| PD3 | výstup | HV_ARM. Náběžná hrana až po stabilizaci zdroje a zápisu PENDING pro J1 |
-| PD2 | vstup | UV_SENSE přes R112, logická 0 znamená podpětí |
-| PC13 | vstup | ARM_LATCH, zpětná vazba z U24 |
-| PB1 | vstup | EXT_SENSE, 1 odpovídá VIN1 muxu. Ověřit i VDD na PA3 a stav SW0 |
-| PA5 | ADC | ROT_ADC. OFF vyhodnotit rychle, povolení RUN až po odeznění zákmitů |
-| PA0 | ADC | TP3 = 9,25 × napětí pinu. Kalibrovat proti VREFINT, kontrolovat rozsah a svody |
-| PB13, PB9, PB14 | výstupy | HOLD, BOOST_EN, CHARGE_EN |
-| PB15, PC6, PC7 | výstupy | Oba OUT a vybíjení článku ponechat nízko během testu |
+| PA6 | výstup | MCU_CELL_AUTH = 1 pouze při povoleném provozu z článku (Volba zdroje/J1) |
+| PD3 | výstup | MCU_HV_ARM. Náběžná hrana až po stabilizaci zdroje a zápisu PENDING pro článek (Volba zdroje/J1) |
+| PD2 | vstup | MCU_UV_SENSE přes Logika HV/R112, logická 0 znamená podpětí |
+| PC13 | vstup | MCU_ARM_LATCH, zpětná vazba ze západky Logika HV/U24 |
+| PB1 | vstup | MCU_EXT_SENSE, 1 odpovídá VIN1 muxu. Ověřit i VDD na PA3 a stav přepínače Volič/SW0 |
+| PA5 | ADC | MCU_ROT_ADC. OFF vyhodnotit rychle, povolení RUN až po odeznění zákmitů |
+| PA0 | ADC | MCU_FET_VDD_SENSE. Servis/TP3 = 9,25 × napětí pinu. Kalibrovat proti VREFINT, kontrolovat rozsah a svody |
+| PB13, PB9, PB14 | výstupy | MCU_DUMP_HOLD, MCU_BOOST_EN, MCU_CHARGE_EN |
+| PB15, PC6, PC7 | výstupy | MCU_OUT_EN1, MCU_OUT_EN2 a MCU_DISCHARGE ponechat nízko během testu |
 
 1. Před změnou GPIO na výstupy vynulovat datové registry. Nastavit BOR, PVD a nezávislý watchdog. Zavolat `hv_init` jednou při bootu. Funkci `drive` implementovat bez čekání. Při vypínání stáhnout nejdřív PD3 a oba OUT, potom ostatní povely včetně HOLD. Při ztrátě feedbacku okamžitě odebrat schválení pulzu i v aplikační vrstvě.
 2. Vyžadovat nový příkaz ke startu. Po ustálení SW0, U1 a U4 určit zdroj. Samotné PB1 = 0 zahrnuje i vypnutý mux. Při pochybnosti použít INVALID. Běžnou zpožďovací dobu resetu U4 nepovažovat za závadu. Pokud po kvalifikovaném čekání na stabilním J1 zůstává PD2 nízko, zavolat `hv_start` se `startup_uv_timeout`. Při přechodu na J0 nechat dokončit DUMP a vyžádat nový start.

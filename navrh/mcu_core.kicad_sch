@@ -3878,92 +3878,92 @@
 		)
 		(uuid "fe7ebb95-12da-517e-b26b-5c5f3747da30")
 	)
-	(label "OSC_IN"
-		(at 67.31 85.09 0)
+	(label "MCU_OSC_IN"
+		(at 62.23 85.09 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left bottom)
 		)
 		(uuid "068fdd1e-c37f-5666-b43a-d2bf05c15788")
 	)
-	(label "WDI"
-		(at 176.53 127 0)
+	(label "MCU_WDI"
+		(at 181.61 127.0 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left bottom)
 		)
 		(uuid "6dcde45c-8955-5451-9127-7a17fac9dcba")
 	)
-	(label "OSC_OUT"
-		(at 67.31 97.79 0)
+	(label "MCU_OSC_OUT"
+		(at 62.23 97.79 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left bottom)
 		)
 		(uuid "82c364ae-ec81-5a0b-9e0e-97ae5fc8e7da")
 	)
-	(label "SPI_MISO"
-		(at 248.92 73.66 180)
+	(label "MCU_SPI_MISO"
+		(at 248.92 73.66 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "94ac2015-4f04-5d22-885b-b1ce0847f203")
 	)
-	(label "SPI_MOSI"
-		(at 248.92 71.12 180)
+	(label "MCU_SPI_MOSI"
+		(at 248.92 71.12 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b558e6f3-8443-51e5-8901-c18595f57471")
 	)
-	(label "SPI_SCK"
-		(at 248.92 68.58 180)
+	(label "MCU_SPI_SCK"
+		(at 248.92 68.58 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "b7e3daae-bc80-5573-b5ac-51345b82333e")
 	)
-	(label "EEP_CS"
+	(label "MCU_EEP_CS"
 		(at 168.91 91.44 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left bottom)
 		)
 		(uuid "ecb1c229-9175-5161-9d0d-f8b0306be24e")
 	)
-	(label "NRST"
-		(at 255.27 134.62 180)
+	(label "MCU_NRST"
+		(at 255.27 134.62 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "f0bd0e95-eb20-58e0-ab0d-ab8b792cea2b")
 	)
-	(hierarchical_label "ACC_INT1"
+	(hierarchical_label "MCU_ACC_INT1"
 		(shape passive)
 		(at 102.87 68.58 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify right)
 		)
@@ -3974,282 +3974,282 @@
 		(at 168.91 78.74 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "0f78786b-e092-53c6-b5fe-11ec1ca2d328")
 	)
-	(hierarchical_label "OUT_EN1"
+	(hierarchical_label "MCU_OUT_EN1"
 		(shape passive)
 		(at 168.91 134.62 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "12425b99-4369-5246-83ae-702f0549b11e")
 	)
-	(hierarchical_label "EXT_SENSE"
+	(hierarchical_label "MCU_EXT_SENSE"
 		(shape passive)
 		(at 168.91 99.06 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "17371f59-afd2-5a7a-b667-72e0b2f7aaa5")
 	)
-	(hierarchical_label "BOOST_EN"
+	(hierarchical_label "MCU_BOOST_EN"
 		(shape passive)
 		(at 168.91 119.38 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "2a420e53-ff5d-59ff-b615-af6e9e4af76f")
 	)
-	(hierarchical_label "IN1"
+	(hierarchical_label "MCU_IN1"
 		(shape passive)
 		(at 168.91 111.76 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "3004f5b5-edfb-515f-b4ad-dacd2f7225c9")
 	)
-	(hierarchical_label "BUZZER"
+	(hierarchical_label "MCU_BUZZER"
 		(shape passive)
 		(at 168.91 76.2 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "3595f8a3-5c41-5dc0-8314-6dae2afa4e24")
 	)
-	(hierarchical_label "OUT_EN2"
+	(hierarchical_label "MCU_OUT_EN2"
 		(shape passive)
 		(at 102.87 81.28 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify right)
 		)
 		(uuid "379ff28d-1cd0-52b4-8213-89de4bdeb21f")
 	)
-	(hierarchical_label "NRST"
+	(hierarchical_label "MCU_NRST"
 		(shape passive)
 		(at 67.31 63.5 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify right)
 		)
 		(uuid "3a3c3d85-1bba-5187-854e-d464b4dee8b2")
 	)
-	(hierarchical_label "SPI_MOSI"
+	(hierarchical_label "MCU_SPI_MOSI"
 		(shape passive)
 		(at 168.91 109.22 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "4a95523b-107b-5909-a78d-d307a3c79811")
 	)
-	(hierarchical_label "NTC_ADC"
+	(hierarchical_label "MCU_NTC_ADC"
 		(shape passive)
 		(at 168.91 63.5 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "532a7b6c-4bca-5262-bf3e-344379ede7f2")
 	)
-	(hierarchical_label "IN3"
+	(hierarchical_label "MCU_IN3"
 		(shape passive)
 		(at 168.91 116.84 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "5bffe503-0e17-5f52-b361-9c62b142f9f1")
 	)
-	(hierarchical_label "LED3"
+	(hierarchical_label "MCU_LED3"
 		(shape passive)
 		(at 168.91 124.46 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "5dd4d8c7-f10c-5472-9bfe-92d302c2ba7d")
 	)
-	(hierarchical_label "LED1"
+	(hierarchical_label "MCU_LED1"
 		(shape passive)
 		(at 168.91 73.66 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "63e91048-2792-5286-8c76-6989eaf48f90")
 	)
-	(hierarchical_label "VDD_SENSE"
+	(hierarchical_label "MCU_VDD_SENSE"
 		(shape passive)
 		(at 168.91 60.96 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "65bda482-5c09-5585-8d39-01bf325a5554")
 	)
-	(hierarchical_label "CONT_SENSE"
+	(hierarchical_label "MCU_CONT_SENSE"
 		(shape passive)
 		(at 168.91 71.12 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "6a92ba9a-c2ef-5748-bfa9-c69a748dc0bf")
 	)
-	(hierarchical_label "SPI_SCK"
+	(hierarchical_label "MCU_SPI_SCK"
 		(shape passive)
 		(at 168.91 104.14 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "83509c21-ace5-5740-9236-cd47e2d9b149")
 	)
-	(hierarchical_label "ACC_INT2"
+	(hierarchical_label "MCU_ACC_INT2"
 		(shape passive)
 		(at 102.87 71.12 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify right)
 		)
 		(uuid "8578c491-23ec-55da-afac-d3ac0ab49bd8")
 	)
-	(hierarchical_label "SWDIO"
+	(hierarchical_label "MCU_SWDIO"
 		(shape passive)
 		(at 168.91 86.36 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "91a2a64f-74a3-57ad-a50b-283a3efd9a03")
 	)
-	(hierarchical_label "FET_VDD_SW_SENSE"
+	(hierarchical_label "MCU_FET_VDD_SW_SENSE"
 		(shape passive)
 		(at 168.91 55.88 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "9432a065-6d88-5a90-9728-a73b147f1e62")
 	)
-	(hierarchical_label "DUMP_HOLD"
+	(hierarchical_label "MCU_DUMP_HOLD"
 		(shape passive)
 		(at 168.91 129.54 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "9da423b0-cc71-5b6f-aca1-49749434fd98")
 	)
-	(hierarchical_label "IN2"
+	(hierarchical_label "MCU_IN2"
 		(shape passive)
 		(at 168.91 114.3 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "9f24d8d4-bd57-5cda-af46-1cb7e0608a8e")
 	)
-	(hierarchical_label "SWCLK"
+	(hierarchical_label "MCU_SWCLK"
 		(shape passive)
 		(at 168.91 88.9 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "a47d0a5b-b2e6-5c5a-bbcd-dcf36f02f6fd")
 	)
-	(hierarchical_label "VBAT_SENSE"
+	(hierarchical_label "MCU_VBAT_SENSE"
 		(shape passive)
 		(at 168.91 58.42 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "b5376c4c-b450-52e2-9a8b-6af821b625b2")
 	)
-	(hierarchical_label "CONT"
+	(hierarchical_label "MCU_CONT"
 		(shape passive)
 		(at 168.91 81.28 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "b99059a6-5f6e-5226-b018-af3f0602fd6f")
 	)
-	(hierarchical_label "FET_VDD_SENSE"
+	(hierarchical_label "MCU_FET_VDD_SENSE"
 		(shape passive)
 		(at 168.91 53.34 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "cd9e5f53-f2cf-5505-8e5d-b80516c595b1")
 	)
-	(hierarchical_label "ROT_ADC"
+	(hierarchical_label "MCU_ROT_ADC"
 		(shape passive)
 		(at 168.91 66.04 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
@@ -4260,73 +4260,73 @@
 		(at 168.91 83.82 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "d430d386-7b6e-56ad-a335-e9d13265f45a")
 	)
-	(hierarchical_label "ACC_CS"
+	(hierarchical_label "MCU_ACC_CS"
 		(shape passive)
 		(at 168.91 101.6 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "d66b554f-c969-5763-ba18-b9f63c1b4846")
 	)
-	(hierarchical_label "LED2"
+	(hierarchical_label "MCU_LED2"
 		(shape passive)
 		(at 168.91 121.92 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "e4a9f567-5381-5a85-b98c-ce3e745e08c9")
 	)
-	(hierarchical_label "SPI_MISO"
+	(hierarchical_label "MCU_SPI_MISO"
 		(shape passive)
 		(at 168.91 106.68 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "e9095f20-d0b0-58c0-8c4a-af627659eee8")
 	)
-	(hierarchical_label "DISCHARGE"
+	(hierarchical_label "MCU_DISCHARGE"
 		(shape passive)
 		(at 102.87 83.82 180)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify right)
 		)
 		(uuid "ed5d5799-a35e-5aae-8aef-23c64a750de7")
 	)
-	(hierarchical_label "HV_LINK_SENSE"
+	(hierarchical_label "MCU_HV_LINK_SENSE"
 		(shape passive)
 		(at 168.91 96.52 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
 		(uuid "f3c884aa-a7bc-5426-8dd3-23ff1d1b53e2")
 	)
-	(hierarchical_label "CHARGE_EN"
+	(hierarchical_label "MCU_CHARGE_EN"
 		(shape output)
 		(at 168.91 132.08 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 1.05 1.05)
 			)
 			(justify left)
 		)
@@ -7634,7 +7634,7 @@
 		)
 		(uuid "687ab302-1373-55b1-a71f-aa3ae2339a7f")
 	)
-	(global_label "CELL_AUTH"
+	(hierarchical_label "MCU_CELL_AUTH"
 		(shape passive)
 		(at 170.18 68.58 0)
 		(effects
@@ -7656,7 +7656,7 @@
 		)
 		(uuid "0bb2b358-fd66-5caa-bf01-dde98216c1eb")
 	)
-	(global_label "ARM_LATCH"
+	(hierarchical_label "MCU_ARM_LATCH"
 		(shape passive)
 		(at 99.06 86.36 180)
 		(effects
@@ -7678,7 +7678,7 @@
 		)
 		(uuid "343f4df3-86bf-5bc0-be50-297871d639bf")
 	)
-	(global_label "UV_SENSE"
+	(hierarchical_label "MCU_UV_SENSE"
 		(shape passive)
 		(at 99.06 73.66 180)
 		(effects
@@ -7700,7 +7700,7 @@
 		)
 		(uuid "472535bf-dfb0-527e-bd19-108f54a8e83a")
 	)
-	(global_label "HV_ARM"
+	(hierarchical_label "MCU_HV_ARM"
 		(shape passive)
 		(at 99.06 76.2 180)
 		(effects

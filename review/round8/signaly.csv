@@ -1,0 +1,43 @@
+﻿Vývod U9,Pin MCU,Revize 07,Revize 08,Další listy se součástkami na síti
+1,PC13,ARM_LATCH,MCU_ARM_LATCH,13. Logika HV a ochrany
+2,PC14,OSC_IN,MCU_OSC_IN,místní na MCU
+3,PC15,OSC_OUT,MCU_OSC_OUT,místní na MCU
+10,PF2,NRST,MCU_NRST,14. Servisní rozhraní
+11,PA0,FET_VDD_SENSE,MCU_FET_VDD_SENSE,5. Měření napětí a teploty
+12,PA1,FET_VDD_SW_SENSE,MCU_FET_VDD_SW_SENSE,5. Měření napětí a teploty
+13,PA2,VBAT_SENSE,MCU_VBAT_SENSE,5. Měření napětí a teploty
+14,PA3,VDD_SENSE,MCU_VDD_SENSE,5. Měření napětí a teploty
+15,PA4,NTC_ADC,MCU_NTC_ADC,5. Měření napětí a teploty
+16,PA5,ROT_ADC,MCU_ROT_ADC,6. Volič režimu
+17,PA6,CELL_AUTH,MCU_CELL_AUTH,13. Logika HV a ochrany
+18,PA7,CONT_SENSE,MCU_CONT_SENSE,12. Výkon HV
+19,PB0,HV_LINK_SENSE,MCU_HV_LINK_SENSE,5. Měření napětí a teploty
+20,PB1,EXT_SENSE,MCU_EXT_SENSE,6. Volič režimu
+21,PB2,ACC_CS,MCU_ACC_CS,11. Akcelerometr
+22,PB10,LED2,MCU_LED2,15. Stavové LED a bzučák
+23,PB11,LED3,MCU_LED3,15. Stavové LED a bzučák
+24,PB12,WDI,MCU_WDI,místní na MCU
+25,PB13,DUMP_HOLD,MCU_DUMP_HOLD,13. Logika HV a ochrany
+26,PB14,CHARGE_EN,MCU_CHARGE_EN,13. Logika HV a ochrany
+27,PB15,OUT_EN1,MCU_OUT_EN1,13. Logika HV a ochrany
+28,PA8,LED1,MCU_LED1,15. Stavové LED a bzučák
+29,PA9/UCPD1_DBCC1,MCU_TX,MCU_TX,14. Servisní rozhraní
+30,PC6,OUT_EN2,MCU_OUT_EN2,13. Logika HV a ochrany
+31,PC7,DISCHARGE,MCU_DISCHARGE,14. Servisní rozhraní
+32,PA10/UCPD1_DBCC2,MCU_RX,MCU_RX,14. Servisní rozhraní
+33,PA9/PA11,BUZZER,MCU_BUZZER,15. Stavové LED a bzučák
+34,PA10/PA12,CONT,MCU_CONT,12. Výkon HV
+35,PA13,SWDIO,MCU_SWDIO,14. Servisní rozhraní
+36,PA14,SWCLK,MCU_SWCLK,14. Servisní rozhraní
+37,PA15,EEP_CS,MCU_EEP_CS,místní na MCU
+38,PD0,ACC_INT1,MCU_ACC_INT1,11. Akcelerometr
+39,PD1,ACC_INT2,MCU_ACC_INT2,11. Akcelerometr
+40,PD2,UV_SENSE,MCU_UV_SENSE,13. Logika HV a ochrany
+41,PD3,HV_ARM,MCU_HV_ARM,13. Logika HV a ochrany
+42,PB3,SPI_SCK,MCU_SPI_SCK,11. Akcelerometr
+43,PB4,SPI_MISO,MCU_SPI_MISO,11. Akcelerometr
+44,PB5,SPI_MOSI,MCU_SPI_MOSI,11. Akcelerometr
+45,PB6,IN1,MCU_IN1,14. Servisní rozhraní / 7. Vstup 1
+46,PB7,IN2,MCU_IN2,14. Servisní rozhraní / 8. Vstup 2
+47,PB8,IN3,MCU_IN3,14. Servisní rozhraní / 9. Vstup 3
+48,PB9,BOOST_EN,MCU_BOOST_EN,13. Logika HV a ochrany

@@ -2545,7 +2545,7 @@
 		(color 0 0 0 0)
 		(uuid "c58a3e51-e364-56a9-88d8-3d456f483882")
 	)
-	(global_label "RUN_N"
+	(hierarchical_label "RUN_N"
 		(shape passive)
 		(at 30.48 78.74 180)
 		(effects
@@ -2846,7 +2846,7 @@
 		(color 0 0 0 0)
 		(uuid "4c3ab608-1f29-5c23-9263-b314f52b8b3a")
 	)
-	(hierarchical_label "ROT_ADC"
+	(hierarchical_label "MCU_ROT_ADC"
 		(shape passive)
 		(at 238.76 62.23 0)
 		(effects
@@ -4768,7 +4768,7 @@
 			)
 		)
 	)
-	(hierarchical_label "EXT_SENSE"
+	(hierarchical_label "MCU_EXT_SENSE"
 		(shape passive)
 		(at 208.28 151.13 0)
 		(effects
@@ -4779,7 +4779,7 @@
 		)
 		(uuid "d1886d8a-248b-5b28-8ae2-7ca556baefe9")
 	)
-	(text "OFF   /   A–1 vybíjí CELL_SW. B–5 stáhne J5.1 přes R83 k zemi."
+	(text "OFF   /   A–1 vybíjí CELL_SW. B–5 stáhne Výkon HV/J5.1 přes R83 k zemi."
 		(exclude_from_sim no)
 		(at 157.48 124.46 0)
 		(effects
@@ -4790,7 +4790,7 @@
 		)
 		(uuid "2b7f65ae-b1cc-5c5e-943e-b58f4ae140bb")
 	)
-	(text "Provoz   /   B–6 až B–8 volí režim a přes RUN_N spínají Q1."
+	(text "Provoz   /   B–6 až B–8 zvolí režim a sepnou Volba zdroje/Q1."
 		(exclude_from_sim no)
 		(at 157.48 132.08 0)
 		(effects
@@ -4801,7 +4801,7 @@
 		)
 		(uuid "ebbc8331-bc64-576d-a534-7722faf07c5c")
 	)
-	(text "EXT_SENSE = 1 při napájení z J0. Režim měnit jen bez napětí na J5."
+	(text "MCU_EXT_SENSE = 1 při napájení z Vstup/J0. Režim měnit jen bez napětí na Výkon HV/J5."
 		(exclude_from_sim no)
 		(at 35.56 173.99 0)
 		(effects
@@ -4812,7 +4812,7 @@
 		)
 		(uuid "c5b2ca82-b86e-5492-80ad-cbe297bb46b5")
 	)
-	(text "D25–D27 spínají Q1 přes D29. D28 brání zpětnému napájení MCU."
+	(text "D25–D27 řídí RUN_N přes Volba zdroje/D29. D28 chrání MCU/U9."
 		(exclude_from_sim no)
 		(at 157.48 140.97 0)
 		(effects

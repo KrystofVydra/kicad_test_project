@@ -8,296 +8,6 @@
 		(title "07 – 09   /   Oddělený digitální vstup")
 	)
 	(lib_symbols
-		(symbol "PowerRev:NMOS_Depletion_GDS"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 3.175 2.54 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "NMOS_Depletion_GDS"
-				(at 3.175 0.381 0)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" ""
-				(at 3.175 -1.778 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "~"
-				(at 3.175 -3.937 0)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(symbol "NMOS_Depletion_GDS_0_1"
-				(circle
-					(center -0.85 0)
-					(radius 3.13)
-					(stroke
-						(width 0.22)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.81 0)
-						(xy -2.61 0)
-					)
-					(stroke
-						(width 0.18)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.61 -1.85)
-						(xy -2.61 1.85)
-					)
-					(stroke
-						(width 0.26)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.02 -2.16)
-						(xy -2.02 2.16)
-					)
-					(stroke
-						(width 0.36)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.02 1.65)
-						(xy 1.13 1.65)
-						(xy 1.13 0.15)
-					)
-					(stroke
-						(width 0.18)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54)
-						(xy 0 1.65)
-					)
-					(stroke
-						(width 0.18)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 1.65)
-					(radius 0.195)
-					(stroke
-						(width 0.09)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -2.02 -1.65)
-						(xy 1.13 -1.65)
-						(xy 1.13 -0.15)
-					)
-					(stroke
-						(width 0.18)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -2.54)
-						(xy 0 -1.65)
-					)
-					(stroke
-						(width 0.18)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 0 -1.65)
-					(radius 0.195)
-					(stroke
-						(width 0.09)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 -1.65)
-						(xy 0 0)
-						(xy -2.02 0)
-					)
-					(stroke
-						(width 0.18)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.84 0)
-						(xy -0.63 0.43)
-						(xy -0.63 -0.43)
-						(xy -1.84 0)
-					)
-					(stroke
-						(width 0.1)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.13 0.53)
-						(xy 0.59 -0.41)
-						(xy 1.67 -0.41)
-						(xy 1.13 0.53)
-					)
-					(stroke
-						(width 0.1)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.54 0.53)
-						(xy 1.72 0.53)
-					)
-					(stroke
-						(width 0.18)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "NMOS_Depletion_GDS_1_1"
-				(pin input line
-					(at -7.62 0 0)
-					(length 3.81)
-					(name "G"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 5.08 270)
-					(length 2.54)
-					(name "D"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 0 -5.08 90)
-					(length 2.54)
-					(name "S"
-						(effects
-							(font
-								(size 1.05 1.05)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 0.95 0.95)
-							)
-						)
-					)
-				)
-			)
-		)
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
 				(offset 1.016)
@@ -1039,6 +749,296 @@
 				)
 			)
 			(embedded_fonts no)
+		)
+		(symbol "PowerRev:NMOS_Depletion_GDS"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 3.175 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "NMOS_Depletion_GDS"
+				(at 3.175 0.381 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 3.175 -1.778 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 3.175 -3.937 0)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(symbol "NMOS_Depletion_GDS_0_1"
+				(circle
+					(center -0.85 0)
+					(radius 3.13)
+					(stroke
+						(width 0.22)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 0)
+						(xy -2.61 0)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.61 -1.85)
+						(xy -2.61 1.85)
+					)
+					(stroke
+						(width 0.26)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -2.16)
+						(xy -2.02 2.16)
+					)
+					(stroke
+						(width 0.36)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 1.65)
+						(xy 1.13 1.65)
+						(xy 1.13 0.15)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0 1.65)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 1.65)
+					(radius 0.195)
+					(stroke
+						(width 0.09)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.02 -1.65)
+						(xy 1.13 -1.65)
+						(xy 1.13 -0.15)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.54)
+						(xy 0 -1.65)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -1.65)
+					(radius 0.195)
+					(stroke
+						(width 0.09)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -1.65)
+						(xy 0 0)
+						(xy -2.02 0)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.84 0)
+						(xy -0.63 0.43)
+						(xy -0.63 -0.43)
+						(xy -1.84 0)
+					)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.13 0.53)
+						(xy 0.59 -0.41)
+						(xy 1.67 -0.41)
+						(xy 1.13 0.53)
+					)
+					(stroke
+						(width 0.1)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.54 0.53)
+						(xy 1.72 0.53)
+					)
+					(stroke
+						(width 0.18)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "NMOS_Depletion_GDS_1_1"
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name "G"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 5.08 270)
+					(length 2.54)
+					(name "D"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "S"
+						(effects
+							(font
+								(size 1.05 1.05)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 0.95 0.95)
+							)
+						)
+					)
+				)
+			)
 		)
 		(symbol "PowerRev:TLP293-GB"
 			(exclude_from_sim no)
@@ -2146,7 +2146,7 @@
 		)
 		(uuid "c4f803d8-e2e6-4253-aef8-f00c1904d836")
 	)
-	(hierarchical_label "IN"
+	(hierarchical_label "MCU_IN"
 		(shape output)
 		(at 214.63 104.14 0)
 		(effects
@@ -2968,7 +2968,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "510R 1%"
+		(property "Value" "510R"
 			(at 146.68 97.595 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3009,6 +3009,17 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "Tolerance" "1 %"
+			(at 146.68 99.8175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(pin "1"
@@ -3448,7 +3459,7 @@
 		)
 		(uuid "af781b4e-1666-535c-b72b-5c51d7ca201c")
 	)
-	(text "U6–U8   /   optočlen předává stav do MCU."
+	(text "Optočlen předává stav do MCU/U9."
 		(exclude_from_sim no)
 		(at 166.37 85.09 0)
 		(effects

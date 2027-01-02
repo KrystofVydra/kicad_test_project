@@ -440,7 +440,7 @@
     ],
     [
       "5b42ec74-33f6-5b42-ab3b-1d559450eff8",
-      "1. Externí zdroj 3,3 V"
+      "1. Vstup J0"
     ],
     [
       "05ef9d3f-7a0e-5ea7-8e51-a0bfe580c890",
@@ -456,7 +456,7 @@
     ],
     [
       "2e41211b-f196-5c68-97be-796b3a45d427",
-      "6. Volba režimu"
+      "6. Volič režimu"
     ],
     [
       "02c45ad4-d0c8-567e-9c70-efcefb5709ba",
@@ -480,11 +480,11 @@
     ],
     [
       "be6ba82e-6699-5959-a22e-47e1fd8f109e",
-      "04 + 12. Výkonová část HV a UVLO"
+      "12. Výkon HV"
     ],
     [
       "eedb9409-0aac-5924-a824-c0857d4bf02b",
-      "13. Povolení HV a servis"
+      "13. Logika HV a ochrany"
     ],
     [
       "03d942af-824e-5e12-ad9f-7c89f5e0aaa6",
